@@ -1,1 +1,335 @@
-<!doctype html><meta charset="utf-8"><title>Sudan's Exports Map</title><meta http-equiv="refresh" content="0; url=web/"><link rel="canonical" href="web/"><p>Opening the map… <a href="web/">continue</a></p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sudan's Exports Map</title>
+<meta name="description" content="Where Sudan's recorded exports went, 2003 to 2026: every buyer and every good, rebuilt from the Central Bank of Sudan's Foreign Trade Statistical Digest. An open map and dataset.">
+<meta property="og:title" content="Sudan's Exports Map">
+<meta property="og:description" content="Every buyer and every good in Sudan's recorded exports, 2003–2026, from central bank statistics.">
+<meta property="og:image" content="paper/figures/sys_overview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Direction
+   Product   an open map of who buys Sudan's recorded exports, 2003–2026, rebuilt from central bank digests
+   Character exact, sober, a little warm
+   World     a shipping ledger at Port Sudan: Red Sea blue, desert sand, the goods' own colours
+   Moment    the hero globe: buyers filled with the good they bought most, routes out of Port Sudan
+   Signature the three-colour era rule (oil grey, gold, war red), the same one the map's timeline uses */
+:root{color-scheme:light;--bg:#eceff1;--paper:#f6f7f8;--ink:#16212b;--ink2:#53606b;--ink3:#8a95a0;--line:rgba(22,33,43,.12);--blue:#0f4c81;--sand:#e2cfa5;--sand2:#a8874f;
+  --oil:#3a434b;--gold:#c9a227;--war:#b63a2f;--serif:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif;--gut:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1360px;margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+
+/* nav */
+header{position:relative;z-index:3}
+.nav{display:flex;align-items:center;gap:28px;padding-block:24px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px/1 var(--serif);letter-spacing:-.01em;margin-right:auto}
+.nav a.l{text-decoration:none;color:var(--ink2);font-size:16px}
+.nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font:600 16px/1 var(--sans);padding:13px 18px;border-radius:2px;border:0;cursor:pointer;transition:background .15s}
+.btn:hover{background:#0b1218}
+.btn:focus-visible,.nav a:focus-visible,.txt:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.btn.sm{padding:10px 14px;font-size:15px}
+.txt{font:600 16px var(--sans);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;color:var(--ink)}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 82px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:24px;padding-bottom:40px}
+.copy{position:relative;z-index:2;padding-block:24px 40px}
+h1{font:700 clamp(40px,4.6vw,64px)/1.03 var(--serif);letter-spacing:-.025em;margin:0;max-width:11ch}
+.lede{font-size:19px;color:var(--ink2);max-width:34ch;margin:20px 0 0}
+.fig{margin-top:30px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.fig b{font:700 52px/.95 var(--serif);letter-spacing:-.03em;border-bottom:3px solid var(--blue);padding-bottom:4px;font-variant-numeric:lining-nums tabular-nums}
+.fig span{color:var(--ink2);font-size:16px;max-width:22ch;line-height:1.35}
+.sent{font:600 20px/1.35 var(--serif);margin:16px 0 0;max-width:30ch}
+.acts{display:flex;align-items:center;gap:24px;margin-top:32px;flex-wrap:wrap}
+.gwrap{margin:0;position:relative}
+.globe{position:relative;height:min(74svh,720px);min-height:420px}
+figcaption{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:4px}
+.globe svg{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.globe svg:active{cursor:grabbing}
+.key{display:grid;grid-template-columns:repeat(3,auto);gap:5px 18px;font-size:14px;color:var(--ink2)}
+.key i{display:inline-block;width:12px;height:12px;border:1px solid rgba(22,33,43,.25);vertical-align:-1px;margin-right:7px}
+.cap{font-size:14px;color:var(--ink3)}
+
+/* era rule: the signature */
+.rule{display:flex;height:4px;width:100%}
+.rule i{display:block;height:100%}
+
+/* sections */
+section{padding-block:72px}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font:700 clamp(30px,3vw,40px)/1.1 var(--serif);letter-spacing:-.02em;margin:0;max-width:22ch}
+.intro{color:var(--ink2);font-size:18px;max-width:58ch;margin:14px 0 0}
+
+/* eras */
+.bars{position:relative;margin-top:40px}
+.bars svg{width:100%;height:240px;display:block;overflow:visible}
+.eras{display:grid;grid-template-columns:9fr 11fr 4fr;gap:0;margin-top:6px}
+.era{padding:14px 22px 0 0;border-top:4px solid}
+.era h3{font:700 22px/1.2 var(--serif);margin:0;letter-spacing:-.01em}
+.era .yrs{color:var(--ink2);font-size:15px;margin-top:2px}
+.era p{margin:10px 0 0;font-size:16px;max-width:36ch}
+.era p b{font-variant-numeric:tabular-nums}
+
+/* users */
+.users{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--ink)}
+.user{padding:22px 28px 6px 0}
+.user+.user{padding-left:28px;border-left:1px solid var(--line)}
+.user h3{font:700 22px/1.2 var(--serif);margin:0}
+.user q{display:block;font:600 18px/1.35 var(--serif);color:var(--ink);margin-top:12px;quotes:"“" "”"}
+.user p{color:var(--ink2);font-size:16px;margin:10px 0 0}
+
+/* data */
+.data{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:16px}
+.checks svg{margin-top:4px}
+.files{border-top:1px solid var(--ink)}
+.files a{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;text-decoration:none;padding:15px 0;border-bottom:1px solid var(--line)}
+.files a:hover b{text-decoration:underline;text-underline-offset:4px}
+.files b{font:700 18px var(--serif)}
+.files span{color:var(--ink3);font-size:14px;font-variant-numeric:tabular-nums}
+.files small{grid-column:1/-1;color:var(--ink2);font-size:15px;margin-top:-6px}
+.note{font-size:15px;color:var(--ink2);margin-top:22px;max-width:60ch}
+
+/* closing */
+.close{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-block:64px}
+.close h2{max-width:18ch}
+footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--ink2);font-size:15px}
+footer .wrap{display:flex;gap:16px 40px;flex-wrap:wrap;justify-content:space-between}
+footer b{color:var(--ink);font-weight:600}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:0;gap:0}
+  .copy{padding-block:8px 8px}
+  .gwrap{order:2;margin-top:12px}
+  .globe{height:min(92vw,560px);min-height:0}
+  .data{grid-template-columns:1fr;gap:36px}
+  .users{grid-template-columns:1fr}
+  .user+.user{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .user{padding:20px 0}
+}
+@media (max-width:640px){
+  .nav a.l{display:none}
+  h1{font-size:38px}
+  .fig b{font-size:42px}
+  section{padding-block:52px}
+  .eras{grid-template-columns:1fr;gap:18px}
+  .bars svg{height:180px}
+  .key{grid-template-columns:repeat(2,auto)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="./"><svg width="24" height="24" viewBox="0 0 26 26" fill="none" stroke="#16212b" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="13" r="10.5"/><ellipse cx="13" cy="13" rx="4.6" ry="10.5"/><path d="M2.5 13h21M4.5 7.5h17M4.5 18.5h17"/></svg>Sudan's Exports</a>
+    <a class="l" href="#eras">Three eras</a>
+    <a class="l" href="#data">The data</a>
+    <a class="l" href="paper/Sudan%20exports%202003-2026%20paper.pdf">Paper</a>
+    <a class="l" href="https://github.com/ALKAMELGIS/Sudan_Exports">GitHub</a>
+    <a class="btn sm" href="web/">Open the map</a>
+  </nav>
+</header>
+<div class="rule" aria-hidden="true"><i style="flex:9;background:var(--oil)"></i><i style="flex:11;background:var(--gold)"></i><i style="flex:4;background:var(--war)"></i></div>
+
+<main>
+  <div class="wrap hero">
+    <div class="copy">
+      <h1>Who buys what Sudan sells</h1>
+      <p class="lede">Every buyer and every good in Sudan's recorded exports from 2003 to 2026, rebuilt from the Central Bank of Sudan's trade digests and drawn on one map.</p>
+      <div class="fig"><b id="tot">US$2.64 bn</b><span id="totl">exported in 2025, the last full year</span></div>
+      <p class="sent" id="sent">The UAE took 35% and Egypt 27%. Gold was 58% of everything sold.</p>
+      <div class="acts">
+        <a class="btn" href="web/">Enter the map <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="txt" href="#eras">How the trade changed</a>
+      </div>
+    </div>
+    <figure class="gwrap">
+      <div class="globe" id="globe" role="img" aria-label="Globe showing Sudan's export buyers in 2025, coloured by the good each bought most, with routes from Port Sudan"></div>
+      <figcaption><span class="cap" id="cap">2025 · drag to turn</span><span class="key" id="key"></span></figcaption>
+    </figure>
+  </div>
+
+  <section class="band" id="eras">
+    <div class="wrap">
+      <h2>Oil, then gold, then war</h2>
+      <p class="intro">Sudan changed what it sells twice in twenty years, and each time the buyers changed with it. Bars show recorded exports each year; the darker part is petroleum, and the faded bars of 2023 and 2026 are part years.</p>
+      <div class="bars"><svg id="bars" role="img" aria-label="Sudan's recorded exports by year, 2003 to 2026, split into petroleum and other goods"></svg></div>
+      <div class="eras">
+        <div class="era" style="border-color:var(--oil)"><h3>The oil era</h3><div class="yrs">2003–2011</div><p>Crude oil was <b>87%</b> of exports on average, and China bought <b>73%</b> of everything. Exports peaked at <b>US$11.7 bn</b> in 2008.</p></div>
+        <div class="era" style="border-color:var(--gold)"><h3>The gold era</h3><div class="yrs">2012–2022</div><p>South Sudan took the oil fields with it. Exports fell to <b>US$3.4 bn</b> in 2012 and gold took oil's place, sold almost entirely to the UAE. In 2018 the basket was the broadest it has been.</p></div>
+        <div class="era" style="border-color:var(--war)"><h3>The war years</h3><div class="yrs">2023–2026</div><p>Recorded gold sales moved from the UAE toward Egypt, which took <b>79%</b> of gold in the first half of 2026.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Built to answer plain questions</h2>
+      <p class="intro">No account, no download, no statistics package. Pick a year, a quarter or a good, and point at a country.</p>
+      <div class="users">
+        <div class="user"><h3>Citizens and students</h3><q>What does Sudan sell, and to whom?</q><p>Open the map on today's view and read the sentence under the total. Every figure links back to the digest it came from.</p></div>
+        <div class="user"><h3>Traders and exporters</h3><q>Who else buys sesame or livestock?</q><p>Tick a good to paint only its buyers, then compare each country's basket with Sudan's overall exports.</p></div>
+        <div class="user"><h3>Investors and analysts</h3><q>How dependent is Sudan on one buyer?</q><p>Press Play on the era timeline to watch 24 years go by, or switch on the trend view to see whose purchases are rising.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="data">
+    <div class="wrap data">
+      <div>
+        <h2>Every number checks against the source</h2>
+        <p class="intro">Each year comes from one issue of the <i>Foreign Trade Statistical Digest</i>. A figure entered the dataset only when it agreed with the totals printed in the same issue. Nothing is estimated.</p>
+        <ul class="checks">
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0f4c81" stroke-width="2"><path d="m3 8 3.5 3.5L13 5"/></svg>Goods add up to the printed total</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0f4c81" stroke-width="2"><path d="m3 8 3.5 3.5L13 5"/></svg>Petroleum plus non-petroleum equals the total</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0f4c81" stroke-width="2"><path d="m3 8 3.5 3.5L13 5"/></svg>Named buyers plus “other countries” equal the total</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0f4c81" stroke-width="2"><path d="m3 8 3.5 3.5L13 5"/></svg>Unit prices are plausible for each good</li>
+        </ul>
+        <p class="note">Figures are as first published and cover official exports only; smuggled gold is not in them. 2023 covers January–March only, and 2026 covers January–September, with buyers for January–June.</p>
+      </div>
+      <div class="files">
+        <a href="web/"><b>Interactive map</b><span>web</span><small>Globe or Equal Earth map, five flow styles, quarters, trends</small></a>
+        <a href="paper/Sudan%20exports%202003-2026%20paper.pdf"><b>Research paper</b><span>PDF · 31 pages</span><small>Concentration, structural breaks and the war's effect on trade</small></a>
+        <a href="paper/Sudan%20exports%202003-2026%20paper.docx"><b>Paper with editable charts</b><span>DOCX</span><small>The same paper, with native Word charts</small></a>
+        <a href="https://github.com/ALKAMELGIS/Sudan_Exports/tree/main/data"><b>Dataset</b><span>JSON · CSV</span><small>By buyer, by good, by quarter, with every source PDF listed</small></a>
+        <a href="https://github.com/ALKAMELGIS/Sudan_Exports"><b>Code</b><span>GitHub · MIT</span><small>Rebuild the data, the analysis, the figures and the paper</small></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap close">
+    <h2>See where the trade went this year</h2>
+    <a class="btn" href="web/">Enter the map <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Mohamed Alkamel</b>, Senior GIS Analyst, Khartoum, Sudan<br>Alkamelgis@gmail.com · +971 55 351 2142 · +249 92 009 7574</div>
+    <div>Source: Central Bank of Sudan, <i>Foreign Trade Statistical Digest</i>, 2003–2026<br>Code MIT · data CC BY 4.0 · outlines Natural Earth</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+(async function () {
+  if (!window.d3 || !window.topojson) return;
+  const [world, data] = await Promise.all([fetch('web/world.json').then(r => r.json()), fetch('web/data.json').then(r => r.json())]);
+  const Y = data.years, C = data.commodities;
+  const OVR = {USA:[-98,39],FRA:[2.5,46.6],RUS:[40,56],NOR:[9,61],CAN:[-100,56],GBR:[-2,53],IDN:[113,-1],MYS:[102,4],CHN:[108,33],IND:[79,22],JPN:[138,36],NLD:[5.3,52.2],ITA:[12.5,42.5],GRC:[22,39.5],DNK:[9.5,56],HKG:[114.2,22.3],SGP:[103.8,1.35],BHR:[50.55,26.07]};
+  const SHORT = {CHN:'China',ARE:'UAE',SAU:'Saudi Arabia',USA:'United States',GBR:'United Kingdom',KOR:'South Korea',TUR:'Türkiye'};
+  const nm = i => SHORT[i] || (data.names[i] || [i, i])[1];
+  const PS = [37.22, 19.62];
+  const feats = topojson.feature(world, world.objects.countries).features;
+  const cent = {}; feats.forEach(f => cent[f.id] = OVR[f.id] || d3.geoCentroid(f));
+
+  // ---- hero numbers from the data (last full year)
+  const yr = Y.filter(y => y.period === 'Jan-Dec' || !y.period).map(y => y.year).filter(y => y <= 2025).pop() || 2025;
+  const Yr = Y.find(y => y.year === yr), tot = Yr.total;
+  const buyers = Object.entries(Yr.countries).sort((a, b) => b[1] - a[1]);
+  const goods = Object.entries(Yr.commodities).sort((a, b) => b[1] - a[1]);
+  const pc = v => Math.round(v * 100) + '%';
+  document.getElementById('tot').textContent = 'US$' + (tot / 1e6).toFixed(2) + ' bn';
+  document.getElementById('totl').textContent = 'exported in ' + yr + ', the last full year';
+  document.getElementById('sent').textContent = `The ${nm(buyers[0][0])} took ${pc(buyers[0][1] / tot)} and ${nm(buyers[1][0])} ${pc(buyers[1][1] / tot)}. ${C[goods[0][0]].en} was ${pc(goods[0][1] / tot)} of everything sold.`;
+
+  // ---- globe
+  const host = document.getElementById('globe');
+  const svg = d3.select(host).insert('svg', ':first-child');
+  const proj = d3.geoOrthographic().clipAngle(90).precision(.4), path = d3.geoPath(proj);
+  const main = {}; Object.entries(Yr.cc || {}).forEach(([k, g]) => { const e = Object.entries(g).sort((a, b) => b[1] - a[1])[0]; if (e) main[k] = e[0]; });
+  const col = k => (C[main[k]] || C.other || {color: '#a6adb4'}).color;
+  const vmax = buyers[0][1], tint = v => .35 + .65 * Math.sqrt(v / vmax);
+  const defs = svg.append('defs');
+  const sh = defs.append('radialGradient').attr('id', 'sh').attr('cx', '38%').attr('cy', '34%').attr('r', '75%');
+  sh.append('stop').attr('offset', '0%').attr('stop-color', '#ffffff');
+  sh.append('stop').attr('offset', '100%').attr('stop-color', '#dfe5ea');
+  const pat = defs.append('pattern').attr('id', 'hatch').attr('width', 5).attr('height', 5).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)');
+  pat.append('rect').attr('width', 5).attr('height', 5).attr('fill', '#e2cfa5'); pat.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 5).attr('stroke', '#a8874f').attr('stroke-width', 1.2);
+  const sphere = svg.append('path').datum({type: 'Sphere'}).attr('fill', 'url(#sh)').attr('stroke', '#c7d0d8');
+  const grat = svg.append('path').datum(d3.geoGraticule10()).attr('fill', 'none').attr('stroke', '#d6dde3').attr('stroke-width', .6);
+  const land = svg.append('g').selectAll('path').data(feats).join('path')
+    .attr('fill', d => d.id === 'SDN' ? 'url(#hatch)' : Yr.countries[d.id] ? d3.interpolateRgb('#ffffff', col(d.id))(tint(Yr.countries[d.id])) : '#ffffff')
+    .attr('stroke', '#c3cbd3').attr('stroke-width', .5);
+  const top = buyers.slice(0, 18);
+  const wmax = Math.sqrt(vmax);
+  const arcs = svg.append('g').attr('fill', 'none').attr('stroke-linecap', 'round').selectAll('path').data(top).join('path')
+    .attr('stroke', d => col(d[0])).attr('stroke-opacity', .85).attr('stroke-width', d => .8 + 5 * Math.sqrt(d[1]) / wmax)
+    .datum(d => ({d, line: {type: 'LineString', coordinates: d3.range(0, 1.0001, .04).map(d3.geoInterpolate(PS, cent[d[0]] || PS))}}));
+  const port = svg.append('g');
+  port.append('circle').attr('r', 5).attr('fill', '#16212b').attr('stroke', '#fff').attr('stroke-width', 2);
+  const labs = svg.append('g').attr('font-family', 'Source Sans 3, system-ui, sans-serif').selectAll('g').data(buyers.slice(0, 8)).join('g');
+  labs.append('text').attr('font-size', 14).attr('font-weight', 700).attr('fill', '#16212b').attr('stroke', '#eef1f3').attr('stroke-width', 4).attr('paint-order', 'stroke').attr('x', 8).attr('y', -6).text(d => nm(d[0]));
+  labs.append('text').attr('font-size', 13).attr('fill', '#53606b').attr('stroke', '#eef1f3').attr('stroke-width', 4).attr('paint-order', 'stroke').attr('x', 8).attr('y', 9).text(d => pc(d[1] / tot));
+  labs.append('circle').attr('r', 2.5).attr('fill', '#16212b');
+
+  // key: goods that lead at least one buyer this year
+  const used = [...new Set(Object.values(main))].filter(k => C[k]).sort((a, b) => (Yr.commodities[b] || 0) - (Yr.commodities[a] || 0)).slice(0, 6);
+  document.getElementById('key').innerHTML = used.map(k => `<span><i style="background:${C[k].color}"></i>${C[k].en}</span>`).join('');
+
+  let rot = [-48, -16, 0];
+  function size() {
+    const w = host.clientWidth, h = host.clientHeight, r = Math.min(w, h) / 2 - 10;
+    svg.attr('viewBox', `0 0 ${w} ${h}`); proj.translate([w / 2, h / 2]).scale(r);
+  }
+  function draw() {
+    proj.rotate(rot);
+    sphere.attr('d', path); grat.attr('d', path); land.attr('d', path);
+    arcs.attr('d', d => path(d.line));
+    const p = proj(PS), vis = c => d3.geoDistance(c, [-rot[0], -rot[1]]) < Math.PI / 2 - .05;
+    port.attr('transform', `translate(${p})`).attr('display', vis(PS) ? null : 'none');
+    const boxes = [];
+    labs.each(function (d) {
+      const c = cent[d[0]], el = d3.select(this);
+      if (!c || !vis(c)) return el.attr('display', 'none');
+      const [px, py] = proj(c), w = nm(d[0]).length * 7.6 + 12;
+      // try right, then left of the point; drop the label if both collide with a bigger buyer's
+      const opts = [[px, py - 20, px + w, py + 14, 'start', 8, 0], [px, py - 54, px + w, py - 20, 'start', 8, -34], [px - w, py - 20, px, py + 14, 'end', -8, 0],
+                    [px, py + 14, px + w, py + 48, 'start', 8, 34], [px - w, py + 14, px, py + 48, 'end', -8, 34]];
+      const ok = opts.find(([a, b, c2, d2]) => !boxes.some(([e, f, g, h]) => a < g && c2 > e && b < h && d2 > f));
+      if (!ok) return el.attr('display', 'none');
+      boxes.push(ok); el.attr('display', null).attr('transform', `translate(${px},${py})`);
+      el.selectAll('text').attr('text-anchor', ok[4]).attr('x', ok[5]).attr('dy', ok[6]);
+    });
+  }
+  size(); draw();
+  window.addEventListener('resize', () => { size(); draw(); });
+
+  // slow drift east and back, paused while dragging; still for reduced motion
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let drag = false, t0 = performance.now();
+  svg.call(d3.drag().on('start', () => drag = true).on('drag', e => { const k = 75 / proj.scale(); rot = [rot[0] + e.dx * k, Math.max(-60, Math.min(60, rot[1] - e.dy * k)), 0]; draw(); })
+    .on('end', () => { drag = false; t0 = performance.now(); base = rot[0]; }));
+  let base = rot[0];
+  if (!still) d3.timer(() => { if (drag || document.hidden) return; const s = (performance.now() - t0) / 1000; rot = [base + 14 * Math.sin(s / 9), rot[1], 0]; draw(); });
+
+  // ---- era bars
+  const bs = d3.select('#bars'), bw = bs.node().clientWidth, bh = bs.node().clientHeight, m = {t: 10, r: 0, b: 26, l: 0};
+  const x = d3.scaleBand().domain(Y.map(y => y.year)).range([m.l, bw - m.r]).padding(.18);
+  const yv = d3.scaleLinear().domain([0, d3.max(Y, y => y.total) / 1e6]).nice().range([bh - m.b, m.t]);
+  const era = y => y <= 2011 ? '#3a434b' : y <= 2022 ? '#c9a227' : '#b63a2f';
+  const g = bs.append('g');
+  [4, 8, 12].forEach(v => { if (v > yv.domain()[1]) return; g.append('line').attr('x1', 0).attr('x2', bw).attr('y1', yv(v)).attr('y2', yv(v)).attr('stroke', 'rgba(22,33,43,.08)');
+    g.append('text').attr('x', 0).attr('y', yv(v) - 5).attr('font-size', 13).attr('fill', '#8a95a0').text('US$' + v + ' bn'); });
+  const yrs = g.selectAll('g.y').data(Y).join('g').attr('transform', d => `translate(${x(d.year)},0)`);
+  yrs.append('rect').attr('y', d => yv(d.total / 1e6)).attr('height', d => yv(0) - yv(d.total / 1e6)).attr('width', x.bandwidth()).attr('fill', d => era(d.year)).attr('opacity', d => d.period && d.period !== 'Jan-Dec' ? .45 : .35);
+  yrs.append('rect').attr('y', d => yv((d.petroleum || 0) / 1e6)).attr('height', d => yv(0) - yv((d.petroleum || 0) / 1e6)).attr('width', x.bandwidth()).attr('fill', d => era(d.year));
+  yrs.append('text').attr('x', x.bandwidth() / 2).attr('y', bh - 8).attr('text-anchor', 'middle').attr('font-size', 12.5).attr('fill', '#53606b').attr('font-variant-numeric', 'tabular-nums').text(d => bw < 600 ? (d.year % 4 === 3 ? d.year : '') : "'" + String(d.year).slice(2));
+  yrs.append('title').text(d => `${d.year}: US$${(d.total / 1e6).toFixed(2)} bn${d.period && d.period !== 'Jan-Dec' ? ' (' + d.period + ')' : ''}`);
+  // align the era rules under the bars
+  const eras = document.querySelector('.eras');
+  if (bw >= 600) eras.style.gridTemplateColumns = `${x(2012) - x(2003)}px ${x(2023) - x(2012)}px 1fr`;
+})();
+</script>
+</body>
+</html>
