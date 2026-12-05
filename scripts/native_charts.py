@@ -3,13 +3,13 @@
 Each chart is a DrawingML chart part (word/charts/chartN.xml) with its data in an
 embedded Excel workbook, so it can be restyled and its data edited in Word.
 """
-import io, json, re, sys, zipfile
+import io, json, os, re, sys, zipfile
 from xml.sax.saxutils import escape
 import numpy as np, pandas as pd
 from openpyxl import Workbook
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
-DOCX = f'{ROOT}/paper/Sudan exports 2003-2026 paper.docx'
+DOCX = f"{ROOT}/paper/{os.environ.get('DOCX_NAME', 'Sudan exports 2003-2026 paper.docx')}"
 DATA = sys.argv[2] if len(sys.argv) > 2 else 'web/data.json'
 TAB = f'{ROOT}/data/csv/' if len(sys.argv) <= 3 else sys.argv[3]
 EMU = 914400

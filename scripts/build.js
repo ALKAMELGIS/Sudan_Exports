@@ -8,7 +8,15 @@ const {
 } = require('docx');
 
 const ROOT = process.cwd();
-const src = fs.readFileSync(path.join(ROOT, 'scripts/paper.txt'), 'utf8').split('\n');
+let src = fs.readFileSync(path.join(ROOT, 'scripts/paper.txt'), 'utf8').split('\n');
+// ANON=1 builds the anonymised review copy: no name, affiliation, repository links, contributions or acknowledgements
+const ANON = process.env.ANON === '1';
+if (ANON) {
+  const drop = new Set(['HEAD|Author contributions', 'HEAD|Acknowledgements']);
+  src = src.filter((l, i) => !drop.has(l) && !drop.has(src[i - 1]))
+    .map(l => l.replace(/https:\/\/github\.com\/ALKAMELGIS\/Sudan_Exports/g, '[repository link removed for anonymised review]')
+               .replace(/https:\/\/alkamelgis\.github\.io\/Sudan_Exports\/?/g, '[link removed for anonymised review]'));
+}
 const FONT = 'Times New Roman', SANS = 'Arial';
 const INK = '16212B', GREY = '53606B', RULE = '16212B', LIGHT = 'D2D9DF', BAND = 'F2F4F6';
 const PAGE_W = 11906, MARGIN = 1440, TEXT_W = PAGE_W - 2 * MARGIN; // A4, 1 inch margins
@@ -217,6 +225,7 @@ function heatTable(caption) {
 
 // ---------- body ----------
 const front = [], body = [];
+
 let meta = {}, inRefs = false, refs = [], appendix = [];
 let target = body;
 const H = (text, level) => new Paragraph({ heading: level, children: [new TextRun({ text })], keepNext: true });
@@ -246,10 +255,8 @@ for (const raw of src) {
 // ---------- front matter ----------
 front.push(new Paragraph({ children: [new TextRun({ text: 'Research article', font: SANS, size: 17, color: GREY, bold: true })], spacing: { after: 160 } }));
 front.push(new Paragraph({ children: [new TextRun({ text: meta.TITLE[0], font: FONT, size: 36, bold: true, color: INK })], spacing: { after: 240, line: 300 } }));
-front.push(new Paragraph({ children: [new TextRun({ text: meta.AUTHORS[0], font: FONT, size: 24 })], spacing: { after: 60 } }));
-front.push(new Paragraph({ children: [new TextRun({ text: meta.AFFIL[0], font: FONT, size: 18, color: GREY, italics: true })], spacing: { after: 240 }, border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: RULE, space: 8 } } }));
-front.push(new Paragraph({ children: [new TextRun({ text: 'Highlights', font: SANS, size: 20, bold: true })], spacing: { before: 120, after: 80 } }));
-meta.HIGHLIGHTS.forEach(h => front.push(new Paragraph({ numbering: { reference: 'hl', level: 0 }, children: [new TextRun({ text: h, font: FONT, size: 20 })], spacing: { after: 40, line: 264 } })));
+if (!ANON) front.push(new Paragraph({ children: [new TextRun({ text: meta.AUTHORS[0], font: FONT, size: 24 })], spacing: { after: 60 } }));
+front.push(new Paragraph({ children: [new TextRun({ text: ANON ? 'Author details removed for anonymised review' : meta.AFFIL[0], font: FONT, size: 18, color: GREY, italics: true })], spacing: { after: 240 }, border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: RULE, space: 8 } } }));
 front.push(new Paragraph({ children: [new TextRun({ text: 'Abstract', font: SANS, size: 20, bold: true })], spacing: { before: 240, after: 80 } }));
 front.push(P(meta.ABSTRACT[0], { run: { size: 20 }, line: 264 }));
 front.push(new Paragraph({ children: [new TextRun({ text: 'Keywords: ', font: SANS, size: 18, bold: true }), new TextRun({ text: meta.KEYWORDS[0], font: FONT, size: 20, italics: true })], spacing: { before: 120, after: 120 }, border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: RULE, space: 8 } } }));
@@ -258,7 +265,7 @@ front.push(new Paragraph({ children: [new TextRun({ text: 'JEL classification: '
 const refParas = [H('References', HeadingLevel.HEADING_1), ...refs.sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' })).map(r => new Paragraph({ children: runs(r, { size: 19 }), indent: { left: 400, hanging: 400 }, spacing: { after: 80, line: 252 }, alignment: AlignmentType.LEFT }))];
 
 const doc = new Document({
-  creator: 'Mohamed Alkamel', title: meta.TITLE[0], description: 'Research article on Sudan\'s export destinations, 2003–2026',
+  creator: ANON ? '' : 'Mohamed Alkamel', title: meta.TITLE[0], description: 'Research article on Sudan\'s export destinations, 2003–2026',
   styles: {
     default: { document: { run: { font: FONT, size: 22, color: INK } } },
     paragraphStyles: [
@@ -275,4 +282,4 @@ const doc = new Document({
     children: [...front, new Paragraph({ children: [new PageBreak()] }), ...body, ...refParas, new Paragraph({ children: [new PageBreak()] }), ...appendix]
   }]
 });
-Packer.toBuffer(doc).then(b => { const out = path.join(ROOT, 'paper', 'Sudan exports 2003-2026 paper.docx'); fs.writeFileSync(out, b); console.log('wrote', out, b.length); });
+Packer.toBuffer(doc).then(b => { const out = path.join(ROOT, 'paper', ANON ? 'Sudan exports 2003-2026 paper anonymised.docx' : 'Sudan exports 2003-2026 paper.docx'); fs.writeFileSync(out, b); console.log('wrote', out, b.length); });
