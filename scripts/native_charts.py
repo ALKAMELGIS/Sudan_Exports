@@ -96,6 +96,24 @@ for gk, title in [('gold', 'Gold'), ('livestock', 'Livestock'), ('sesame', 'Sesa
     specs['goods_' + gk] = dict(type='bar', grouping='stacked', cats=gy, w=3.1, h=2.55, legend='t', gap=25, title=title,
         y=dict(title='Share of the good (%)', min=0, max=100, major=20, fmt='0'), x=dict(rot=-5400000, skip=2), series=ser)
 
+
+# ------------------------------------------------------------------ pies: three snapshot years
+PIE_YEARS = [2008, 2018, 2025]
+for yr in PIE_YEARS:
+    i = [y['year'] for y in Y].index(yr)
+    cats = [k for k in comp if comp[k][i] >= 0.05]
+    vals = [round(comp[k][i], 2) for k in cats]
+    specs[f'pie_goods_{yr}'] = dict(type='pie', cats=cats, w=2.05, h=2.2, legend='none', title=str(yr), min_label=5,
+        series=[dict(name=f'Share of exports, {yr} (%)', values=vals, color='C3C9CF', pts={j: GC[k] for j, k in enumerate(cats)})])
+CC = {'CHN': 'B63A2F', 'JPN': '6F97C2', 'ARE': 'C9A227', 'IDN': '8E6FB0', 'SAU': '2F7D4F', 'EGY': '0F4C81', 'OMN': '7B4A2A'}
+for yr in PIE_YEARS:
+    y = next(z for z in Y if z['year'] == yr); t = y.get('ctotal') or y['total']
+    top = sorted(y['countries'].items(), key=lambda kv: -kv[1])[:4]
+    cats = [nm(k) for k, _ in top] + ['All others']
+    vals = [round(v / t * 100, 2) for _, v in top]; vals.append(round(100 - sum(vals), 2))
+    specs[f'pie_buyers_{yr}'] = dict(type='pie', cats=cats, w=2.05, h=2.2, legend='none', title=str(yr), min_label=5,
+        series=[dict(name=f'Share of exports, {yr} (%)', values=vals, color='C3C9CF', pts={j: CC.get(k, '9AA4AE') for j, (k, _) in enumerate(top)} | {len(top): 'C3C9CF'})])
+
 # ------------------------------------------------------------------ XML
 NS = 'xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
 def col_letter(i): return 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[i]
@@ -147,10 +165,31 @@ def val_ax(ax, cross, y, pos='l', crosses='autoZero', grid=True, between='betwee
     return (f'<c:valAx><c:axId val="{ax}"/><c:scaling>{sc}</c:scaling><c:delete val="0"/><c:axPos val="{pos}"/>{GRID if grid else ""}{rich(y["title"], 800, -5400000) if y.get("title") else ""}'
             f'<c:numFmt formatCode="{escape(y.get("fmt", "General"))}" sourceLinked="0"/><c:majorTickMark val="none"/><c:minorTickMark val="none"/><c:tickLblPos val="nextTo"/>'
             f'<c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>{txpr(750)}<c:crossAx val="{cross}"/>{cr}<c:crossBetween val="{between}"/>{mu}</c:valAx>')
+
+def pie_xml(sp):
+    s = sp['series'][0]; cats = sp['cats']; col = 'B'
+    edge = '<a:ln w="12700"><a:solidFill><a:srgbClr val="FFFFFF"/></a:solidFill></a:ln>'
+    dpts = ''.join(f'<c:dPt><c:idx val="{k}"/><c:bubble3D val="0"/><c:spPr><a:solidFill><a:srgbClr val="{c}"/></a:solidFill>{edge}</c:spPr></c:dPt>' for k, c in s['pts'].items())
+    hide = ''.join(f'<c:dLbl><c:idx val="{k}"/><c:delete val="1"/></c:dLbl>' for k, v in enumerate(s['values']) if v < sp.get('min_label', 5))
+    light = {'C3C9CF', '6F97C2', 'C9A227', 'D4A20F', 'F28C28', '4A90C2'}
+    dark = ''.join(f'<c:dLbl><c:idx val="{k}"/><c:numFmt formatCode="0%" sourceLinked="0"/><c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>{txpr(750, bold=True, color="16212B")}<c:dLblPos val="ctr"/>'
+                   '<c:showLegendKey val="0"/><c:showVal val="0"/><c:showCatName val="0"/><c:showSerName val="0"/><c:showPercent val="1"/><c:showBubbleSize val="0"/></c:dLbl>'
+                   for k, c in s['pts'].items() if c in light and s['values'][k] >= sp.get('min_label', 5))
+    hide = ''.join(sorted([hide] + [dark]))  # keep both; order fixed below
+    items = {}
+    for m in re.finditer(r'<c:dLbl><c:idx val="(\d+)"/>.*?</c:dLbl>', hide): items[int(m.group(1))] = m.group(0)
+    hide = ''.join(items[k] for k in sorted(items))
+    lbls = (f'<c:dLbls>{hide}<c:numFmt formatCode="0%" sourceLinked="0"/><c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>{txpr(750, bold=True, color="FFFFFF")}<c:dLblPos val="ctr"/>'
+            '<c:showLegendKey val="0"/><c:showVal val="0"/><c:showCatName val="0"/><c:showSerName val="0"/><c:showPercent val="1"/><c:showBubbleSize val="0"/>'
+            '<c:showLeaderLines val="1"/></c:dLbls>')
+    ser = f'<c:ser><c:idx val="0"/><c:order val="0"/>{tx_xml(s["name"], col)}{fill_sp(s["color"])}{dpts}{lbls}{cat_xml(cats)}{val_xml(s["values"], col)}</c:ser>'
+    return f'<c:pieChart><c:varyColors val="1"/>{ser}<c:firstSliceAng val="0"/></c:pieChart>'
 def chart_xml(sp):
     t, cats, ser = sp['type'], sp['cats'], sp['series']
     x = sp.get('x', {})
-    if t == 'bar':
+    if t == 'pie':
+        body, axes = pie_xml(sp), ''
+    elif t == 'bar':
         body = (f'<c:barChart><c:barDir val="col"/><c:grouping val="{sp.get("grouping", "clustered")}"/><c:varyColors val="0"/>' + ''.join(ser_xml('bar', i, s, cats) for i, s in enumerate(ser)) +
                 f'<c:gapWidth val="{sp.get("gap", 50)}"/>' + ('<c:overlap val="100"/>' if sp.get('grouping') in ('stacked', 'percentStacked') else '<c:overlap val="-10"/>') + '<c:axId val="101"/><c:axId val="102"/></c:barChart>')
         axes = cat_ax(101, 102, x) + val_ax(102, 101, sp['y'])
@@ -188,7 +227,7 @@ doc = files['word/document.xml'].decode('utf8')
 rels = files['word/_rels/document.xml.rels'].decode('utf8')
 ct = files['[Content_Types].xml'].decode('utf8')
 n = 0
-for key in re.findall(r'§CHART:([a-z_]+)§', doc):
+for key in re.findall(r'§CHART:([a-z_0-9]+)§', doc):
     sp = specs[key]; n += 1; rid = f'rIdChart{n}'
     files[f'word/charts/chart{n}.xml'] = chart_xml(sp).encode('utf8')
     files[f'word/charts/_rels/chart{n}.xml.rels'] = (f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'

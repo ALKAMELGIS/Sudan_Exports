@@ -162,11 +162,29 @@ function capPara(caption) {
 }
 const ph = key => new Paragraph({ children: [new TextRun({ text: '§CHART:' + key + '§' })], alignment: AlignmentType.CENTER, spacing: { before: 120, after: 60 }, keepNext: true, keepLines: true });
 function chartFig(key, caption) { return [ph(key), capPara(caption)]; }
-function chartGrid(keys, cols, caption) {
+function swatchKey(spec, per = 4) {
+  // legend under a chart grid: real shaded swatch cells, labels beside them, items in equal columns
+  const items = spec.split(';').map(x => x.split('=')), sw = 300, lw = Math.floor(TEXT_W / per) - sw;
+  const nb = { style: BorderStyle.NONE, size: 0, color: 'FFFFFF' }, ol = { style: BorderStyle.SINGLE, size: 2, color: 'B9C3CC' };
+  const cell = (w, o) => new TableCell({ width: { size: w, type: WidthType.DXA }, verticalAlign: VerticalAlign.CENTER,
+    borders: o.fill ? { top: ol, bottom: ol, left: ol, right: ol } : { top: nb, bottom: nb, left: nb, right: nb },
+    margins: { top: 30, bottom: 30, left: o.fill ? 0 : 90, right: 0 }, shading: o.fill ? { type: ShadingType.CLEAR, color: 'auto', fill: o.fill } : undefined,
+    children: [new Paragraph({ keepNext: true, keepLines: true, spacing: { after: 0, line: 220 }, children: [new TextRun({ text: o.text || '', font: SANS, size: 15, color: INK })] })] });
+  const rows = [];
+  for (let i = 0; i < items.length; i += per) {
+    const r = items.slice(i, i + per); while (r.length < per) r.push(['', '']);
+    rows.push(new TableRow({ cantSplit: true, children: r.flatMap(([t, c]) => [c ? cell(sw, { fill: c }) : cell(sw, {}), cell(lw, { text: t })]) }));
+  }
+  const W = Array(per).fill([sw, lw]).flat();
+  return [new Table({ width: { size: W.reduce((a, c) => a + c, 0), type: WidthType.DXA }, columnWidths: W, layout: TableLayoutType.FIXED,
+    borders: { top: nb, bottom: nb, left: nb, right: nb, insideHorizontal: nb, insideVertical: nb }, rows }),
+    new Paragraph({ keepNext: true, spacing: { after: 0, line: 120 }, children: [] })];
+}
+function chartGrid(keys, cols, caption, key) {
   const none = { style: BorderStyle.NONE, size: 0, color: 'FFFFFF' }, b = { top: none, bottom: none, left: none, right: none };
   const W = Math.floor(TEXT_W / cols), rows = [];
   for (let i = 0; i < keys.length; i += cols) rows.push(new TableRow({ cantSplit: true, children: keys.slice(i, i + cols).map(k => new TableCell({ width: { size: W, type: WidthType.DXA }, borders: b, margins: { top: 40, bottom: 40, left: 0, right: 0 }, children: [ph(k)] })) }));
-  return [new Table({ width: { size: W * cols, type: WidthType.DXA }, columnWidths: Array(cols).fill(W), layout: TableLayoutType.FIXED, borders: { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none }, rows }), capPara(caption)];
+  return [new Table({ width: { size: W * cols, type: WidthType.DXA }, columnWidths: Array(cols).fill(W), layout: TableLayoutType.FIXED, borders: { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none }, rows }), ...(key ? swatchKey(key) : []), capPara(caption)];
 }
 function heatTable(caption) {
   const yrs = D.years, tot = {};
@@ -210,7 +228,7 @@ for (const raw of src) {
   if (tag === 'REF') { refs.push(rest.join('|')); continue; }
   if (tag === 'APPENDIX') { target = appendix; target.push(H(rest[0], HeadingLevel.HEADING_1)); continue; }
   if (tag === 'CHART') { target.push(...chartFig(rest[0], rest[1])); continue; }
-  if (tag === 'CHARTGRID') { target.push(...chartGrid(rest[0].split(','), +rest[1], rest[2])); continue; }
+  if (tag === 'CHARTGRID') { target.push(...chartGrid(rest[0].split(','), +rest[1], rest[2], rest[3])); continue; }
   if (tag === 'HEAT') { target.push(...heatTable(rest[0])); continue; }
   if (tag === 'FIG') { target.push(...figure(rest[0], rest[1], rest[2] === 'narrow')); continue; }
   if (tag === 'TAB') { target.push(...TABLES[rest[0]](rest[1], rest[2])); continue; }
