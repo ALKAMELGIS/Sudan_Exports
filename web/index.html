@@ -110,6 +110,15 @@ table.t th{font-weight:700;text-align:right;padding-left:14px;font-size:17px}
 .chn{color:var(--ink2);font-size:14px}
 .credit{position:absolute;left:max(30px,env(safe-area-inset-left,0px));bottom:6px;font:600 14px var(--sans);color:var(--ink2);text-decoration:underline;text-underline-offset:3px;z-index:2}
 #status{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink2);font-size:18px}
+#loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .35s ease,visibility .35s}
+#loader.done{opacity:0;visibility:hidden}
+#loader .in{width:min(340px,80vw);display:grid;gap:14px;justify-items:start}
+#loader .nm{display:flex;align-items:center;gap:10px;font:700 26px/1 var(--serif);letter-spacing:-.01em}
+#loader .bar{width:100%;height:3px;background:var(--track);position:relative;overflow:hidden}
+#loader .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--ink);transition:width .2s}
+#loader .rule{display:flex;width:100%;height:3px}#loader .rule i{height:100%}
+#loader .msg{font-size:15px;color:var(--ink2);font-variant-numeric:tabular-nums}
+#loader a{color:var(--ink)}
 svg text{font-family:var(--sans)}
 .halo{paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:3px;stroke-linejoin:round}
 .sc{font-family:var(--sans);font-weight:600;letter-spacing:.14em}
@@ -159,6 +168,12 @@ svg text{font-family:var(--sans)}
 }
 </style>
 
+<div id="loader" role="status" aria-live="polite"><div class="in">
+ <div class="nm"><svg width="24" height="24" viewBox="0 0 26 26" fill="none" stroke="#16212b" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="13" r="10.5"/><ellipse cx="13" cy="13" rx="4.6" ry="10.5"/><path d="M2.5 13h21M4.5 7.5h17M4.5 18.5h17"/></svg>Sudan's Exports</div>
+ <div class="rule" aria-hidden="true"><i style="flex:9;background:#3a434b"></i><i style="flex:11;background:#c9a227"></i><i style="flex:4;background:#b63a2f"></i></div>
+ <div class="bar"><i id="ldbar"></i></div>
+ <div class="msg" id="ldmsg">Loading 24 years of trade data</div>
+</div></div>
 <div class="app">
  <div id="map"><div id="status">Loading the globe</div></div>
 
@@ -262,7 +277,18 @@ function inHL(y,iso){const h=S.hl||S.lock;if(!h)return true;const v=CUR.vm[iso];
  return h.t==='band'?CUR.bi(v)===h.v:(topGood(y,iso)||'none')===h.v}
 function patt(c){const id='p'+d3.color(c).formatHex().slice(1);if(!document.getElementById(id)){const p=G.defs.append('pattern').attr('id',id).attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse');p.append('rect').attr('width',5).attr('height',5).attr('fill','#fff');p.append('rect').attr('x',.6).attr('y',.6).attr('width',3.8).attr('height',3.8).attr('fill',c)}return `url(#${id})`}
 
-Promise.all(['data.json','world.json','flags.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,w,fl])=>{F=fl;init(d,w)}).catch(()=>{$('#status').textContent='The data could not be loaded'});
+// full-screen loader: nothing half-built is shown; the page appears once the globe is drawn
+const LD={got:0,all:770000};
+function ldSet(f,t){const b=document.getElementById('ldbar');if(b)b.style.width=(f*100).toFixed(1)+'%';if(t){const m=document.getElementById('ldmsg');if(m)m.textContent=t}}
+function ldFail(){const m=document.getElementById('ldmsg');if(m)m.innerHTML='The data could not be loaded. Check your connection and <a href="">try again</a>.'}
+async function getJSON(f){const r=await fetch(f);if(!r.ok)throw new Error(f);
+ if(!r.body||!r.body.getReader)return r.json();
+ const rd=r.body.getReader(),parts=[];for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);LD.got+=value.length;ldSet(Math.min(.95,LD.got/LD.all))}
+ return JSON.parse(await new Blob(parts).text())}
+if(!window.d3||!window.topojson)ldFail();
+else Promise.all(['data.json','world.json','flags.json'].map(getJSON)).then(([d,w,fl])=>{ldSet(.97,'Drawing the globe');
+ requestAnimationFrame(()=>{try{F=fl;init(d,w)}catch(e){console.error(e);ldFail();return}
+  ldSet(1);requestAnimationFrame(()=>requestAnimationFrame(()=>{const l=document.getElementById('loader');l.classList.add('done');setTimeout(()=>l.remove(),400)}))})}).catch(ldFail);
 
 const Y=()=>D.years[S.i];
 const full=y=>y.period==='Jan-Dec';
