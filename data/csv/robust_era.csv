@@ -1,0 +1,4 @@
+era,hhi,hhi_norm,hhi_sqrt,top5,goods_hhi_exgold,n
+Oil era,0.551,0.543,0.741,0.911,0.751,55.556
+Gold era,0.267,0.255,0.51,0.861,0.207,60.364
+War years,0.273,0.259,0.521,0.868,0.245,50.0

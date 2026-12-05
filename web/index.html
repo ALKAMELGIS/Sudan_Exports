@@ -1,0 +1,590 @@
+<title>Sudan's Exports Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a public trade reference, reading model borrowed from wherewelive.bogachev.fr, identity of its own
+   IDEA a shipping ledger for Sudan: the origin in desert sand, buyers in Red Sea blue, every column capped with the good it mostly bought
+   PICTURE large shaded globe, gridded buyer fills, 3D value columns with goods-coloured caps, lifted arcs from Port Sudan, era-marked timeline
+   COLOUR fixed light world: #eceff1 ground, white land, Sudan sand #e2cfa5, blues #d6e2ee to #0f4c81, goods colours only where they carry meaning
+   TYPE Source Serif 4 display + Source Sans 3 text
+   LAYOUT floating panel top left, nav top right, flag chart along the bottom over the globe; phone: globe, panel, chart */
+:root{color-scheme:light;--bg:#eceff1;--ink:#16212b;--ink2:#53606b;--ink3:#8a95a0;--track:#dde2e7;--land:#ffffff;--border:#d2d9df;--blue:#0f4c81;--blue2:#0f4c81;--btn:#16212b;--sel:#16212b;--sand:#e2cfa5;--sand2:#a8874f;--serif:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:var(--bg)}
+body{color:var(--ink);font:16px/1.4 var(--sans);overflow:hidden}
+button,select,input{font:inherit;color:inherit}
+.app{position:relative;height:100%}
+#map{position:absolute;inset:0}#map svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#map svg:active{cursor:grabbing}
+.panel{position:absolute;left:max(30px,env(safe-area-inset-left,0px));top:30px;width:430px;z-index:2;max-height:calc(100% - 290px);overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;padding-right:10px}
+.title{display:flex;align-items:center;gap:12px;border:0;background:none;padding:0;cursor:pointer}
+.title b{font:700 38px/1 var(--serif);letter-spacing:-.015em}
+.title svg{flex:none}
+.search{font:600 20px var(--sans);border:0;border-bottom:2px solid var(--ink);background:transparent;padding:4px 0;width:260px;outline:none}
+.big{display:inline-block;font:700 64px/.95 var(--serif);letter-spacing:-.03em;margin-top:18px;border-bottom:3px solid var(--blue);padding-bottom:4px;font-variant-numeric:lining-nums}
+.sub{color:var(--ink2);font-size:17px;margin-top:6px}
+.sent{font:600 21px/1.32 var(--serif);margin-top:14px;max-width:390px;letter-spacing:-.005em}
+.sent a{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;cursor:pointer}
+.when{display:flex;align-items:center;gap:10px;margin-top:18px}
+.when button.ar{border:0;background:none;padding:2px;cursor:pointer;color:var(--ink2)}
+.when b{font:700 22px var(--serif);min-width:3ch}
+.play{display:flex;align-items:center;gap:6px;border:1.5px solid var(--ink);background:none;padding:3px 10px 3px 8px;cursor:pointer;font:600 14px var(--sans);border-radius:2px}
+.play:hover{background:rgba(22,33,43,.06)}
+.play[aria-pressed=true]{background:var(--ink);color:#fff}
+.when select{border:0;border-bottom:1px dotted var(--ink2);background:transparent;padding:0 2px;font-size:16px;color:var(--ink2);cursor:pointer}
+#yearbars{display:flex;gap:2px;align-items:flex-end;height:34px;width:360px;max-width:100%;margin-top:10px}
+.eras{position:relative;width:360px;max-width:100%;height:30px;font-size:13px;color:var(--ink2)}
+.eras span{position:absolute;top:4px;border-top:2px solid;padding-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#yearbars button{flex:1;border:0;padding:0;background:#b9c6d3;cursor:pointer;min-height:2px}
+#yearbars button[aria-pressed=true]{background:var(--blue)}
+#yearbars button.partial{opacity:.45}
+table.t{border-collapse:collapse;margin-top:10px;font-size:16px}
+table.t td{padding:2px 0;vertical-align:middle}
+table.t .l{color:var(--ink2);text-align:right;padding-right:14px;white-space:nowrap;cursor:pointer}
+table.t .l.h{cursor:default}
+table.t .bx{width:22px;text-align:left}
+.cb{width:15px;height:15px;border:1.5px solid var(--ink);display:inline-block;vertical-align:-2px;position:relative}
+.cb.on::after{content:"";position:absolute;inset:2px;background:var(--ink)}
+.trk{position:relative;width:88px;height:11px;background:var(--track)}
+.trk i{position:absolute;left:0;top:0;bottom:0}
+.trk u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+table.t .v{text-align:right;padding-left:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t .c{text-align:right;padding-left:14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t th{font-weight:700;text-align:right;padding-left:14px;font-size:17px}
+.dots{position:relative;width:88px;height:12px}
+.dots i{position:absolute;top:3px;width:6px;height:6px;border-radius:50%;background:#c7ced5}
+.dots i.on{background:var(--blue)}
+.foot{color:var(--ink2);font-size:14px;margin:4px 0 0}
+.more{border:0;background:none;color:var(--ink2);padding:0;cursor:pointer;font-size:14px;text-decoration:underline dotted;text-underline-offset:3px}
+.sws{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px}
+.sw{display:flex;align-items:center;gap:10px;cursor:pointer;font:600 16px var(--sans);border:0;background:none;padding:0}
+.sw span.k{width:40px;height:22px;border:1.5px solid var(--ink);position:relative;flex:none}
+.sw span.k::after{content:"";position:absolute;left:3px;top:3px;width:13px;height:13px;background:var(--ink);transition:transform .15s}
+.sw[aria-pressed=true] span.k::after{transform:translateX(18px);background:var(--blue)}
+
+.story{position:absolute;left:clamp(470px,24vw,520px);top:24px;background:var(--btn);color:#fff;border:0;border-radius:2px;padding:10px 16px;font:600 15px var(--sans);display:flex;gap:12px;align-items:center;cursor:pointer;z-index:2}
+.app.zoomed .panel,.app.zoomed .chart,.app.zoomed .lg{background:rgba(236,239,241,.92);box-shadow:0 0 0 14px rgba(236,239,241,.92)}
+.app.zoomed .nav,.app.zoomed .credit{background:rgba(236,239,241,.92);box-shadow:0 0 0 8px rgba(236,239,241,.92)}
+.panel,.chart,.lg,.nav{transition:background-color .2s,box-shadow .2s}
+.nav,.panel,.ch,.lg{text-shadow:0 0 2px var(--bg),0 0 6px var(--bg)}
+.nav{position:absolute;right:max(26px,env(safe-area-inset-right,0px));top:26px;display:flex;align-items:center;gap:26px;z-index:2;font-size:17px}
+.nav button{border:0;background:none;padding:0;cursor:pointer;display:flex;gap:7px;align-items:center}
+.nav .off span{text-decoration:underline dotted;text-underline-offset:4px}
+.nav .on{font-weight:700}
+.nav .ab{letter-spacing:.16em;font-size:15px}
+.zoom{position:absolute;right:max(30px,env(safe-area-inset-right,0px));top:112px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.zoom{align-items:center}
+.zoom button{border:0;background:none;width:32px;height:32px;cursor:pointer;padding:0;display:grid;place-items:center;border-radius:2px}
+.zoom button:hover{background:rgba(22,33,43,.07)}
+.zl{font:600 13px var(--sans);color:var(--ink2);font-variant-numeric:tabular-nums}
+.side{position:absolute;top:46%;z-index:2;border:0;background:none;cursor:pointer;padding:8px}
+#prev{left:460px}#next{right:90px}
+.lg{position:absolute;right:max(30px,env(safe-area-inset-right,0px));bottom:228px;z-index:2;font-size:14px;color:var(--ink);width:250px;display:flex;flex-direction:column;gap:1px}
+.lg{background:rgba(236,239,241,.86);box-shadow:0 0 0 10px rgba(236,239,241,.86)}
+.lgh{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;color:var(--ink2)}
+.lgh button{border:0;background:none;padding:0;cursor:pointer;font:400 14px var(--sans);color:var(--ink);text-decoration:underline;text-decoration-color:rgba(22,33,43,.35);text-underline-offset:3px}
+.lgh button[aria-pressed=true]{font-weight:700;text-decoration:none}
+.lr{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:8px;border:0;background:none;padding:3px 6px;margin:0 -6px;cursor:pointer;text-align:left;font:400 14px var(--sans);color:var(--ink);border-radius:2px}
+.lr:hover,.lr.on{background:rgba(22,33,43,.07)}
+.lr.on span{font-weight:700}
+.lr i{height:12px;display:block;box-shadow:inset 0 0 0 .5px rgba(22,33,43,.25)}
+.lr em{font-style:normal;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.lgn{color:var(--ink2);font-size:13px;margin-top:4px}
+.lgc{align-self:flex-start;border:0;background:none;padding:0;margin-top:6px;cursor:pointer;color:var(--blue);font:600 13px var(--sans);text-decoration:underline;text-underline-offset:3px}
+.chart{position:absolute;left:max(30px,env(safe-area-inset-left,0px));right:max(30px,env(safe-area-inset-right,0px));bottom:30px;height:222px;z-index:2;pointer-events:none}
+.chart>*{pointer-events:auto}
+.ch{display:flex;align-items:center;gap:22px;font-size:18px}
+.ch .col{border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center;gap:10px;font:700 19px var(--serif)}
+.ch .ax{border:0;background:none;padding:0;cursor:pointer;display:flex;gap:6px;align-items:center;font-size:17px}
+.ch .ax i{width:12px;height:12px;display:inline-block}
+.ch .ax span{text-decoration:underline;text-underline-offset:3px}
+.ch select{border:0;background:transparent;font-size:16px;cursor:pointer}
+.ch .sz{display:flex;gap:22px;padding-left:6px;border-left:1px solid var(--border)}
+.ch .sz button{border:0;background:none;padding:0;cursor:pointer;font-size:17px}
+.ch .sz button[aria-pressed=false]{text-decoration:underline;text-underline-offset:3px;font-weight:400}
+.ch .sz button[aria-pressed=true]{font-weight:700}
+#chips{position:absolute;left:0;right:0;top:34px;bottom:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+#chips svg{height:100%;display:block}
+.chn{color:var(--ink2);font-size:14px}
+.credit{position:absolute;left:max(30px,env(safe-area-inset-left,0px));bottom:6px;font:600 14px var(--sans);color:var(--ink2);text-decoration:underline;text-underline-offset:3px;z-index:2}
+#status{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink2);font-size:18px}
+svg text{font-family:var(--sans)}
+.halo{paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:3px;stroke-linejoin:round}
+.sc{font-family:var(--sans);font-weight:600;letter-spacing:.14em}
+.tip{position:absolute;pointer-events:none;z-index:3}
+@keyframes ship{to{stroke-dashoffset:calc(-1 * var(--g))}}
+.ship{animation:ship 2s linear infinite}
+@media (prefers-reduced-motion:reduce){.ship{animation:none}}
+.fs{position:absolute;right:max(26px,env(safe-area-inset-right,0px));top:66px;z-index:2;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;gap:4px 14px;font-size:15px;text-shadow:0 0 2px var(--bg),0 0 6px var(--bg)}
+.app.zoomed .fs{background:rgba(236,239,241,.92);box-shadow:0 0 0 8px rgba(236,239,241,.92)}
+.fs>span{color:var(--ink2);margin-right:2px}
+.fs button{border:0;background:none;padding:0;cursor:pointer;font:400 15px var(--sans);color:var(--ink);text-decoration:underline;text-decoration-color:rgba(22,33,43,.35);text-underline-offset:3px}
+.fs button[aria-pressed=true]{font-weight:700;text-decoration:none}
+.fs button:disabled{opacity:.4;cursor:default}
+.about{position:fixed;inset:0;background:rgba(20,30,40,.25);z-index:5;display:flex;justify-content:flex-end}
+.sheet{background:var(--bg);width:min(720px,100%);height:100%;overflow:auto;padding:36px max(36px,env(safe-area-inset-right,0px)) 48px 40px}
+.sheet h2{font:700 40px/1.05 var(--serif);letter-spacing:-.015em;margin:0 0 10px}
+.sheet h3{font:700 23px/1.15 var(--serif);margin:30px 0 8px}
+.sheet p,.sheet li{font-size:18px;line-height:1.5;max-width:64ch}
+.sheet ul{padding-left:20px}
+.sheet a{color:var(--blue2)}
+.sheet table{border-collapse:collapse;width:100%;font-size:16px}
+.sheet th{text-align:left;font-weight:700;border-bottom:1.5px solid var(--ink);padding:6px 8px}
+.sheet td{border-bottom:1px solid var(--border);padding:6px 8px}
+.num{text-align:right!important;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.x{border:0;background:none;cursor:pointer;padding:6px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:1100px){.story{display:none}#prev{left:20px;top:auto;bottom:260px}}
+@media(max-width:860px){
+ html,body{height:auto;overflow:auto}
+ .app{height:auto;display:flex;flex-direction:column}
+ #map{position:relative;height:68svh;min-height:420px;order:1}
+ .panel{position:static;width:auto;order:2;padding:20px max(18px,env(safe-area-inset-left,0px)) 10px}
+ .big{font-size:64px}
+ .chart{position:relative;left:auto;right:auto;bottom:auto;order:3;height:auto;margin:10px 18px}
+ .credit{position:static;order:4;margin:8px 18px 24px}
+ .lg{position:relative;order:2;right:auto;bottom:auto;width:auto;margin:12px 18px 0}
+ #chips{position:relative;top:0;height:200px;margin-top:10px}
+ .chn{width:100%}
+ .nav{gap:16px;top:14px;right:14px}
+ .fs{top:46px;right:14px;left:14px;font-size:14px}
+ .panel{max-height:none;overflow:visible}
+ .zoom{top:120px;right:20px}
+ .side{top:auto;bottom:auto}
+ #prev{display:none}#next{display:none}
+ .ch{flex-wrap:wrap;gap:10px 16px}.ch .sz{margin-left:0}
+}
+</style>
+
+<div class="app">
+ <div id="map"><div id="status">Loading the globe</div></div>
+
+ <aside class="panel" aria-label="Controls">
+  <button class="title" id="title" title="Search a country (press /)"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#1c2630" stroke-width="1.6"><circle cx="13" cy="13" r="10.5"/><ellipse cx="13" cy="13" rx="4.6" ry="10.5"/><path d="M2.5 13h21M4.5 7.5h17M4.5 18.5h17"/></svg><b id="tname">World</b><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1c2630" stroke-width="1.8"><path d="m3 6 5 5 5-5"/></svg></button>
+  <input class="search" id="q" list="clist" placeholder="Type a country" autocomplete="off" hidden>
+  <datalist id="clist"></datalist>
+  <div><span class="big" id="big">—</span></div>
+  <div class="sub" id="bigsub"></div>
+  <div class="sent" id="sent"></div>
+  <div class="when"><button class="ar" id="yprev" aria-label="Previous year"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 2 3 8l6 6"/></svg></button><b id="ylab">—</b><button class="ar" id="ynext" aria-label="Next year"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 2 6 6-6 6"/></svg></button><button class="play" id="play" aria-label="Play the years"><svg width="12" height="12" viewBox="0 0 12 12"><path id="playico" d="M2 1v10l9-5z" fill="currentColor"/></svg><span id="playt">Play</span></button><select id="per" aria-label="Report"></select></div>
+  <div id="yearbars" aria-label="Years"></div><div class="eras" id="eras"></div>
+  <table class="t" id="tbl"></table>
+  <p class="foot" id="tfoot"></p>
+  <div class="sws"><button class="sw" id="swflow" aria-pressed="true"><span class="k"></span>Flows from Port Sudan</button><button class="sw" id="swcorr" aria-pressed="false"><span class="k"></span>Trend over time</button></div>
+ </aside>
+
+ <button class="story" id="story">The story, 2003 to 2026 <svg width="10" height="14" viewBox="0 0 10 14" fill="none" stroke="#fff" stroke-width="2"><path d="m2 1 6 6-6 6"/></svg></button>
+
+ <nav class="nav">
+  <button id="pglobe"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#1c2630" stroke-width="1.5"><circle cx="10" cy="10" r="8.2"/><path d="M4 5.5c2 1 3 .3 4 1.8s-.5 2.6 1 3.6 2.6-.4 3.2 1.4-1 3 .3 4.4M12.5 2.3c-.5 1.4.4 2 1.6 2.4s1.8 1.4 3.8 1"/></svg><span>Globe</span></button>
+  <button id="pflat"><svg width="28" height="16" viewBox="0 0 28 16" fill="none" stroke="#1c2630" stroke-width="1.4"><path d="M3 2h22c2 4 2 8 0 12H3C1 10 1 6 3 2Z"/><path d="M7 5c2 0 3 2 5 1s3-2 5 0 3 1 5 0M6 10c3 1 4-1 7 0s4 1 8-1"/></svg><span>Equal Earth</span></button>
+  <button class="ab" id="aboutb">ABOUT</button>
+ </nav>
+
+<div class="fs" id="fs"><span>Flow</span><button data-v="arc">Arcs</button><button data-v="ribbon">Ribbons</button><button data-v="dots">Moving</button><button data-v="routes">Sea routes</button><button data-v="lines">Straight</button></div>
+ <div class="zoom"><button id="zin" aria-label="Zoom in" title="Zoom in (+)"><svg width="20" height="20" viewBox="0 0 20 20" stroke="#1c2630" stroke-width="1.8"><path d="M10 3v14M3 10h14"/></svg></button><span id="zlev" class="zl">1.0×</span><button id="zout" aria-label="Zoom out" title="Zoom out (−)"><svg width="20" height="20" viewBox="0 0 20 20" stroke="#1c2630" stroke-width="1.8"><path d="M3 10h14"/></svg></button><button id="zreset" aria-label="Reset zoom" title="Reset zoom (0)"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#16212b" stroke-width="1.6"><path d="M3 7V3h4M17 7V3h-4M3 13v4h4M17 13v4h-4"/></svg></button></div>
+ <button class="side" id="prev" aria-label="Previous country" hidden><svg width="18" height="30" viewBox="0 0 18 30" fill="none" stroke="#1c2630" stroke-width="2"><path d="M15 2 3 15l12 13"/></svg></button>
+ <button class="side" id="next" aria-label="Next country" hidden><svg width="18" height="30" viewBox="0 0 18 30" fill="none" stroke="#1c2630" stroke-width="2"><path d="m3 2 12 13L3 28"/></svg></button>
+
+ <div class="lg" id="lg"></div>
+
+ <section class="chart" id="chart" aria-label="Buyers chart">
+  <div class="ch"><button class="col" id="chcol"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1c2630" stroke-width="1.8"><path id="chev" d="m3 6 5 5 5-5"/></svg><span id="chtitle">Share of exports</span></button>
+   <button class="ax" id="chgood" title="Next good"><i id="chsw"></i><span id="chgoodt">All goods</span><svg width="10" height="14" viewBox="0 0 10 14" fill="none" stroke="#1c2630" stroke-width="1.8"><path d="m2 1 6 6-6 6"/></svg></button>
+   <select id="reg" aria-label="Region"><option value="all">All countries</option><option>Middle East</option><option>Africa</option><option>Asia</option><option>Europe</option><option>Americas</option><option>Oceania</option></select>
+   <div class="sz"><button id="szv" aria-pressed="true">Ranked</button><button id="sze" aria-pressed="false">By region</button></div><span class="chn" id="chnote"></span></div>
+  <div id="chips"></div>
+ </section>
+ <a class="credit" id="credit" href="https://cbos.gov.sd/en/publication-type/foreign-trade-statistical-digest" target="_blank" rel="noopener">Central Bank of Sudan, 2003–2026</a>
+ <div class="tip" id="tip" hidden></div>
+</div>
+
+<div class="about" id="about" hidden>
+ <div class="sheet" role="dialog" aria-label="About this map">
+  <div style="display:flex;justify-content:space-between;align-items:start;gap:16px"><h2 id="abt">Where Sudan's exports go</h2><button class="x" id="aboutx" aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" stroke="#1c2630" stroke-width="1.8"><path d="M3 3l12 12M15 3 3 15"/></svg></button></div>
+  <div id="storyText">
+   <p>For twenty years Sudan has sold most of what it makes to one buyer at a time. Until 2011 that buyer was China, taking crude oil: between 65% and 82% of all exports each year, worth $11.67bn at the 2008 peak. When South Sudan left in July 2011 the oil left with it, and exports fell to $3.37bn in 2012.</p>
+   <p>Gold took oil's place, and the United Arab Emirates bought nearly all of it: by 2024 the UAE took 53% of everything Sudan sold. Livestock went to Saudi Arabia, sesame and groundnuts to China, cotton to Egypt, Türkiye and Pakistan, gum arabic to France and the United States, and those markets barely moved for two decades.</p>
+   <p>The war that began in April 2023 broke the pattern again. Only one digest was published for 2023. Shipments to the UAE collapsed after July 2025, and in the first half of 2026 Egypt bought $1.0bn of $1.82bn, most of it gold. From January to September 2026 exports reached $3.81bn, with crude oil back at $512m.</p>
+  </div>
+  <h3>How to read it</h3>
+  <ul>
+   <li>Each blue column stands on a buying country. The taller and darker it is, the more that country paid Sudan in the chosen year, report and goods. Countries are filled in the same five blues.</li>
+   <li>Flows leave Port Sudan for each buyer, and their width follows the value. Five styles: arcs lifted off the globe; ribbons that taper from Port Sudan to the buyer; moving shipments, denser and faster for bigger flows; sea routes through the Red Sea, Suez, Bab el-Mandeb, Hormuz and Malacca (drawn for reading, not tracked ships); and straight lines on the surface.</li>
+   <li>Point at a country and a ring of coloured slices splits its purchases by good. Click a country to open it; the arrows at the sides, or the Left and Right keys, step through buyers in order. Esc, or a click on empty sea, returns to the world.</li>
+   <li>Tick goods in the panel to paint only those on the map. Several can be on at once. With one good chosen, the chart at the bottom places each buyer by the share of its purchases that good makes up; with all goods, by its share of Sudan's exports.</li>
+   <li>"Trend over time" colours each buyer by the Pearson correlation between its yearly purchases and time across all complete years: blue rising, red falling. With goods ticked, it correlates each buyer's purchases with Sudan's total sales of those goods.</li>
+  </ul>
+  <h3>Data and limits</h3>
+  <ul>
+   <li>Every figure comes from the Central Bank of Sudan's Foreign Trade Statistical Digest, one issue a year from 2003 to 2026, as first published, in US dollars converted from the digest's thousands.</li>
+   <li>2023: only the first-quarter digest was published. 2026: totals and goods cover January to September; buyers come from the half-year digest, January to June, because the September issue lists only regional groups.</li>
+   <li>Later digests revised 2013 down to $4.79bn, 2019 down to $3.73bn and 2025 up to $3.22bn; the map keeps the first-published figures.</li>
+   <li>The country by goods table could not be read for 2003 and 2009 to 2011, and covers only the largest buyers in 2006, 2007 and 2021 to 2023. From 2004 to 2020 it has one column for crude oil and products together.</li>
+   <li>Quarterly figures by country are summed from the monthly tables and in some years cover only the largest buyers. Buyers the digest groups as "other countries" have no column.</li>
+   <li>The tables were read from the PDFs by machine and reconciled with each year's printed totals; every year's goods and buyers add up to within 3% of its total.</li>
+  </ul>
+  <h3 id="ledh">Buyers</h3>
+  <div class="scroll"><table><thead><tr><th>#</th><th>Country</th><th class="num">US$ m</th><th class="num">Share</th><th>Main good</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <h3>Sources</h3>
+  <ul id="src"></ul>
+  <p style="font-size:15px;color:var(--ink2)">Country outlines: Natural Earth via world-atlas. Flags: flag-icons. Design and reading model after Where We Live, and Where We Don't, Alexander Bogachev, 2026.</p>
+ </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PS=[37.22,19.62],KRT=[32.53,15.59];
+const OVR={USA:[-98,39],FRA:[2.5,46.6],RUS:[40,56],NOR:[9,61],CAN:[-100,56],GBR:[-2,53],IDN:[113,-1],MYS:[102,4],CHN:[108,33],IND:[79,22],JPN:[138,36],NLD:[5.3,52.2],ITA:[12.5,42.5],GRC:[22,39.5],DNK:[9.5,56],HKG:[114.2,22.3],SGP:[103.8,1.35],BHR:[50.55,26.07],MLT:[14.4,35.9],MUS:[57.5,-20.2],SYC:[55.5,-4.6],COM:[43.3,-11.7]};
+const SHORT={CHN:'China',ARE:'UAE',USA:'United States',GBR:'United Kingdom',KOR:'South Korea',COD:'DR Congo',RUS:'Russia',IRN:'Iran',SYR:'Syria',TZA:'Tanzania',CZE:'Czechia',SWZ:'Eswatini',TWN:'Taiwan',HKG:'Hong Kong',TUR:'Türkiye'};
+const money=v=>v==null||!isFinite(v)?'—':v>=1e6?'$'+(v/1e6).toFixed(2)+'bn':v>=1e3?'$'+(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0})+'m':'$'+Math.round(v).toLocaleString('en')+'k';
+const mill=v=>v==null?'—':(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0});
+const pc=x=>x==null||!isFinite(x)?'—':x>0&&x<.01?'<1%':(x*100).toLocaleString('en',{maximumFractionDigits:0})+'%';
+const S={i:0,per:'all',coms:[],flow:true,corr:false,proj:'globe',rot:[-36,-14],k:1,tx:0,ty:0,sel:null,hov:null,group:false,playing:false,fs:'arc',cb:'good',hl:null,lock:null,reg:'all',more:false,chart:true};
+let ZP=d3.zoomIdentity,D,F={},feats,names={},cent={},svg,G={},proj,Wd=1200,Ht=800,raf=0,order=[],R=400,C=[600,400];
+const BL=['#d6e2ee','#a9c2dc','#6f97c2','#3a6ea5','#0f4c81'];
+const DIV=['#b2182b','#ef8a62','#efe9e4','#67a9cf','#2166ac'];
+const VP=['#fde9b5','#f6b35b','#e3713a','#b63a2f','#6b1f3d'];
+const TINT=[.45,.6,.74,.87,1];
+let CUR={vm:{},bi:()=>0,b:[]};
+const topGood=(y,iso)=>(mix(y,iso)[0]||[])[0]||null;
+function colOf(y,iso){const v=CUR.vm[iso];if(!(v>0))return null;const i=CUR.bi(v);
+ if(S.cb==='good'){const k=S.coms.length===1?S.coms[0]:topGood(y,iso);return k?d3.interpolateRgb('#ffffff',ccol(k))(TINT[i]):d3.interpolateRgb('#ffffff','#8a95a0')(TINT[i])}
+ return VP[i]}
+function inHL(y,iso){const h=S.hl||S.lock;if(!h)return true;const v=CUR.vm[iso];if(!(v>0))return false;
+ return h.t==='band'?CUR.bi(v)===h.v:(topGood(y,iso)||'none')===h.v}
+function patt(c){const id='p'+d3.color(c).formatHex().slice(1);if(!document.getElementById(id)){const p=G.defs.append('pattern').attr('id',id).attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse');p.append('rect').attr('width',5).attr('height',5).attr('fill','#fff');p.append('rect').attr('x',.6).attr('y',.6).attr('width',3.8).attr('height',3.8).attr('fill',c)}return `url(#${id})`}
+
+Promise.all(['data.json','world.json','flags.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,w,fl])=>{F=fl;init(d,w)}).catch(()=>{$('#status').textContent='The data could not be loaded'});
+
+const Y=()=>D.years[S.i];
+const full=y=>y.period==='Jan-Dec';
+const qOf=y=>S.per==='all'?null:(y.quarters||[]).find(q=>q.q===S.per);
+const nm=iso=>SHORT[iso]||names[iso]?.[1]||iso;
+const cname=k=>D.commodities[k]?.en||k.replace(/_/g,' ');
+const ccol=k=>D.commodities[k]?.color||'#9aa5ae';
+const flag=(iso,w,h)=>F[iso]?`<img src="${F[iso]}" width="${w}" height="${h}" alt="" style="vertical-align:-3px;box-shadow:0 0 0 .5px rgba(0,0,0,.25)">`:'';
+function val(y,iso){const q=qOf(y);if(q)return q.countries?.[iso]??null;
+ if(S.coms.length){const c=y.cc?.[iso];if(!c)return null;let s=0,f=false;for(const k of S.coms)if(c[k]!=null){s+=c[k];f=true}return f?s:null}
+ return y.countries?.[iso]??null}
+function viewTotal(y){const q=qOf(y);if(q)return q.total;if(S.coms.length)return S.coms.reduce((s,k)=>s+(y.commodities?.[k]||0),0);return y.total}
+function rows(y){
+ const q=qOf(y);const isos=new Set([...Object.keys(y.countries||{}),...Object.keys(y.cc||{}),...(q?Object.keys(q.countries||{}):[])]);
+ const rs=[...isos].map(iso=>({iso,v:val(y,iso)})).filter(r=>r.v>0).sort((a,b)=>b.v-a.v);
+ let tot=viewTotal(y);if(y.cperiod&&!q)tot=S.coms.length?rs.reduce((s,r)=>s+r.v,0):y.ctotal;
+ return rs.map((r,i)=>({...r,rank:i+1,share:tot?r.v/tot:null}))}
+function prevFull(){for(let j=S.i-1;j>=0;j--)if(full(D.years[j]))return D.years[j];return null}
+function mix(y,iso){return Object.entries(y.cc?.[iso]||{}).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1])}
+function periodText(y){return full(y)?'Full year':y.period==='Jan-Mar'?'January to March':y.period==='Jan-Sep'?'January to September':y.period}
+function goods(y){return Object.entries(y.commodities||{}).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1])}
+function corrMap(){
+ const ys=D.years.filter(full),out={};
+ const xs=S.coms.length?ys.map(y=>S.coms.reduce((s,k)=>s+(y.commodities?.[k]||0),0)):ys.map(y=>y.year),mx=d3.mean(xs);
+ const all=new Set();ys.forEach(y=>Object.keys(y.countries||{}).forEach(k=>all.add(k)));
+ for(const iso of all){const v=ys.map(y=>y.countries?.[iso]??0);if(v.filter(x=>x>0).length<4)continue;
+  const my=d3.mean(v);let a=0,b=0,c=0;for(let j=0;j<v.length;j++){a+=(xs[j]-mx)*(v[j]-my);b+=(xs[j]-mx)**2;c+=(v[j]-my)**2}
+  if(b&&c)out[iso]=a/Math.sqrt(b*c)}
+ return out}
+function bands(vals){const v=vals.filter(x=>x>0).sort(d3.ascending);if(v.length<5)return[1e3,1e4,1e5,1e6];return[.4,.65,.82,.93].map(p=>d3.quantile(v,p))}
+
+function init(d,w){
+ D=d;$('#status').remove();names=D.names||{};
+ feats=topojson.feature(w,w.objects.countries).features;
+ feats.forEach(f=>{cent[f.id]=OVR[f.id]||d3.geoCentroid(f)});
+ Object.keys(OVR).forEach(k=>{if(!cent[k])cent[k]=OVR[k]});
+ let j=D.years.length-1;while(j>0&&!full(D.years[j]))j--;S.i=j;
+ $('#clist').innerHTML=Object.keys(names).filter(k=>cent[k]).sort((a,b)=>nm(a).localeCompare(nm(b))).map(k=>`<option value="${esc(nm(k))}">`).join('');
+ const openSearch=()=>{$('#title').hidden=true;const q=$('#q');q.hidden=false;q.value='';q.focus()};
+ $('#title').onclick=openSearch;
+ $('#q').onchange=e=>{const t=e.target.value.trim().toLowerCase();const k=Object.keys(names).find(k=>nm(k).toLowerCase()===t||names[k][1]?.toLowerCase()===t);if(k){select(k);e.target.blur()}};
+ $('#q').onblur=()=>{$('#q').hidden=true;$('#title').hidden=false};
+ $('#yprev').onclick=()=>step(-1);$('#ynext').onclick=()=>step(1);
+ let timer=null;const stop=()=>{clearInterval(timer);timer=null;S.playing=false;$('#play').setAttribute('aria-pressed','false');$('#playico').setAttribute('d','M2 1v10l9-5z');$('#playt').textContent='Play'};
+ $('#play').onclick=()=>{if(timer){stop();return}
+  if(S.i>=D.years.length-1){S.i=0;S.per='all';update()}
+  S.playing=true;$('#play').setAttribute('aria-pressed','true');$('#playico').setAttribute('d','M2 1h3v10H2zM7 1h3v10H7z');$('#playt').textContent='Pause';
+  timer=setInterval(()=>{if(S.i>=D.years.length-1){stop();return}S.i++;S.per='all';update()},matchMedia('(prefers-reduced-motion:reduce)').matches?2200:1400)};
+ G.stop=stop;
+ $('#per').onchange=e=>{S.per=e.target.value;if(S.per!=='all')S.coms=[];update()};
+ $('#swflow').onclick=()=>{S.flow=!S.flow;update()};
+ $('#fs').querySelectorAll('button').forEach(b=>b.onclick=()=>{S.fs=b.dataset.v;S.flow=true;update()});$('#swcorr').onclick=()=>{S.corr=!S.corr;update()};
+ $('#pglobe').onclick=()=>{S.proj='globe';S.k=1;update()};$('#pflat').onclick=()=>{S.proj='flat';S.k=1;S.tx=S.ty=0;update()};
+ $('#prev').onclick=()=>stepC(-1);$('#next').onclick=()=>stepC(1);
+ const openAbout=()=>{$('#about').hidden=false;$('#aboutx').focus()};
+ $('#aboutb').onclick=openAbout;$('#story').onclick=openAbout;
+ $('#aboutx').onclick=()=>$('#about').hidden=true;$('#about').onclick=e=>{if(e.target.id==='about')$('#about').hidden=true};
+ $('#chcol').onclick=()=>{S.chart=!S.chart;update()};
+ $('#chgood').onclick=()=>{const g=goods(Y()).slice(0,8).map(e=>e[0]);const cur=S.coms.length===1?g.indexOf(S.coms[0]):-1;S.coms=cur+1<g.length?[g[cur+1]]:[];S.per='all';update()};
+ $('#reg').onchange=e=>{S.reg=e.target.value;update()};
+ $('#szv').onclick=()=>{S.group=false;update()};$('#sze').onclick=()=>{S.group=true;update()};
+ window.addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT'){if(e.key==='Escape')e.target.blur();return}
+  if(e.key==='/'){e.preventDefault();openSearch()}
+  else if(e.key==='Escape'){if(!$('#about').hidden)$('#about').hidden=true;else{S.sel=null;S.k=1;update()}}
+  else if(S.sel&&e.key==='ArrowRight')stepC(1);else if(S.sel&&e.key==='ArrowLeft')stepC(-1)});
+ svg=d3.select('#map').append('svg').attr('role','img').attr('aria-label','Globe of the buyers of Sudan\'s exports');
+ const defs=svg.append('defs');G.defs=defs;
+ const rg=defs.append('radialGradient').attr('id','sph').attr('cx','38%').attr('cy','32%').attr('r','75%');
+ rg.append('stop').attr('offset','0%').attr('stop-color','#f4f6f8');rg.append('stop').attr('offset','70%').attr('stop-color','#dee5eb');rg.append('stop').attr('offset','100%').attr('stop-color','#cbd6e0');
+ BL.forEach((c,i)=>{const p=defs.append('pattern').attr('id','g'+i).attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse');p.append('rect').attr('width',5).attr('height',5).attr('fill','#fff');p.append('rect').attr('x',.6).attr('y',.6).attr('width',3.8).attr('height',3.8).attr('fill',c)});
+ const ph=defs.append('pattern').attr('id','hs').attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse');ph.append('rect').attr('width',5).attr('height',5).attr('fill','#f6f0e3');ph.append('path').attr('d','M0 5L5 0').attr('stroke','#a8874f').attr('stroke-width',.9);
+ G.globe=svg.append('path');G.grat=svg.append('path').attr('fill','none').attr('stroke','rgba(28,38,48,.06)');
+ G.c=svg.append('g');G.f=svg.append('g').attr('fill','none');G.cn=svg.append('g').attr('pointer-events','none');G.col=svg.append('g');G.l=svg.append('g').attr('pointer-events','none');G.ring=svg.append('g').attr('pointer-events','none');
+ let dragged=false;
+ const hov=(iso)=>{if(S.hov===iso)return;S.hov=iso;panel();draw();chips()};
+ G.c.selectAll('path').data(feats).join('path').attr('stroke','var(--border)').attr('stroke-width',.6)
+  .on('pointerenter',(e,f)=>hov(f.id)).on('pointerleave',()=>hov(null)).on('click',(e,f)=>{if(!dragged)select(f.id)});
+ // one zoom behaviour for mouse wheel, trackpad, pinch, drag and double-click
+ const zm=d3.zoom().scaleExtent([.6,12]).clickDistance(4)
+  .on('start',()=>{dragged=false})
+  .on('zoom',e=>{const t=e.transform,dk=t.k/ZP.k,se=e.sourceEvent;
+   if(Math.abs(dk-1)<1e-6){const dx=t.x-ZP.x,dy=t.y-ZP.y;if(dx||dy)dragged=true;
+    if(S.proj==='globe'){const k=70/proj.scale();S.rot=[S.rot[0]+dx*k,Math.max(-80,Math.min(80,S.rot[1]-dy*k))]}else{S.tx+=dx;S.ty+=dy}}
+   else{const m=se&&se.type!=='end'?d3.pointer(se.touches&&se.touches.length?se.touches[0]:se,svg.node()):[C[0],C[1]];
+    if(S.proj==='globe'){const g=proj.invert(m);if(g&&dk>1&&d3.geoDistance(g,[-S.rot[0],-S.rot[1]])<Math.PI/2){const f=Math.min(.6,(1-1/dk)*.9),dl=((-g[0]-S.rot[0]+540)%360)-180;S.rot=[S.rot[0]+dl*f,Math.max(-80,Math.min(80,S.rot[1]+(-g[1]-S.rot[1])*f))]}}
+    else{const T=proj.translate();S.tx+=(m[0]-(m[0]-T[0])*dk)-T[0];S.ty+=(m[1]-(m[1]-T[1])*dk)-T[1]}
+    S.k=t.k}
+   ZP=t;S.hov=null;$('#zlev').textContent=S.k.toFixed(1)+'×';draw()});
+ svg.call(zm);
+ const zoomBy=f=>svg.transition().duration(matchMedia('(prefers-reduced-motion:reduce)').matches?0:350).call(zm.scaleBy,f);
+ $('#zin').onclick=()=>zoomBy(1.6);$('#zout').onclick=()=>zoomBy(1/1.6);
+ $('#zreset').onclick=()=>{S.k=1;S.tx=S.ty=0;draw()};
+ window.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;if(e.key==='+'||e.key==='=')zoomBy(1.6);else if(e.key==='-'||e.key==='_')zoomBy(1/1.6);else if(e.key==='0'){S.k=1;S.tx=S.ty=0;draw()}});
+ svg.on('click',e=>{if((e.target.tagName==='svg'||e.target===G.globe.node())&&!dragged&&S.sel){S.sel=null;S.k=1;update()}});
+ new ResizeObserver(()=>{const r=$('#map').getBoundingClientRect();Wd=r.width;Ht=r.height;draw()}).observe($('#map'));
+ new ResizeObserver(()=>chips()).observe($('#chips'));
+ G.hov=hov;update();
+}
+function step(dir){G.stop&&G.stop();S.lock=null;const n=Math.max(0,Math.min(D.years.length-1,S.i+dir));if(n===S.i)return;S.i=n;S.per='all';update()}
+function stepC(dir){if(!order.length)return;let j=order.indexOf(S.sel);j=(j+dir+order.length)%order.length;select(order[j])}
+function select(iso){S.sel=iso;
+ if(cent[iso]&&S.proj==='globe'){const it=d3.interpolate(S.rot.slice(),[-cent[iso][0]+8,Math.max(-55,Math.min(55,-cent[iso][1]))]),ik=d3.interpolate(S.k,Math.max(S.k,1));
+  d3.transition().duration(matchMedia('(prefers-reduced-motion:reduce)').matches?0:900).tween('r',()=>t=>{S.rot=it(t);S.k=ik(t);draw()})}
+ update()}
+
+function update(){
+ const y=Y();S.hl=null;
+ S.coms=S.coms.filter(k=>y.commodities?.[k]);if(S.per!=='all'&&!qOf(y))S.per='all';
+ $('#swflow').setAttribute('aria-pressed',S.flow);
+ $('#fs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',S.flow&&S.fs===b.dataset.v));$('#swcorr').setAttribute('aria-pressed',S.corr);
+ $('#pglobe').className=S.proj==='globe'?'on':'off';$('#pflat').className=S.proj==='flat'?'on':'off';
+ $('#szv').setAttribute('aria-pressed',!S.group);$('#sze').setAttribute('aria-pressed',S.group);
+ $('#ylab').textContent=y.year;
+ const tmx=d3.max(D.years,d=>d.total);
+ $('#yearbars').innerHTML=D.years.map((d,j)=>`<button class="${full(d)?'':'partial'}" data-j="${j}" aria-pressed="${j===S.i}" title="${d.year}: ${money(d.total)}${full(d)?'':', '+periodText(d)}" aria-label="${d.year}" style="height:${Math.max(8,d.total/tmx*100).toFixed(0)}%"></button>`).join('');
+ $('#yearbars').querySelectorAll('button').forEach(b=>b.onclick=()=>{G.stop&&G.stop();S.i=+b.dataset.j;S.per='all';update()});
+ {const n=D.years.length,yi=yr=>D.years.findIndex(d=>d.year===yr),seg=[[2003,2011,'Oil, mostly to China','#2f3a44'],[2012,2022,'Gold, mostly to the UAE','#c9a227'],[2023,2026,'War years','#a8874f']];
+  $('#eras').innerHTML=seg.map(([a,b,t,c])=>{const i0=yi(a),i1=yi(b);if(i0<0||i1<0)return'';return `<span style="left:${(i0/n*100).toFixed(2)}%;width:calc(${((i1-i0+1)/n*100).toFixed(2)}% - 4px);border-color:${c}" title="${a} to ${b}">${t}</span>`}).join('')}
+ const qs=(y.quarters||[]).filter(q=>q.countries&&Object.keys(q.countries).length);
+ $('#per').innerHTML=`<option value="all">${periodText(y)}</option>`+qs.map(q=>`<option value="${q.q}" ${S.per===q.q?'selected':''}>${q.q} report</option>`).join('');
+ order=rows(y).map(r=>r.iso);
+ $('#prev').hidden=$('#next').hidden=!S.sel;
+ $('#chips').hidden=!S.chart;$('#chev').setAttribute('d',S.chart?'m3 6 5 5 5-5':'m6 3 5 5-5 5');
+ const g1=S.coms.length===1?S.coms[0]:null;
+ $('#chsw').style.background=g1?ccol(g1):'var(--blue)';$('#chgoodt').textContent=g1?cname(g1):S.coms.length?'Ticked goods':'All goods';
+ $('#chtitle').textContent=g1?'Share of purchases':'Share of exports';
+ {const rs=rows(y),vm={};rs.forEach(r=>vm[r.iso]=r.v);const b=bands(rs.map(r=>r.v));CUR={vm,bi:d3.scaleThreshold(b,[0,1,2,3,4]),b}}
+ panel();chips();ledger();draw();
+}
+
+function panel(){
+ const y=Y(),iso=S.hov||S.sel,rs=rows(y),r=iso&&rs.find(x=>x.iso===iso),p=prevFull(),t=viewTotal(y);
+ $('#tname').textContent=S.sel?nm(S.sel):'World';
+ const shown=S.sel?rs.find(x=>x.iso===S.sel):null;
+ if(S.sel){$('#big').textContent=shown?money(shown.v):'—';
+  $('#bigsub').textContent=shown?`${pc(shown.share)} of ${S.coms.length?S.coms.map(cname).join(' and ').toLowerCase():'Sudan\'s exports'} in ${y.year}, rank ${shown.rank} of ${rs.length}`:`not named as a buyer in the ${y.year} digest`}
+ else{$('#big').textContent=money(t);
+  let ch='';if(p&&full(y)&&S.per==='all'){const pt=S.coms.length?S.coms.reduce((s,k)=>s+(p.commodities?.[k]||0),0):p.total;if(pt){const c=t/pt-1;ch=`, ${Math.abs(c*100).toFixed(0)}% ${c>=0?'more':'less'} than ${p.year}`}}
+  $('#bigsub').textContent=`${S.coms.length?S.coms.map(cname).join(' and ')+' exports':'exported'} in ${y.year}${S.per!=='all'?' '+S.per:full(y)?'':', '+periodText(y).toLowerCase()}${ch}`}
+ // sentence with coloured underlines
+ const src=S.sel?mix(y,S.sel):goods(y),tot=d3.sum(src,e=>e[1]);
+ const a=src[0],b=src[1];
+ $('#sent').innerHTML=a?`Of all ${S.sel?esc(nm(S.sel))+'\'s purchases':'exports'}, <a data-k="${esc(a[0])}" style="text-decoration-color:${ccol(a[0])}">${pc(a[1]/tot)} is ${esc(cname(a[0]).toLowerCase())}</a>${b?` and <a data-k="${esc(b[0])}" style="text-decoration-color:${ccol(b[0])}">${pc(b[1]/tot)} is ${esc(cname(b[0]).toLowerCase())}</a>`:''}.`:S.sel?'The digest does not split this buyer\'s purchases by good this year.':'';
+ $('#sent').querySelectorAll('a').forEach(el=>el.onclick=()=>{const k=el.dataset.k;S.coms=S.coms.includes(k)?S.coms.filter(x=>x!==k):[...S.coms,k];S.per='all';update()});
+ // table: buyers row, dots row, goods rows; second column for the country under the pointer
+ const all=goods(y),list=S.more?all:all.slice(0,5),gt=y.total,dis=S.per!=='all';
+ const cm=iso?Object.fromEntries(mix(y,iso)):null,ct=cm?d3.sum(Object.values(cm)):0;
+ const named=rs.reduce((s,x)=>s+x.v,0),base=y.cperiod&&!qOf(y)?(S.coms.length?named:y.ctotal):t;
+ const lv=d3.scaleLog([Math.max(1,d3.min(rs,x=>x.v)||1),d3.max(rs,x=>x.v)||10],[3,82]);
+ let h=`<tr><td></td><td class="l h">Named buyers <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#8a95a0"><circle cx="6.5" cy="6.5" r="5.8"/><path d="M6.5 5.5v4M6.5 3.4v.4"/></svg></td><td><div class="trk"><i style="width:${Math.min(100,named/base*100).toFixed(1)}%;background:var(--blue)"></i>${r?`<u style="left:${Math.min(86,r.share*88).toFixed(1)}px"></u>`:''}</div></td><td class="v">${rs.length}</td>${iso?`<th>${esc(nm(iso))}</th>`:''}</tr>`;
+ h+=`<tr><td></td><td class="l h">Value per buyer</td><td><div class="dots">${rs.map(x=>`<i class="${x.iso===iso?'on':''}" style="left:${lv(x.v).toFixed(1)}px"></i>`).join('')}</div></td><td class="v">${money(d3.median(rs,x=>x.v))}</td>${iso?`<td class="c">${r?money(r.v):'—'}</td>`:''}</tr>`;
+ h+=`<tr><td colspan="${iso?5:4}" style="height:10px"></td></tr>`;
+ h+=list.map(([k,v])=>{const on=S.coms.includes(k);const cs=cm?(cm[k]||0)/ct:null;return `<tr data-k="${esc(k)}"><td class="bx l" style="padding:0;text-align:left">${dis?'':`<span class="cb ${on?'on':''}"></span>`}</td><td class="l">${esc(cname(k))}</td><td><div class="trk"><i style="width:${(v/gt*100).toFixed(1)}%;background:${ccol(k)}"></i>${cm&&ct?`<u style="left:${Math.min(86,cs*88).toFixed(1)}px"></u>`:''}</div></td><td class="v">${pc(v/gt)}</td>${iso?`<td class="c">${cm&&ct?pc(cs):'—'}</td>`:''}</tr>`}).join('');
+ $('#tbl').innerHTML=h;
+ $('#tbl').querySelectorAll('tr[data-k]').forEach(tr=>tr.onclick=()=>{if(dis)return;const k=tr.dataset.k;S.coms=S.coms.includes(k)?S.coms.filter(x=>x!==k):[...S.coms,k];update()});
+ $('#tfoot').innerHTML=(dis?'Goods are not split by quarter in the digest. ':'')+(all.length>5?`<button class="more" id="more">${S.more?'Fewer goods':`All ${all.length} goods`}</button>`:'')+(y.cperiod?' Buyers: January to June 2026.':'');
+ const mb=$('#more');if(mb)mb.onclick=()=>{S.more=!S.more;panel()};
+}
+
+const WP={suez:[32.55,29.95],said:[32.3,31.4],med:[18,35],gib:[-5.6,35.95],atl:[-35,28],bab:[43.4,12.6],aden:[50,12.8],arab:[60,13.5],lanka:[80.6,5.6],malacca:[100.3,3.2],scs:[112,12],hormuz:[56.4,26.3],aqaba:[34.9,29.4]};
+function route(iso){const r=D.regions?.[iso],c=cent[iso],w=WP;
+ if(['ARE','QAT','KWT','BHR','IRQ','IRN'].includes(iso))return[w.bab,w.aden,[57,19],w.hormuz];
+ if(iso==='OMN'||iso==='YEM'||iso==='DJI'||iso==='SOM')return[w.bab];
+ if(iso==='SAU')return[];
+ if(iso==='JOR')return[w.aqaba];
+ if(['TUR','LBN','SYR','CYP'].includes(iso)||r==='Europe')return[w.suez,w.said,...(c[0]<10?[w.med,[-1,37.2]]:[])];
+ if(r==='Americas')return[w.suez,w.said,w.med,w.gib,w.atl];
+ if(r==='Asia'){if(c[0]<78)return[w.bab,w.aden,w.arab];return[w.bab,w.aden,w.arab,w.lanka,w.malacca,...(c[0]>105?[w.scs]:[])]}
+ if(r==='Oceania')return[w.bab,w.aden,[80,-6]];
+ if(['DZA','MAR','TUN','LBY'].includes(iso))return[w.suez,w.said,[25,33.6]];
+ if(['MUS','SYC','COM','MDG','KEN','TZA','MOZ','ZAF','NAM','ZWE','ZMB','MWI','AGO','BDI','RWA'].includes(iso)&&c[1]<-4)return[w.bab,[46,5],[45,-8]];
+ return[]}
+function draw(){if(raf)return;raf=requestAnimationFrame(()=>{raf=0;render()})}
+function render(){
+ if(!svg||!Wd)return;
+ document.querySelector('.app').classList.toggle('zoomed',S.k>1.25&&Wd>860);
+ if(Math.abs(ZP.k-S.k)>1e-9){ZP=d3.zoomIdentity.translate(ZP.x,ZP.y).scale(S.k);svg.node().__zoom=ZP;$('#zlev').textContent=S.k.toFixed(1)+'×'}const y=Y(),narrow=Wd<860;
+ R=narrow?Math.min(Wd*.46,Ht*.46):Math.min(Ht*.74,Wd*.4);C=narrow?[Wd/2,Ht*.52]:[Wd*.6,Ht*.56];
+ if(S.proj==='globe')proj=d3.geoOrthographic().rotate(S.rot).scale(R*S.k).translate(C).clipAngle(90);
+ else{proj=d3.geoEqualEarth().rotate([-25,0]).fitExtent([[narrow?8:440,70],[Wd-20,Ht-(narrow?20:250)]],{type:'Sphere'});proj.scale(proj.scale()*S.k).translate([proj.translate()[0]+S.tx,proj.translate()[1]+S.ty])}
+ const path=d3.geoPath(proj);
+ G.globe.attr('d',path({type:'Sphere'})).attr('fill',S.proj==='globe'?'url(#sph)':'#e2e8ed').attr('stroke','none');
+ G.grat.attr('d',path(d3.geoGraticule10()));
+ const rs=rows(y),vm={};rs.forEach(r=>vm[r.iso]=r.v);
+ const b=bands(rs.map(r=>r.v)),bi=d3.scaleThreshold(b,[0,1,2,3,4]);
+ CUR={vm,bi,b};
+ let fill=iso=>{const c=colOf(y,iso);if(!c)return'var(--land)';return inHL(y,iso)?patt(c):'#f1f3f5'};
+ if(S.corr){const cmap=corrMap(),sc=d3.scaleThreshold([-.5,-.15,.15,.5],DIV);fill=iso=>cmap[iso]!=null?sc(cmap[iso]):'var(--land)'}
+ const lit=S.hov||S.sel;
+ G.c.selectAll('path').attr('d',path).attr('fill',f=>f.id==='SDN'?'url(#hs)':fill(f.id))
+  .attr('stroke',f=>f.id===lit?'#1c2630':'var(--border)').attr('stroke-width',f=>f.id===lit?1.4:.6);
+ const ctr=S.proj==='globe'?[-S.rot[0],-S.rot[1]]:null;
+ const front=p=>!ctr||d3.geoDistance(p,ctr)<Math.PI/2-.03;
+ // flows from Port Sudan in five styles: arcs, ribbons, moving shipments, sea routes, straight lines
+ const fl=S.flow?rs.filter(r=>cent[r.iso]):[],wsc=d3.scaleSqrt([0,fl[0]?.v||1],[.7,9]);
+ const fcol=S.coms.length===1?ccol(S.coms[0]):'#0f4c81',FS=S.fs;
+ const lift=FS==='arc'?.34:FS==='ribbon'||FS==='dots'?.22:0;
+ const geoPts=r=>{const wp=FS==='routes'?route(r.iso):[];const seq=[PS,...wp,cent[r.iso]],out=[];
+  for(let i=0;i<seq.length-1;i++){const ip=d3.geoInterpolate(seq[i],seq[i+1]),n=Math.max(4,Math.ceil(d3.geoDistance(seq[i],seq[i+1])*60));for(let j=(i?1:0);j<=n;j++)out.push(ip(j/n))}
+  return out};
+ let lines;
+ if(S.proj==='globe'){const pu=d3.geoOrthographic().rotate(S.rot).scale(R*S.k).translate(C).clipAngle(null),Rk=R*S.k;
+  lines=r=>{const g=geoPts(r),dd=d3.geoDistance(PS,cent[r.iso]),segs=[];let cur=null;
+   g.forEach((p,i)=>{const t=i/(g.length-1),a=lift*Math.sin(Math.PI*t)*dd/Math.PI,s=pu(p),vx=(s[0]-C[0])*(1+a),vy=(s[1]-C[1])*(1+a);
+    if(d3.geoDistance(p,ctr)<Math.PI/2||Math.hypot(vx,vy)>Rk){if(!cur){cur=[];segs.push(cur)}cur.push([C[0]+vx,C[1]+vy,t])}else cur=null});
+   return segs}}
+ else lines=r=>{const g=geoPts(r),pts=g.map(p=>proj(p));if(pts.some(p=>!p))return[];const a=pts[0],c=pts.at(-1),L=Math.hypot(c[0]-a[0],c[1]-a[1]);
+   for(let i=1;i<pts.length;i++)if(Math.abs(pts[i][0]-pts[i-1][0])>Wd*.4)return[];
+   return [pts.map((p,i)=>{const t=i/(pts.length-1);return[p[0],p[1]-(lift?L*.55*Math.sin(Math.PI*t)*lift/.22*.5:0),t]})]};
+ const toD=segs=>segs.map(sg=>'M'+sg.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join('L')).join('')||null;
+ const ribbon=(segs,w0)=>segs.filter(sg=>sg.length>1).map(sg=>{const L=[],Rr=[];sg.forEach((p,i)=>{const q=sg[Math.min(sg.length-1,i+1)],o=sg[Math.max(0,i-1)];let dx=q[0]-o[0],dy=q[1]-o[1];const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;const w=(w0*(1-p[2])+.6*p[2])/2;L.push([p[0]-dy*w,p[1]+dx*w]);Rr.push([p[0]+dy*w,p[1]-dx*w])});
+  return 'M'+L.concat(Rr.reverse()).map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join('L')+'Z'}).join('')||null;
+ const data=fl.map(r=>({...r,segs:lines(r)}));
+ G.f.selectAll('path.fl').data(FS==='ribbon'?[]:data,r=>r.iso).join('path').attr('class','fl').attr('d',r=>toD(r.segs)).attr('fill','none').attr('stroke',fcol)
+  .attr('stroke-opacity',r=>r.iso===lit?.9:FS==='dots'?.16:FS==='routes'?.3:.38).attr('stroke-width',r=>FS==='dots'?Math.max(.6,wsc(r.v)*.35):FS==='lines'?Math.max(.6,wsc(r.v)*.8):wsc(r.v)).attr('stroke-linecap','round').attr('stroke-linejoin','round');
+ G.f.selectAll('path.rb').data(FS==='ribbon'?data:[],r=>r.iso).join('path').attr('class','rb').attr('d',r=>ribbon(r.segs,wsc(r.v)*2.4)).attr('fill',fcol).attr('fill-opacity',r=>r.iso===lit?.85:.32).attr('stroke','none');
+ G.f.selectAll('path.dt').data(FS==='dots'?data:[],r=>r.iso).join(en=>en.append('path').attr('class','dt ship'))
+  .attr('d',r=>toD(r.segs)).attr('fill','none').attr('stroke',fcol).attr('stroke-linecap','round').attr('stroke-opacity',r=>r.iso===lit?1:.85)
+  .attr('stroke-width',r=>Math.max(2.2,wsc(r.v)*.9)).each(function(r){const g=Math.round(44-30*Math.sqrt(r.v/(fl[0]?.v||1)));this.setAttribute('stroke-dasharray','0 '+g);this.style.setProperty('--g',g+'px');this.style.animationDuration=(1.6+g/22).toFixed(2)+'s'});
+ // 3D value columns, leaning away from a vanishing point below the globe
+ const V=S.proj==='globe'?[C[0],C[1]+R*S.k*1.9]:null;
+ let cols=rs.filter(r=>cent[r.iso]&&front(cent[r.iso])).map(r=>({...r,p:proj(cent[r.iso])})).filter(c=>c.p);
+ let hk=Ht*.17/(rs[0]?.v||1);
+ for(const c of cols){const room=Math.max(30,c.p[1]-60);if(c.v*hk>room)hk=Math.max(hk*.25,room/c.v)}
+ const cw=Math.max(10,Math.min(18,11*Math.sqrt(S.k)));
+ cols=cols.map(c=>{let d=[0,-1];if(V){const dx=c.p[0]-V[0],dy=c.p[1]-V[1],L=Math.hypot(dx,dy);d=[dx/L,dy/L]}const h=Math.max(3,c.v*hk);return{...c,d,h,t:[c.p[0]+d[0]*h,c.p[1]+d[1]*h]}}).sort((a,b)=>a.p[1]-b.p[1]);
+ G.col.selectAll('g').data(cols,c=>c.iso).join(en=>{const g=en.append('g').style('cursor','pointer');g.append('path').attr('class','a');g.append('path').attr('class','b');g.append('path').attr('class','c');return g})
+  .order().each(function(c){const g=d3.select(this),n=[-c.d[1],c.d[0]],w=cw/2,[px,py]=c.p,[tx,ty]=c.t,col=S.corr?'#56626e':(colOf(y,c.iso)?d3.interpolateRgb('#ffffff',colOf(y,c.iso))(Math.max(.75,S.cb==='good'?1:0)):VP[1]),on=false;if(!inHL(y,c.iso))g.attr('opacity',.18);else g.attr('opacity',1);
+   const P=(x,y)=>x.toFixed(1)+','+y.toFixed(1);
+   g.select('.a').attr('d',`M${P(px-n[0]*w,py-n[1]*w)}L${P(px,py+w*.45)}L${P(tx,ty+w*.45)}L${P(tx-n[0]*w,ty-n[1]*w)}Z`).attr('fill',on?'#1c2630':col);
+   g.select('.b').attr('d',`M${P(px,py+w*.45)}L${P(px+n[0]*w,py+n[1]*w)}L${P(tx+n[0]*w,ty+n[1]*w)}L${P(tx,ty+w*.45)}Z`).attr('fill',on?'#000':d3.color(col).darker(.7));
+   const mg=S.coms.length===1?S.coms[0]:(mix(y,c.iso)[0]||[])[0];g.select('.c').attr('d',`M${P(tx-n[0]*w,ty-n[1]*w)}L${P(tx,ty+w*.45)}L${P(tx+n[0]*w,ty+n[1]*w)}L${P(tx,ty-w*.45)}Z`).attr('fill',mg?ccol(mg):d3.color(col).brighter(.6)).attr('stroke','rgba(22,33,43,.35)').attr('stroke-width',.5)})
+  .on('pointerenter',(e,c)=>G.hov(c.iso)).on('pointerleave',()=>G.hov(null)).on('click',(e,c)=>{e.stopPropagation();select(c.iso)});
+ // country names in spaced small caps, cities with target marks
+ const box=[],hit=(a,b)=>a.x<b.x+b.w&&b.x<a.x+a.w&&a.y<b.y+b.h&&b.y<a.y+a.h;
+ const cities=[['Port Sudan',PS],['Khartoum',KRT]].filter(c=>front(c[1])).map(c=>({n:c[0],p:proj(c[1])})).filter(c=>c.p);
+ cities.forEach(c=>box.push({x:c.p[0]-6,y:c.p[1]-9,w:c.n.length*8+16,h:18}));
+ let RI=null;
+ if(lit&&S.per==='all'&&cent[lit]&&front(cent[lit])){const p=proj(cent[lit]),f=feats.find(f=>f.id===lit);if(p&&f){const bb=path.bounds(f),rad=Math.max(46,Math.min(150,Math.hypot(bb[1][0]-bb[0][0],bb[1][1]-bb[0][1])/2+10));RI={m:mix(y,lit),p,rad,iso:lit};box.push({x:p[0]-rad-12,y:p[1]-rad-80,w:2*rad+24,h:2*rad+92})}}
+ const cn=[];for(const r of rs.slice(0,Math.round(16*Math.max(1,S.k)))){if(r.iso===lit||!cent[r.iso]||!front(cent[r.iso]))continue;const p=proj(cent[r.iso]);if(!p)continue;const t=nm(r.iso).toUpperCase(),w=t.length*10.5,bx={x:p[0]-w/2,y:p[1]+6,w,h:18};if(box.some(k=>hit(k,bx)))continue;box.push(bx);cn.push({t,x:p[0],y:p[1]+19})}
+ G.cn.selectAll('text').data(cn,d=>d.t).join('text').attr('class','sc halo').attr('font-size',15).attr('fill','#4d5965').attr('text-anchor','middle').attr('x',d=>d.x).attr('y',d=>d.y).text(d=>d.t);
+ G.l.selectAll('g').data(cities,c=>c.n).join(en=>{const g=en.append('g');g.append('circle').attr('r',5).attr('fill','#fff').attr('stroke','#1c2630').attr('stroke-width',1.6);g.append('circle').attr('r',1.8).attr('fill','#1c2630');g.append('text').attr('class','halo').attr('x',9).attr('y',5).attr('font-size',15).attr('font-weight',700).attr('fill','#1c2630');return g})
+  .attr('transform',c=>`translate(${c.p})`).select('text').text(c=>c.n);
+ // ring lens around the country under the pointer
+ const ring=RI?[RI]:[];
+ G.ring.selectAll('g.r').data(ring,d=>d.iso).join('g').attr('class','r').attr('transform',d=>`translate(${d.p})`).each(function(d){
+  const g=d3.select(this),tot=d3.sum(d.m,e=>e[1]),r=rows(y).find(x=>x.iso===d.iso);
+  const pie=d.m.length?d3.pie().value(e=>e[1]).sort(null).startAngle(-.3).endAngle(2*Math.PI-.3)(d.m):[];
+  const ar=d3.arc().innerRadius(d.rad).outerRadius(d.rad+9).padAngle(.012);
+  g.selectAll('path.s').data(pie).join('path').attr('class','s').attr('d',ar).attr('fill',p=>ccol(p.data[0]));
+  g.selectAll('circle.e').data(pie.length?[]:[1]).join('circle').attr('class','e').attr('r',d.rad+4).attr('fill','none').attr('stroke','#9aa5ae').attr('stroke-width',9).attr('stroke-opacity',.4);
+  const lab=pie.filter(p=>p.data[1]/tot>.06);
+  g.selectAll('g.t').data(lab,p=>p.data[0]).join(en=>{const t=en.append('g').attr('class','t');t.append('rect').attr('width',11).attr('height',11);t.append('text').attr('class','halo').attr('font-size',16).attr('font-weight',500).attr('fill','#1c2630');return t})
+   .each(function(p){const a=(p.startAngle+p.endAngle)/2,rr=d.rad+26,x=Math.sin(a)*rr,yy=-Math.cos(a)*rr,left=x<0,t=d3.select(this);
+    t.attr('transform',`translate(${x},${yy})`);t.select('rect').attr('x',left?-11:0).attr('y',-6).attr('fill',ccol(p.data[0]));
+    t.select('text').attr('x',left?-16:16).attr('y',5).attr('text-anchor',left?'end':'start').text(`${cname(p.data[0])} ${pc(p.data[1]/tot)}`)});
+  g.selectAll('g.h').data([d]).join(en=>{const t=en.append('g').attr('class','h');t.append('foreignObject').attr('width',300).attr('height',62);return t})
+   .attr('transform',`translate(${-150},${-d.rad-74})`).select('foreignObject').html(`<div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font:700 24px 'Source Serif 4',Georgia,serif;color:#1c2630;line-height:1.1;text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff">${flag(d.iso,30,22)} ${esc(nm(d.iso))} <span style="font-size:22px">&rarr;</span><div style="font-size:15px;color:#56626e;margin-top:4px">${r?money(r.v)+' · '+pc(r.share)+' of exports':'not named in this digest'}</div></div>`)});
+ legend(b);
+}
+function legend(b){
+ const el=$('#lg');
+ if(S.corr){el.innerHTML=`<div class="lgh">Trend in purchases</div>`+[['rising',4],['up a little',3],['flat',2],['down a little',1],['falling',0]].map(([t,i])=>`<div class="lr" style="cursor:default"><i style="background:${DIV[i]}"></i><span>${S.coms.length?['against sales','a little against','no link','a little with','with sales'][i]:t}</span></div>`).join('');return}
+ const y=Y(),rs=rows(y),m=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'bn':v>=1e3?'$'+Math.round(v/1e3)+'m':'$'+Math.round(v)+'k';
+ let rowsH='';const h=S.lock;
+ if(S.cb==='value'){
+  const cnt=[0,0,0,0,0];rs.forEach(r=>cnt[CUR.bi(r.v)]++);
+  rowsH=[4,3,2,1,0].map(i=>{const t=i===4?`over ${m(b[3])}`:i===0?`under ${m(b[0])}`:`${m(b[i-1])} to ${m(b[i])}`;const on=h&&h.t==='band'&&h.v===i;return `<button class="lr${on?' on':''}" data-t="band" data-v="${i}"><i style="background:${VP[i]}"></i><span>${t}</span><em>${cnt[i]}</em></button>`}).join('');
+ }else{
+  const by=d3.rollups(rs,v=>[v.length,d3.sum(v,r=>r.v)],r=>S.coms.length===1?S.coms[0]:topGood(y,r.iso)||'none').sort((a,b)=>(a[0]==='none')-(b[0]==='none')||b[1][1]-a[1][1]);
+  rowsH=by.map(([k,[n,v]])=>{const on=h&&h.t==='good'&&h.v===k,c=k==='none'?'#8a95a0':ccol(k);return `<button class="lr${on?' on':''}" data-t="good" data-v="${esc(k)}"><i style="background:linear-gradient(90deg,${TINT.map(t=>d3.interpolateRgb('#fff',c)(t)).join(',')})"></i><span>${k==='none'?'Not split by good':esc(cname(k))}</span><em>${n} · ${m(v)}</em></button>`}).join('')+`<div class="lgn">Lighter shades bought less</div>`;
+ }
+ el.innerHTML=`<div class="lgh"><span>Colour by</span><button data-cb="good" aria-pressed="${S.cb==='good'}">Main good</button><button data-cb="value" aria-pressed="${S.cb==='value'}">Value</button></div>${rowsH}<button class="lgc" id="lgclear" style="visibility:${h?'visible':'hidden'}">Show all</button>`;
+ el.querySelectorAll('[data-cb]').forEach(bt=>bt.onclick=()=>{S.cb=bt.dataset.cb;S.lock=null;S.hl=null;update()});
+ el.querySelectorAll('.lr[data-t]').forEach(bt=>{const o={t:bt.dataset.t,v:bt.dataset.t==='band'?+bt.dataset.v:bt.dataset.v};
+  bt.onpointerenter=()=>{S.hl=o;draw();chips()};bt.onpointerleave=()=>{S.hl=null;draw();chips()};
+  bt.onclick=()=>{S.lock=S.lock&&S.lock.t===o.t&&S.lock.v===o.v?null:o;S.hl=null;update()}});
+ const c=$('#lgclear');if(c)c.onclick=()=>{S.lock=null;update()};
+}
+
+function chips(){
+ const el=$('#chips');if(!D||!S.chart)return;const W0=el.clientWidth,h=el.clientHeight;if(!W0||!h)return;const y=Y();
+ const g1=S.coms.length===1&&S.per==='all'?S.coms[0]:null;
+ let rs;
+ if(g1){const saved=S.coms;S.coms=[];const base=rows(y);S.coms=saved;rs=base.map(r=>{const c=y.cc?.[r.iso];if(!c||!c[g1])return null;return{...r,x:c[g1]/d3.sum(Object.values(c)),gv:c[g1]}}).filter(Boolean)}
+ else rs=rows(y).map(r=>({...r,x:r.share}));
+ rs=rs.filter(r=>r.x>0&&isFinite(r.x)&&(S.reg==='all'||D.regions?.[r.iso]===S.reg));
+ if(!rs.length){el.innerHTML='<p style="color:#53606b;margin:12px 0">No buyers to show for this choice.</p>';return}
+ // order: ranked, or grouped by region (regions ordered by their total)
+ let groups;
+ if(S.group){const by=d3.group(rs,r=>D.regions?.[r.iso]||'Other');groups=[...by].map(([k,v])=>({k,v:v.sort((a,b)=>b.x-a.x),t:d3.sum(v,r=>g1?r.gv:r.v)})).sort((a,b)=>b.t-a.t)}
+ else groups=[{k:null,v:rs.sort((a,b)=>b.x-a.x)}];
+ const n=rs.length,gap=S.group?18:0,ng=groups.length;
+ const slot=Math.max(22,Math.min(44,(W0-8-gap*(ng-1))/n)),w=Math.max(W0,slot*n+gap*(ng-1)+(S.group?90:8));
+ const fw=Math.min(26,slot-6),fh=fw*.72,bw=Math.max(3,Math.min(10,slot*.28));
+ const top=30,base=h-(S.group?44:22),maxH=base-top-fh-6,mx=d3.max(rs,r=>r.x);
+ const hs=d3.scaleSqrt([0,mx],[2,maxH]);
+ const P=BL,band=d3.scaleThreshold(bands(rows(y).map(r=>r.v)),P),lit=S.hov||S.sel;
+ let x=4,out='',labs='',regs='';const lab=new Set(rs.slice().sort((a,b)=>b.x-a.x).slice(0,S.group?0:10).map(r=>r.iso));
+ for(const g of groups){const x0=x;if(S.group&&g.v[0])lab.add(g.v[0].iso);
+  for(const r of g.v){const cx=x+slot/2,bh=hs(r.x),on=r.iso===lit,img=F[r.iso],fc=on?'#16212b':(colOf(y,r.iso)||'#b8c0c8');
+   out+=`<g data-iso="${esc(r.iso)}" style="cursor:pointer" opacity="${!inHL(y,r.iso)?.15:lit&&!on?.45:1}"><rect x="${x}" y="${top-12}" width="${slot}" height="${base-top+12}" fill="transparent"/><rect x="${(cx-bw/2).toFixed(1)}" y="${(base-bh).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" fill="${fc}"/>${img?`<image href="${img}" x="${(cx-fw/2).toFixed(1)}" y="${(base-bh-fh-3).toFixed(1)}" width="${fw.toFixed(1)}" height="${fh.toFixed(1)}" preserveAspectRatio="none"/><rect x="${(cx-fw/2).toFixed(1)}" y="${(base-bh-fh-3).toFixed(1)}" width="${fw.toFixed(1)}" height="${fh.toFixed(1)}" fill="none" stroke="${on?'#16212b':'rgba(0,0,0,.2)'}" stroke-width="${on?1.6:.5}"/>`:''}<title>${esc(nm(r.iso))}: ${money(g1?r.gv:r.v)}, ${pc(r.x)}</title></g>`;
+   labs+=`<text x="${cx}" y="${base+14}" text-anchor="middle" font-size="10.5" font-weight="${on?700:500}" fill="${on?'#16212b':'#7a8590'}" pointer-events="none" letter-spacing=".04em">${esc(r.iso)}</text>`;
+   if(lab.has(r.iso)&&!on)labs+=`<text class="halo" x="${cx}" y="${(base-bh-fh-8).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#16212b" pointer-events="none">${pc(r.x)}</text>`;
+   if(on)labs+=`<text class="halo" x="${Math.min(w-4,Math.max(4,cx))}" y="${(base-bh-fh-8).toFixed(1)}" text-anchor="${cx<60?'start':cx>w-60?'end':'middle'}" font-size="14" font-weight="700" fill="#16212b" pointer-events="none">${esc(nm(r.iso))} ${pc(r.x)}</text>`;
+   x+=slot}
+  if(S.group){regs+=`<line x1="${x0+2}" x2="${x-2}" y1="${base+21}" y2="${base+21}" stroke="#16212b" stroke-width="1"/><text x="${x0+2}" y="${base+36}" font-size="13" font-weight="600" fill="#53606b">${esc(g.k)} ${pc(g1?g.t/d3.sum(rs,r=>r.gv):g.t/d3.sum(rs,r=>r.v))}</text>`}
+  x+=gap}
+ const wl=g1?y.commodities[g1]/y.total:null;
+ el.innerHTML=`<svg width="${w}" height="${h}" style="width:${w}px">
+ <line x1="0" x2="${w}" y1="${base+.5}" y2="${base+.5}" stroke="#16212b" stroke-width=".8"/>
+ ${wl!=null&&wl<=mx?`<line x1="0" x2="${w}" y1="${base-hs(wl)}" y2="${base-hs(wl)}" stroke="#16212b" stroke-dasharray="2 3" stroke-width=".8"/><text class="halo" x="${w-4}" y="${base-hs(wl)-5}" text-anchor="end" font-size="13" font-weight="600" fill="#16212b">${esc(cname(g1))} in all exports ${pc(wl)}</text>`:''}
+ ${out}${labs}${regs}</svg>`;
+ el.querySelectorAll('g[data-iso]').forEach(g=>{g.onclick=()=>select(g.dataset.iso);g.onpointerenter=()=>G.hov(g.dataset.iso);g.onpointerleave=()=>G.hov(null)});
+ $('#chnote').textContent=g1?`${n} buyers · bar height: ${cname(g1).toLowerCase()} as a share of each buyer's purchases`:`${n} buyers · bar height: share of Sudan's exports, square-root scale`;
+}
+function ledger(){
+ const y=Y(),rs=rows(y);
+ $('#ledh').textContent=`Buyers, ${y.year}${S.per!=='all'?' '+S.per:''}${S.coms.length?', '+S.coms.map(cname).join(' and '):''}`;
+ $('#tb').innerHTML=rs.map(r=>{const m=S.per==='all'?mix(y,r.iso)[0]:null;return `<tr><td class="num">${r.rank}</td><td>${flag(r.iso,20,15)} ${esc(nm(r.iso))}</td><td class="num">${mill(r.v)}</td><td class="num">${pc(r.share)}</td><td>${m?esc(cname(m[0])):'—'}</td></tr>`}).join('');
+ $('#src').innerHTML=D.years.map(d=>`<li><a href="${esc(d.pdf||d.page)}" target="_blank" rel="noopener">${d.year}, ${esc(d.report||'')}</a>, ${periodText(d).toLowerCase()}, total ${money(d.total)}</li>`).join('');
+}
+}
+</script>

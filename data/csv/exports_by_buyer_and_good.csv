@@ -1,0 +1,3232 @@
+year,period,buyer_iso3,buyer,good_key,good,value_usd_thousand
+2004,Jan-Dec,AUS,Australia,sesame,Sesame,15.0
+2004,Jan-Dec,AUS,Australia,other,Other,5.0
+2004,Jan-Dec,BEL,Belgium,cotton,Cotton,2405.0
+2004,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,4395.0
+2004,Jan-Dec,BEL,Belgium,sesame,Sesame,812.0
+2004,Jan-Dec,BEL,Belgium,other,Other,1304.0
+2004,Jan-Dec,CAN,Canada,sesame,Sesame,299.0
+2004,Jan-Dec,CAN,Canada,gold,Gold,12321.0
+2004,Jan-Dec,CAN,Canada,other,Other,175.0
+2004,Jan-Dec,DNK,Denmark,gum_arabic,Gum arabic,315.0
+2004,Jan-Dec,DEU,Germany,cotton,Cotton,6129.0
+2004,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,13218.0
+2004,Jan-Dec,DEU,Germany,sesame,Sesame,276.0
+2004,Jan-Dec,DEU,Germany,hides_skins,Hides and skins,28.0
+2004,Jan-Dec,DEU,Germany,other,Other,14670.0
+2004,Jan-Dec,ESP,Spain,cotton,Cotton,1679.0
+2004,Jan-Dec,ESP,Spain,gum_arabic,Gum arabic,65.0
+2004,Jan-Dec,ESP,Spain,sesame,Sesame,16.0
+2004,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,30.0
+2004,Jan-Dec,ESP,Spain,other,Other,345.0
+2004,Jan-Dec,FIN,Finland,gum_arabic,Gum arabic,344.0
+2004,Jan-Dec,FIN,Finland,other,Other,258.0
+2004,Jan-Dec,FRA,France,gum_arabic,Gum arabic,23670.0
+2004,Jan-Dec,FRA,France,hides_skins,Hides and skins,1.0
+2004,Jan-Dec,FRA,France,other,Other,176.0
+2004,Jan-Dec,GBR,United Kingdom,cotton,Cotton,396.0
+2004,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,5179.0
+2004,Jan-Dec,GBR,United Kingdom,sesame,Sesame,1321.0
+2004,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,155.0
+2004,Jan-Dec,GBR,United Kingdom,gold,Gold,36465.0
+2004,Jan-Dec,GBR,United Kingdom,other,Other,12545.0
+2004,Jan-Dec,GRC,Greece,sesame,Sesame,8372.0
+2004,Jan-Dec,GRC,Greece,hides_skins,Hides and skins,45.0
+2004,Jan-Dec,GRC,Greece,other,Other,75.0
+2004,Jan-Dec,ITA,Italy,cotton,Cotton,4409.0
+2004,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,3312.0
+2004,Jan-Dec,ITA,Italy,sesame,Sesame,406.0
+2004,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,3736.0
+2004,Jan-Dec,ITA,Italy,other,Other,2398.0
+2004,Jan-Dec,JPN,Japan,petroleum,Petroleum,391108.0
+2004,Jan-Dec,JPN,Japan,cotton,Cotton,1106.0
+2004,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,2854.0
+2004,Jan-Dec,JPN,Japan,sesame,Sesame,4452.0
+2004,Jan-Dec,JPN,Japan,groundnuts,Groundnuts,61.0
+2004,Jan-Dec,JPN,Japan,hides_skins,Hides and skins,2197.0
+2004,Jan-Dec,JPN,Japan,other,Other,460.0
+2004,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,62.0
+2004,Jan-Dec,NLD,Netherlands,sesame,Sesame,1468.0
+2004,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,1219.0
+2004,Jan-Dec,NLD,Netherlands,cake_meal,Cake and meal,11.0
+2004,Jan-Dec,NLD,Netherlands,hides_skins,Hides and skins,1615.0
+2004,Jan-Dec,NLD,Netherlands,other,Other,2942.0
+2004,Jan-Dec,PRT,Portugal,cotton,Cotton,726.0
+2004,Jan-Dec,PRT,Portugal,other,Other,167.0
+2004,Jan-Dec,SWE,Sweden,gum_arabic,Gum arabic,1407.0
+2004,Jan-Dec,SWE,Sweden,other,Other,1073.0
+2004,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,2527.0
+2004,Jan-Dec,USA,United States of America,sesame,Sesame,324.0
+2004,Jan-Dec,USA,United States of America,other,Other,1.0
+2004,Jan-Dec,BGR,Bulgaria,cotton,Cotton,23.0
+2004,Jan-Dec,BGR,Bulgaria,sesame,Sesame,14.0
+2004,Jan-Dec,BGR,Bulgaria,groundnuts,Groundnuts,422.0
+2004,Jan-Dec,BGR,Bulgaria,gold,Gold,947.0
+2004,Jan-Dec,CYP,Cyprus,sesame,Sesame,67.0
+2004,Jan-Dec,CYP,Cyprus,other,Other,122.0
+2004,Jan-Dec,POL,Poland,sesame,Sesame,1476.0
+2004,Jan-Dec,POL,Poland,other,Other,352.0
+2004,Jan-Dec,ROU,Romania,gum_arabic,Gum arabic,564.0
+2004,Jan-Dec,RUS,Russian Federation,other,Other,125.0
+2004,Jan-Dec,TUR,Türkiye,sesame,Sesame,9293.0
+2004,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,375.0
+2004,Jan-Dec,TUR,Türkiye,other,Other,875.0
+2004,Jan-Dec,UKR,Ukraine,other,Other,18.0
+2004,Jan-Dec,EGY,Egypt,cotton,Cotton,32512.0
+2004,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,28.0
+2004,Jan-Dec,EGY,Egypt,sesame,Sesame,43287.0
+2004,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,407.0
+2004,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,1538.0
+2004,Jan-Dec,EGY,Egypt,livestock,Livestock,11928.0
+2004,Jan-Dec,EGY,Egypt,meat,Meat,440.0
+2004,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,2086.0
+2004,Jan-Dec,EGY,Egypt,other,Other,16277.0
+2004,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,25.0
+2004,Jan-Dec,ETH,Ethiopia,livestock,Livestock,53.0
+2004,Jan-Dec,ETH,Ethiopia,other,Other,1497.0
+2004,Jan-Dec,KEN,Kenya,other,Other,2173.0
+2004,Jan-Dec,ERI,Eritrea,livestock,Livestock,1589.0
+2004,Jan-Dec,ERI,Eritrea,other,Other,442.0
+2004,Jan-Dec,MDG,Madagascar,other,Other,21.0
+2004,Jan-Dec,SWZ,Eswatini,other,Other,31.0
+2004,Jan-Dec,NGA,Nigeria,petroleum,Petroleum,12068.0
+2004,Jan-Dec,TUN,Tunisia,sesame,Sesame,7254.0
+2004,Jan-Dec,TUN,Tunisia,other,Other,338.0
+2004,Jan-Dec,DZA,Algeria,sesame,Sesame,1159.0
+2004,Jan-Dec,BGD,Bangladesh,cotton,Cotton,14408.0
+2004,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,2500281.0
+2004,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,8543.0
+2004,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,16160.0
+2004,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,1669.0
+2004,Jan-Dec,CHN,People's Republic of China,other,Other,376.0
+2004,Jan-Dec,HKG,Hong Kong,hides_skins,Hides and skins,920.0
+2004,Jan-Dec,IDN,Indonesia,petroleum,Petroleum,50346.0
+2004,Jan-Dec,IDN,Indonesia,cotton,Cotton,97.0
+2004,Jan-Dec,IDN,Indonesia,other,Other,195.0
+2004,Jan-Dec,IND,India,cotton,Cotton,6646.0
+2004,Jan-Dec,IND,India,gum_arabic,Gum arabic,1400.0
+2004,Jan-Dec,IND,India,sesame,Sesame,874.0
+2004,Jan-Dec,IND,India,hides_skins,Hides and skins,1837.0
+2004,Jan-Dec,IND,India,other,Other,17147.0
+2004,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,322.0
+2004,Jan-Dec,KOR,South Korea,sesame,Sesame,23133.0
+2004,Jan-Dec,KOR,South Korea,other,Other,80.0
+2004,Jan-Dec,MYS,Malaysia,other,Other,104.0
+2004,Jan-Dec,PAK,Pakistan,cotton,Cotton,3608.0
+2004,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,3595.0
+2004,Jan-Dec,PAK,Pakistan,other,Other,98.0
+2004,Jan-Dec,SGP,Singapore,petroleum,Petroleum,48549.0
+2004,Jan-Dec,SGP,Singapore,cotton,Cotton,410.0
+2004,Jan-Dec,SGP,Singapore,gum_arabic,Gum arabic,36.0
+2004,Jan-Dec,SGP,Singapore,sesame,Sesame,86.0
+2004,Jan-Dec,SGP,Singapore,other,Other,609.0
+2004,Jan-Dec,THA,Thailand,cotton,Cotton,9915.0
+2004,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,213.0
+2004,Jan-Dec,TWN,"Taiwan, Province of China",cotton,Cotton,740.0
+2004,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,119.0
+2004,Jan-Dec,TWN,"Taiwan, Province of China",groundnuts,Groundnuts,74.0
+2004,Jan-Dec,TWN,"Taiwan, Province of China",cake_meal,Cake and meal,40.0
+2004,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,2.0
+2004,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,79400.0
+2004,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,416.0
+2004,Jan-Dec,ARE,United Arab Emirates,gold,Gold,687.0
+2004,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,273.0
+2004,Jan-Dec,ARE,United Arab Emirates,meat,Meat,3933.0
+2004,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,51.0
+2004,Jan-Dec,ARE,United Arab Emirates,other,Other,5397.0
+2004,Jan-Dec,BHR,Bahrain,other,Other,1.0
+2004,Jan-Dec,JOR,Jordan,sesame,Sesame,8163.0
+2004,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,26.0
+2004,Jan-Dec,JOR,Jordan,meat,Meat,515.0
+2004,Jan-Dec,JOR,Jordan,other,Other,854.0
+2004,Jan-Dec,KWT,Kuwait,sesame,Sesame,713.0
+2004,Jan-Dec,KWT,Kuwait,livestock,Livestock,13.0
+2004,Jan-Dec,KWT,Kuwait,other,Other,9.0
+2004,Jan-Dec,LBN,Lebanon,petroleum,Petroleum,11146.0
+2004,Jan-Dec,LBN,Lebanon,sesame,Sesame,13075.0
+2004,Jan-Dec,LBN,Lebanon,meat,Meat,5.0
+2004,Jan-Dec,LBN,Lebanon,other,Other,754.0
+2004,Jan-Dec,LBY,Libya,sesame,Sesame,1460.0
+2004,Jan-Dec,LBY,Libya,hides_skins,Hides and skins,115.0
+2004,Jan-Dec,LBY,Libya,other,Other,1611.0
+2004,Jan-Dec,OMN,Oman,other,Other,18.0
+2004,Jan-Dec,QAT,Qatar,livestock,Livestock,85.0
+2004,Jan-Dec,QAT,Qatar,meat,Meat,479.0
+2004,Jan-Dec,QAT,Qatar,other,Other,38.0
+2004,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,533.0
+2004,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,17023.0
+2004,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,124032.0
+2004,Jan-Dec,SAU,Saudi Arabia,meat,Meat,12495.0
+2004,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,5381.0
+2004,Jan-Dec,SAU,Saudi Arabia,other,Other,4734.0
+2004,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,19.0
+2004,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,12415.0
+2004,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,2276.0
+2004,Jan-Dec,SYR,Syrian Arab Republic,other,Other,1131.0
+2004,Jan-Dec,YEM,Yemen,sesame,Sesame,143.0
+2004,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,16.0
+2004,Jan-Dec,YEM,Yemen,other,Other,3293.0
+2004,Jan-Dec,MEX,Mexico,sesame,Sesame,4491.0
+2004,Jan-Dec,MEX,Mexico,other,Other,10828.0
+2005,Jan-Dec,BEL,Belgium,cotton,Cotton,25.0
+2005,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,4278.0
+2005,Jan-Dec,BEL,Belgium,sesame,Sesame,399.0
+2005,Jan-Dec,BEL,Belgium,other,Other,461.0
+2005,Jan-Dec,CAN,Canada,gold,Gold,62978.0
+2005,Jan-Dec,CAN,Canada,sesame,Sesame,52.0
+2005,Jan-Dec,DNK,Denmark,gum_arabic,Gum arabic,244.0
+2005,Jan-Dec,FIN,Finland,gum_arabic,Gum arabic,834.0
+2005,Jan-Dec,FIN,Finland,other,Other,289.0
+2005,Jan-Dec,FRA,France,gum_arabic,Gum arabic,26013.0
+2005,Jan-Dec,FRA,France,sesame,Sesame,45.0
+2005,Jan-Dec,FRA,France,other,Other,39.0
+2005,Jan-Dec,DEU,Germany,cotton,Cotton,7481.0
+2005,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,13199.0
+2005,Jan-Dec,DEU,Germany,sesame,Sesame,61.0
+2005,Jan-Dec,DEU,Germany,hides_skins,Hides and skins,569.0
+2005,Jan-Dec,DEU,Germany,other,Other,5972.0
+2005,Jan-Dec,GRC,Greece,sesame,Sesame,1660.0
+2005,Jan-Dec,GRC,Greece,other,Other,26.0
+2005,Jan-Dec,IRL,Ireland,cotton,Cotton,52.0
+2005,Jan-Dec,IRL,Ireland,other,Other,1862.0
+2005,Jan-Dec,ITA,Italy,cotton,Cotton,1429.0
+2005,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,11142.0
+2005,Jan-Dec,ITA,Italy,sesame,Sesame,97.0
+2005,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,1076.0
+2005,Jan-Dec,ITA,Italy,other,Other,5385.0
+2005,Jan-Dec,JPN,Japan,petroleum,Petroleum,566735.0
+2005,Jan-Dec,JPN,Japan,cotton,Cotton,1160.0
+2005,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,5923.0
+2005,Jan-Dec,JPN,Japan,sesame,Sesame,3010.0
+2005,Jan-Dec,JPN,Japan,other,Other,700.0
+2005,Jan-Dec,NLD,Netherlands,petroleum,Petroleum,2538.0
+2005,Jan-Dec,NLD,Netherlands,sesame,Sesame,314.0
+2005,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,1850.0
+2005,Jan-Dec,NLD,Netherlands,other,Other,782.0
+2005,Jan-Dec,PRT,Portugal,cotton,Cotton,408.0
+2005,Jan-Dec,PRT,Portugal,other,Other,11316.0
+2005,Jan-Dec,ESP,Spain,cotton,Cotton,558.0
+2005,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,178.0
+2005,Jan-Dec,ESP,Spain,other,Other,648.0
+2005,Jan-Dec,SWE,Sweden,gum_arabic,Gum arabic,5810.0
+2005,Jan-Dec,SWE,Sweden,other,Other,7.0
+2005,Jan-Dec,CHE,Switzerland,gum_arabic,Gum arabic,23.0
+2005,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,18176.0
+2005,Jan-Dec,GBR,United Kingdom,sesame,Sesame,416.0
+2005,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,40.0
+2005,Jan-Dec,GBR,United Kingdom,hides_skins,Hides and skins,6.0
+2005,Jan-Dec,GBR,United Kingdom,other,Other,3148.0
+2005,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,12354.0
+2005,Jan-Dec,BGR,Bulgaria,groundnuts,Groundnuts,49.0
+2005,Jan-Dec,BGR,Bulgaria,other,Other,20.0
+2005,Jan-Dec,CYP,Cyprus,other,Other,8.0
+2005,Jan-Dec,HUN,Hungary,gum_arabic,Gum arabic,7.0
+2005,Jan-Dec,POL,Poland,sesame,Sesame,1539.0
+2005,Jan-Dec,POL,Poland,other,Other,538.0
+2005,Jan-Dec,ROU,Romania,gum_arabic,Gum arabic,640.0
+2005,Jan-Dec,RUS,Russian Federation,other,Other,624.0
+2005,Jan-Dec,TUR,Türkiye,cotton,Cotton,73.0
+2005,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,473.0
+2005,Jan-Dec,TUR,Türkiye,sesame,Sesame,4573.0
+2005,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,2016.0
+2005,Jan-Dec,TUR,Türkiye,other,Other,914.0
+2005,Jan-Dec,EGY,Egypt,cotton,Cotton,31626.0
+2005,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,108.0
+2005,Jan-Dec,EGY,Egypt,sesame,Sesame,25305.0
+2005,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,67.0
+2005,Jan-Dec,EGY,Egypt,livestock,Livestock,10513.0
+2005,Jan-Dec,EGY,Egypt,meat,Meat,1229.0
+2005,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,1663.0
+2005,Jan-Dec,EGY,Egypt,other,Other,8181.0
+2005,Jan-Dec,ERI,Eritrea,livestock,Livestock,2135.0
+2005,Jan-Dec,ERI,Eritrea,other,Other,368.0
+2005,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,54572.0
+2005,Jan-Dec,ETH,Ethiopia,other,Other,556.0
+2005,Jan-Dec,KEN,Kenya,other,Other,2215.0
+2005,Jan-Dec,MDG,Madagascar,other,Other,11.0
+2005,Jan-Dec,DZA,Algeria,sesame,Sesame,726.0
+2005,Jan-Dec,DZA,Algeria,other,Other,6.0
+2005,Jan-Dec,MAR,Morocco,cotton,Cotton,57.0
+2005,Jan-Dec,NGA,Nigeria,other,Other,11.0
+2005,Jan-Dec,TUN,Tunisia,sesame,Sesame,5945.0
+2005,Jan-Dec,TUN,Tunisia,other,Other,76.0
+2005,Jan-Dec,BGD,Bangladesh,cotton,Cotton,19686.0
+2005,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,3385817.0
+2005,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,11935.0
+2005,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,301.0
+2005,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,24175.0
+2005,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,1888.0
+2005,Jan-Dec,CHN,People's Republic of China,other,Other,2987.0
+2005,Jan-Dec,HKG,Hong Kong,cotton,Cotton,735.0
+2005,Jan-Dec,HKG,Hong Kong,hides_skins,Hides and skins,667.0
+2005,Jan-Dec,HKG,Hong Kong,other,Other,20.0
+2005,Jan-Dec,IND,India,cotton,Cotton,12252.0
+2005,Jan-Dec,IND,India,gum_arabic,Gum arabic,1511.0
+2005,Jan-Dec,IND,India,sesame,Sesame,506.0
+2005,Jan-Dec,IND,India,hides_skins,Hides and skins,1455.0
+2005,Jan-Dec,IND,India,other,Other,15047.0
+2005,Jan-Dec,IDN,Indonesia,petroleum,Petroleum,38546.0
+2005,Jan-Dec,IDN,Indonesia,cotton,Cotton,1531.0
+2005,Jan-Dec,PAK,Pakistan,cotton,Cotton,11025.0
+2005,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,6975.0
+2005,Jan-Dec,PAK,Pakistan,other,Other,78.0
+2005,Jan-Dec,SGP,Singapore,petroleum,Petroleum,5791.0
+2005,Jan-Dec,SGP,Singapore,hides_skins,Hides and skins,5.0
+2005,Jan-Dec,SGP,Singapore,other,Other,37.0
+2005,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,367.0
+2005,Jan-Dec,KOR,South Korea,sesame,Sesame,7559.0
+2005,Jan-Dec,TWN,"Taiwan, Province of China",cotton,Cotton,1478.0
+2005,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,268.0
+2005,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,2.0
+2005,Jan-Dec,THA,Thailand,cotton,Cotton,5673.0
+2005,Jan-Dec,JOR,Jordan,sesame,Sesame,2311.0
+2005,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,8.0
+2005,Jan-Dec,JOR,Jordan,meat,Meat,366.0
+2005,Jan-Dec,JOR,Jordan,hides_skins,Hides and skins,25.0
+2005,Jan-Dec,JOR,Jordan,other,Other,405.0
+2005,Jan-Dec,KWT,Kuwait,sesame,Sesame,1171.0
+2005,Jan-Dec,KWT,Kuwait,livestock,Livestock,353.0
+2005,Jan-Dec,KWT,Kuwait,other,Other,32.0
+2005,Jan-Dec,LBN,Lebanon,petroleum,Petroleum,28621.0
+2005,Jan-Dec,LBN,Lebanon,sesame,Sesame,10976.0
+2005,Jan-Dec,LBN,Lebanon,hides_skins,Hides and skins,2328.0
+2005,Jan-Dec,LBN,Lebanon,other,Other,609.0
+2005,Jan-Dec,LBY,Libya,sesame,Sesame,459.0
+2005,Jan-Dec,LBY,Libya,hides_skins,Hides and skins,345.0
+2005,Jan-Dec,LBY,Libya,other,Other,812.0
+2005,Jan-Dec,QAT,Qatar,sesame,Sesame,20.0
+2005,Jan-Dec,QAT,Qatar,livestock,Livestock,14.0
+2005,Jan-Dec,QAT,Qatar,meat,Meat,324.0
+2005,Jan-Dec,QAT,Qatar,other,Other,40.0
+2005,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,16918.0
+2005,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,101645.0
+2005,Jan-Dec,SAU,Saudi Arabia,meat,Meat,14329.0
+2005,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,1319.0
+2005,Jan-Dec,SAU,Saudi Arabia,other,Other,2214.0
+2005,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,9445.0
+2005,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,101.0
+2005,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,629.0
+2005,Jan-Dec,SYR,Syrian Arab Republic,other,Other,2515.0
+2005,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,83282.0
+2005,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,102.0
+2005,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,626.0
+2005,Jan-Dec,ARE,United Arab Emirates,gold,Gold,670.0
+2005,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,114.0
+2005,Jan-Dec,ARE,United Arab Emirates,meat,Meat,1910.0
+2005,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,427.0
+2005,Jan-Dec,ARE,United Arab Emirates,other,Other,2906.0
+2005,Jan-Dec,YEM,Yemen,petroleum,Petroleum,7343.0
+2005,Jan-Dec,YEM,Yemen,sesame,Sesame,267.0
+2005,Jan-Dec,YEM,Yemen,other,Other,3236.0
+2005,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,5885.0
+2005,Jan-Dec,MEX,Mexico,other,Other,7228.0
+2006,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,4186773.0
+2006,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,7926.0
+2006,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,66.0
+2006,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,45709.0
+2006,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,575.0
+2006,Jan-Dec,CHN,People's Republic of China,other,Other,2918.0
+2006,Jan-Dec,JPN,Japan,petroleum,Petroleum,515704.0
+2006,Jan-Dec,JPN,Japan,cotton,Cotton,642.0
+2006,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,3086.0
+2006,Jan-Dec,JPN,Japan,sesame,Sesame,2761.0
+2006,Jan-Dec,JPN,Japan,other,Other,384.0
+2006,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,220033.0
+2006,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,3280.0
+2006,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,904.0
+2006,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1111.0
+2006,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,129.0
+2006,Jan-Dec,ARE,United Arab Emirates,meat,Meat,11.0
+2006,Jan-Dec,ARE,United Arab Emirates,other,Other,1962.0
+2006,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,6.0
+2006,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,15629.0
+2006,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,103904.0
+2006,Jan-Dec,SAU,Saudi Arabia,meat,Meat,4859.0
+2006,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,636.0
+2006,Jan-Dec,SAU,Saudi Arabia,other,Other,1342.0
+2006,Jan-Dec,EGY,Egypt,cotton,Cotton,33399.0
+2006,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,103.0
+2006,Jan-Dec,EGY,Egypt,sesame,Sesame,38516.0
+2006,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,37.0
+2006,Jan-Dec,EGY,Egypt,livestock,Livestock,15732.0
+2006,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,814.0
+2006,Jan-Dec,EGY,Egypt,other,Other,8218.0
+2006,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,50101.0
+2006,Jan-Dec,ETH,Ethiopia,other,Other,206.0
+2006,Jan-Dec,YEM,Yemen,petroleum,Petroleum,42577.0
+2006,Jan-Dec,YEM,Yemen,cotton,Cotton,171.0
+2006,Jan-Dec,YEM,Yemen,other,Other,1465.0
+2006,Jan-Dec,CAN,Canada,gold,Gold,63173.0
+2006,Jan-Dec,IND,India,cotton,Cotton,8487.0
+2006,Jan-Dec,IND,India,gum_arabic,Gum arabic,2851.0
+2006,Jan-Dec,IND,India,sesame,Sesame,382.0
+2006,Jan-Dec,IND,India,hides_skins,Hides and skins,545.0
+2006,Jan-Dec,IND,India,other,Other,10230.0
+2006,Jan-Dec,LBN,Lebanon,petroleum,Petroleum,5514.0
+2006,Jan-Dec,LBN,Lebanon,sesame,Sesame,11592.0
+2006,Jan-Dec,LBN,Lebanon,other,Other,170.0
+2006,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,16862.0
+2006,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,19.0
+2006,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,471.0
+2006,Jan-Dec,SYR,Syrian Arab Republic,other,Other,660.0
+2006,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,8019.0
+2006,Jan-Dec,GBR,United Kingdom,hides_skins,Hides and skins,15.0
+2006,Jan-Dec,GBR,United Kingdom,other,Other,10956.0
+2006,Jan-Dec,CHE,Switzerland,petroleum,Petroleum,15971.0
+2006,Jan-Dec,CHE,Switzerland,gum_arabic,Gum arabic,210.0
+2006,Jan-Dec,CHE,Switzerland,sesame,Sesame,89.0
+2006,Jan-Dec,CHE,Switzerland,other,Other,251.0
+2006,Jan-Dec,SGP,Singapore,petroleum,Petroleum,15934.0
+2006,Jan-Dec,SGP,Singapore,other,Other,21.0
+2006,Jan-Dec,BGD,Bangladesh,cotton,Cotton,13652.0
+2006,Jan-Dec,BGD,Bangladesh,other,Other,19.0
+2006,Jan-Dec,NLD,Netherlands,cotton,Cotton,85.0
+2006,Jan-Dec,NLD,Netherlands,sesame,Sesame,1028.0
+2006,Jan-Dec,NLD,Netherlands,other,Other,12879.0
+2006,Jan-Dec,DEU,Germany,cotton,Cotton,4275.0
+2006,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,4625.0
+2006,Jan-Dec,DEU,Germany,sesame,Sesame,43.0
+2006,Jan-Dec,DEU,Germany,other,Other,4287.0
+2006,Jan-Dec,ITA,Italy,cotton,Cotton,2182.0
+2006,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,7134.0
+2006,Jan-Dec,ITA,Italy,sesame,Sesame,57.0
+2006,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,110.0
+2006,Jan-Dec,ITA,Italy,other,Other,363.0
+2006,Jan-Dec,MEX,Mexico,other,Other,10605.0
+2007,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,7253242.0
+2007,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,2707.0
+2007,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,16766.0
+2007,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,247.0
+2007,Jan-Dec,CHN,People's Republic of China,other,Other,3922.0
+2007,Jan-Dec,JPN,Japan,petroleum,Petroleum,750227.0
+2007,Jan-Dec,JPN,Japan,cotton,Cotton,568.0
+2007,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,2589.0
+2007,Jan-Dec,JPN,Japan,sesame,Sesame,2542.0
+2007,Jan-Dec,JPN,Japan,other,Other,489.0
+2007,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,218073.0
+2007,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,28.0
+2007,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,1412.0
+2007,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,845.0
+2007,Jan-Dec,ARE,United Arab Emirates,gold,Gold,2934.0
+2007,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,121.0
+2007,Jan-Dec,ARE,United Arab Emirates,meat,Meat,1.0
+2007,Jan-Dec,ARE,United Arab Emirates,other,Other,1535.0
+2007,Jan-Dec,SAU,Saudi Arabia,cotton,Cotton,26.0
+2007,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,252.0
+2007,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,14898.0
+2007,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,33.0
+2007,Jan-Dec,SAU,Saudi Arabia,cake_meal,Cake and meal,14.0
+2007,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,68993.0
+2007,Jan-Dec,SAU,Saudi Arabia,meat,Meat,3277.0
+2007,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,23.0
+2007,Jan-Dec,SAU,Saudi Arabia,other,Other,10545.0
+2007,Jan-Dec,NLD,Netherlands,petroleum,Petroleum,89270.0
+2007,Jan-Dec,NLD,Netherlands,sesame,Sesame,333.0
+2007,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,55.0
+2007,Jan-Dec,NLD,Netherlands,other,Other,6450.0
+2007,Jan-Dec,EGY,Egypt,cotton,Cotton,21286.0
+2007,Jan-Dec,EGY,Egypt,sesame,Sesame,10856.0
+2007,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,27.0
+2007,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,652.0
+2007,Jan-Dec,EGY,Egypt,livestock,Livestock,10708.0
+2007,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,1209.0
+2007,Jan-Dec,EGY,Egypt,other,Other,9702.0
+2007,Jan-Dec,KOR,South Korea,petroleum,Petroleum,49265.0
+2007,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,292.0
+2007,Jan-Dec,KOR,South Korea,other,Other,6.0
+2007,Jan-Dec,PAK,Pakistan,petroleum,Petroleum,27393.0
+2007,Jan-Dec,PAK,Pakistan,cotton,Cotton,14557.0
+2007,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,356.0
+2007,Jan-Dec,PAK,Pakistan,other,Other,8.0
+2007,Jan-Dec,CAN,Canada,gold,Gold,60267.0
+2007,Jan-Dec,CAN,Canada,other,Other,1.0
+2007,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,28502.0
+2007,Jan-Dec,ETH,Ethiopia,other,Other,6.0
+2007,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,8794.0
+2007,Jan-Dec,GBR,United Kingdom,sesame,Sesame,84.0
+2007,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,415.0
+2007,Jan-Dec,GBR,United Kingdom,other,Other,20105.0
+2007,Jan-Dec,ITA,Italy,petroleum,Petroleum,1052.0
+2007,Jan-Dec,ITA,Italy,cotton,Cotton,347.0
+2007,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,4236.0
+2007,Jan-Dec,ITA,Italy,sesame,Sesame,141.0
+2007,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,382.0
+2007,Jan-Dec,ITA,Italy,other,Other,16208.0
+2007,Jan-Dec,LBN,Lebanon,petroleum,Petroleum,609.0
+2007,Jan-Dec,LBN,Lebanon,sesame,Sesame,16138.0
+2007,Jan-Dec,LBN,Lebanon,hides_skins,Hides and skins,182.0
+2007,Jan-Dec,LBN,Lebanon,other,Other,288.0
+2007,Jan-Dec,IND,India,cotton,Cotton,6359.0
+2007,Jan-Dec,IND,India,gum_arabic,Gum arabic,1321.0
+2007,Jan-Dec,IND,India,sesame,Sesame,140.0
+2007,Jan-Dec,IND,India,livestock,Livestock,300.0
+2007,Jan-Dec,IND,India,hides_skins,Hides and skins,115.0
+2007,Jan-Dec,IND,India,other,Other,8202.0
+2007,Jan-Dec,BGD,Bangladesh,cotton,Cotton,13063.0
+2007,Jan-Dec,BGD,Bangladesh,other,Other,1.0
+2007,Jan-Dec,FRA,France,gum_arabic,Gum arabic,12685.0
+2007,Jan-Dec,FRA,France,other,Other,17.0
+2007,Jan-Dec,DEU,Germany,cotton,Cotton,4059.0
+2007,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,4755.0
+2007,Jan-Dec,DEU,Germany,hides_skins,Hides and skins,20.0
+2007,Jan-Dec,DEU,Germany,other,Other,2627.0
+2007,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,10127.0
+2007,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,405.0
+2007,Jan-Dec,SYR,Syrian Arab Republic,other,Other,123.0
+2007,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,9401.0
+2007,Jan-Dec,MEX,Mexico,other,Other,8510.0
+2007,Jan-Dec,TUN,Tunisia,sesame,Sesame,7475.0
+2008,Jan-Dec,AUS,Australia,other,Other,23.0
+2008,Jan-Dec,BEL,Belgium,other,Other,1261.0
+2008,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,1023.0
+2008,Jan-Dec,CAN,Canada,other,Other,26405.0
+2008,Jan-Dec,CAN,Canada,gold,Gold,53287.0
+2008,Jan-Dec,DNK,Denmark,other,Other,174.0
+2008,Jan-Dec,DNK,Denmark,gum_arabic,Gum arabic,583.0
+2008,Jan-Dec,DNK,Denmark,cotton,Cotton,92.0
+2008,Jan-Dec,FIN,Finland,other,Other,411.0
+2008,Jan-Dec,FIN,Finland,gum_arabic,Gum arabic,426.0
+2008,Jan-Dec,FRA,France,other,Other,1160.0
+2008,Jan-Dec,FRA,France,gum_arabic,Gum arabic,16877.0
+2008,Jan-Dec,FRA,France,cotton,Cotton,1617.0
+2008,Jan-Dec,DEU,Germany,other,Other,85501.0
+2008,Jan-Dec,DEU,Germany,hides_skins,Hides and skins,268.0
+2008,Jan-Dec,DEU,Germany,livestock,Livestock,2.0
+2008,Jan-Dec,DEU,Germany,sesame,Sesame,6553.0
+2008,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,3781.0
+2008,Jan-Dec,DEU,Germany,cotton,Cotton,4171.0
+2008,Jan-Dec,GRC,Greece,other,Other,164.0
+2008,Jan-Dec,GRC,Greece,sesame,Sesame,7726.0
+2008,Jan-Dec,IRL,Ireland,other,Other,11.0
+2008,Jan-Dec,ITA,Italy,other,Other,6429.0
+2008,Jan-Dec,ITA,Italy,sesame,Sesame,839.0
+2008,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,3639.0
+2008,Jan-Dec,ITA,Italy,cotton,Cotton,2414.0
+2008,Jan-Dec,JPN,Japan,other,Other,184.0
+2008,Jan-Dec,JPN,Japan,sesame,Sesame,12323.0
+2008,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,4916.0
+2008,Jan-Dec,JPN,Japan,cotton,Cotton,692.0
+2008,Jan-Dec,JPN,Japan,petroleum,Petroleum,1108524.0
+2008,Jan-Dec,NLD,Netherlands,other,Other,11043.0
+2008,Jan-Dec,NLD,Netherlands,livestock,Livestock,2.0
+2008,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,148.0
+2008,Jan-Dec,NLD,Netherlands,sesame,Sesame,6364.0
+2008,Jan-Dec,NLD,Netherlands,petroleum,Petroleum,44139.0
+2008,Jan-Dec,NOR,Norway,other,Other,8.0
+2008,Jan-Dec,PRT,Portugal,other,Other,13653.0
+2008,Jan-Dec,PRT,Portugal,cotton,Cotton,374.0
+2008,Jan-Dec,ESP,Spain,other,Other,1543.0
+2008,Jan-Dec,ESP,Spain,sesame,Sesame,127.0
+2008,Jan-Dec,SWE,Sweden,other,Other,3.0
+2008,Jan-Dec,SWE,Sweden,gum_arabic,Gum arabic,1422.0
+2008,Jan-Dec,CHE,Switzerland,other,Other,51.0
+2008,Jan-Dec,CHE,Switzerland,sesame,Sesame,264.0
+2008,Jan-Dec,CHE,Switzerland,petroleum,Petroleum,19003.0
+2008,Jan-Dec,GBR,United Kingdom,other,Other,3931.0
+2008,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,3561.0
+2008,Jan-Dec,GBR,United Kingdom,cotton,Cotton,323.0
+2008,Jan-Dec,USA,United States of America,other,Other,105.0
+2008,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,984.0
+2008,Jan-Dec,USA,United States of America,cotton,Cotton,953.0
+2008,Jan-Dec,BGR,Bulgaria,other,Other,7.0
+2008,Jan-Dec,POL,Poland,other,Other,138.0
+2008,Jan-Dec,POL,Poland,gum_arabic,Gum arabic,281.0
+2008,Jan-Dec,ROU,Romania,groundnuts,Groundnuts,82.0
+2008,Jan-Dec,RUS,Russian Federation,other,Other,933.0
+2008,Jan-Dec,RUS,Russian Federation,sesame,Sesame,1058.0
+2008,Jan-Dec,RUS,Russian Federation,gum_arabic,Gum arabic,1116.0
+2008,Jan-Dec,TUR,Türkiye,other,Other,75.0
+2008,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,91.0
+2008,Jan-Dec,TUR,Türkiye,sesame,Sesame,3343.0
+2008,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,2.0
+2008,Jan-Dec,UKR,Ukraine,other,Other,4.0
+2008,Jan-Dec,EGY,Egypt,other,Other,16362.0
+2008,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,189.0
+2008,Jan-Dec,EGY,Egypt,meat,Meat,409.0
+2008,Jan-Dec,EGY,Egypt,livestock,Livestock,18.0
+2008,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,647.0
+2008,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,30.0
+2008,Jan-Dec,EGY,Egypt,sesame,Sesame,20231.0
+2008,Jan-Dec,EGY,Egypt,cotton,Cotton,22350.0
+2008,Jan-Dec,ERI,Eritrea,other,Other,452.0
+2008,Jan-Dec,ERI,Eritrea,petroleum,Petroleum,846.0
+2008,Jan-Dec,ETH,Ethiopia,other,Other,157.0
+2008,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,985.0
+2008,Jan-Dec,KEN,Kenya,other,Other,2151.0
+2008,Jan-Dec,LBY,Libya,other,Other,519.0
+2008,Jan-Dec,MDG,Madagascar,other,Other,28.0
+2008,Jan-Dec,MWI,Malawi,other,Other,2.0
+2008,Jan-Dec,MAR,Morocco,other,Other,68.0
+2008,Jan-Dec,MAR,Morocco,cotton,Cotton,169.0
+2008,Jan-Dec,SOM,Somalia,other,Other,2.0
+2008,Jan-Dec,TUN,Tunisia,other,Other,447.0
+2008,Jan-Dec,TUN,Tunisia,sesame,Sesame,11129.0
+2008,Jan-Dec,BGD,Bangladesh,other,Other,666.0
+2008,Jan-Dec,BGD,Bangladesh,cotton,Cotton,11201.0
+2008,Jan-Dec,BGD,Bangladesh,petroleum,Petroleum,180.9
+2008,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,159.0
+2008,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,6573.0
+2008,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,682.0
+2008,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,8747825.2
+2008,Jan-Dec,HKG,Hong Kong,other,Other,83.0
+2008,Jan-Dec,HKG,Hong Kong,hides_skins,Hides and skins,70.0
+2008,Jan-Dec,IND,India,other,Other,114910.0
+2008,Jan-Dec,IND,India,hides_skins,Hides and skins,597.0
+2008,Jan-Dec,IND,India,sesame,Sesame,1872.0
+2008,Jan-Dec,IND,India,gum_arabic,Gum arabic,2872.0
+2008,Jan-Dec,IND,India,cotton,Cotton,7065.0
+2008,Jan-Dec,IND,India,petroleum,Petroleum,55662.0
+2008,Jan-Dec,IDN,Indonesia,other,Other,1.0
+2008,Jan-Dec,IDN,Indonesia,cotton,Cotton,205.0
+2008,Jan-Dec,IDN,Indonesia,petroleum,Petroleum,215002.0
+2008,Jan-Dec,MYS,Malaysia,other,Other,0.2
+2008,Jan-Dec,MYS,Malaysia,petroleum,Petroleum,106303.8
+2008,Jan-Dec,PAK,Pakistan,other,Other,2309.0
+2008,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,725.0
+2008,Jan-Dec,PAK,Pakistan,cotton,Cotton,6286.0
+2008,Jan-Dec,KOR,South Korea,other,Other,442.0
+2008,Jan-Dec,KOR,South Korea,livestock,Livestock,2.0
+2008,Jan-Dec,KOR,South Korea,sesame,Sesame,517.0
+2008,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,1456.0
+2008,Jan-Dec,KOR,South Korea,cotton,Cotton,37.0
+2008,Jan-Dec,KOR,South Korea,petroleum,Petroleum,89283.0
+2008,Jan-Dec,SGP,Singapore,other,Other,19.0
+2008,Jan-Dec,SGP,Singapore,meat,Meat,10.0
+2008,Jan-Dec,SGP,Singapore,petroleum,Petroleum,28682.0
+2008,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,725.0
+2008,Jan-Dec,TWN,"Taiwan, Province of China",groundnuts,Groundnuts,135.0
+2008,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,164.0
+2008,Jan-Dec,TWN,"Taiwan, Province of China",cotton,Cotton,444.0
+2008,Jan-Dec,THA,Thailand,other,Other,722.0
+2008,Jan-Dec,THA,Thailand,cotton,Cotton,380.0
+2008,Jan-Dec,THA,Thailand,petroleum,Petroleum,28.0
+2008,Jan-Dec,BHR,Bahrain,livestock,Livestock,28.0
+2008,Jan-Dec,IRQ,Iraq,other,Other,51.0
+2008,Jan-Dec,IRQ,Iraq,sesame,Sesame,80.0
+2008,Jan-Dec,JOR,Jordan,other,Other,2122.0
+2008,Jan-Dec,JOR,Jordan,livestock,Livestock,45.0
+2008,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,83.0
+2008,Jan-Dec,JOR,Jordan,sesame,Sesame,2614.0
+2008,Jan-Dec,KWT,Kuwait,other,Other,511.0
+2008,Jan-Dec,KWT,Kuwait,sesame,Sesame,1421.0
+2008,Jan-Dec,LBN,Lebanon,other,Other,438.0
+2008,Jan-Dec,LBN,Lebanon,sesame,Sesame,12993.0
+2008,Jan-Dec,LBN,Lebanon,gum_arabic,Gum arabic,1263.0
+2008,Jan-Dec,LBN,Lebanon,petroleum,Petroleum,494.0
+2008,Jan-Dec,OMN,Oman,other,Other,112.0
+2008,Jan-Dec,OMN,Oman,meat,Meat,4.0
+2008,Jan-Dec,OMN,Oman,gold,Gold,5.0
+2008,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,25.0
+2008,Jan-Dec,QAT,Qatar,other,Other,257.0
+2008,Jan-Dec,QAT,Qatar,livestock,Livestock,3.0
+2008,Jan-Dec,QAT,Qatar,gold,Gold,122.0
+2008,Jan-Dec,SAU,Saudi Arabia,meat,Meat,970.0
+2008,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,26806.0
+2008,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,4077.0
+2008,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,45882.0
+2008,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,17.0
+2008,Jan-Dec,SAU,Saudi Arabia,cotton,Cotton,310.0
+2008,Jan-Dec,SAU,Saudi Arabia,petroleum,Petroleum,26329.0
+2008,Jan-Dec,SYR,Syrian Arab Republic,other,Other,2500.0
+2008,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,426.0
+2008,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,12496.0
+2008,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,210.0
+2008,Jan-Dec,ARE,United Arab Emirates,meat,Meat,1.0
+2008,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,47.0
+2008,Jan-Dec,ARE,United Arab Emirates,gold,Gold,35192.0
+2008,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,168.0
+2008,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,1513.0
+2008,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,4799.0
+2008,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,575.0
+2008,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,433852.0
+2008,Jan-Dec,YEM,Yemen,other,Other,979.0
+2008,Jan-Dec,YEM,Yemen,hides_skins,Hides and skins,70.0
+2008,Jan-Dec,YEM,Yemen,livestock,Livestock,15.0
+2008,Jan-Dec,YEM,Yemen,gold,Gold,11990.0
+2008,Jan-Dec,YEM,Yemen,sesame,Sesame,1411.0
+2008,Jan-Dec,YEM,Yemen,petroleum,Petroleum,51640.0
+2008,Jan-Dec,BRA,Brazil,other,Other,7.0
+2008,Jan-Dec,MEX,Mexico,other,Other,7710.0
+2008,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,2474.0
+2012,Jan-Dec,AUT,Austria,other,Other,1.0
+2012,Jan-Dec,AUS,Australia,other,Other,76.0
+2012,Jan-Dec,BEL,Belgium,other,Other,42.0
+2012,Jan-Dec,BEL,Belgium,livestock,Livestock,103.0
+2012,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,407.0
+2012,Jan-Dec,CAN,Canada,gold,Gold,93790.0
+2012,Jan-Dec,DNK,Denmark,other,Other,2.0
+2012,Jan-Dec,FRA,France,other,Other,815.0
+2012,Jan-Dec,FRA,France,livestock,Livestock,2858.0
+2012,Jan-Dec,FRA,France,gum_arabic,Gum arabic,26555.0
+2012,Jan-Dec,DEU,Germany,other,Other,2873.0
+2012,Jan-Dec,DEU,Germany,livestock,Livestock,1176.0
+2012,Jan-Dec,DEU,Germany,sesame,Sesame,1040.0
+2012,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,2086.0
+2012,Jan-Dec,GRC,Greece,other,Other,1106.0
+2012,Jan-Dec,GRC,Greece,sesame,Sesame,3391.0
+2012,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,2199.0
+2012,Jan-Dec,ITA,Italy,other,Other,978.0
+2012,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,139.0
+2012,Jan-Dec,ITA,Italy,livestock,Livestock,211.0
+2012,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,5320.0
+2012,Jan-Dec,JPN,Japan,other,Other,259.0
+2012,Jan-Dec,JPN,Japan,livestock,Livestock,55.0
+2012,Jan-Dec,JPN,Japan,sesame,Sesame,2536.0
+2012,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,1737.0
+2012,Jan-Dec,NLD,Netherlands,other,Other,1023.0
+2012,Jan-Dec,NLD,Netherlands,livestock,Livestock,1.0
+2012,Jan-Dec,PRT,Portugal,other,Other,24.0
+2012,Jan-Dec,PRT,Portugal,hides_skins,Hides and skins,72.0
+2012,Jan-Dec,PRT,Portugal,cotton,Cotton,212.0
+2012,Jan-Dec,ESP,Spain,other,Other,6089.0
+2012,Jan-Dec,SWE,Sweden,other,Other,5.0
+2012,Jan-Dec,SWE,Sweden,livestock,Livestock,50.0
+2012,Jan-Dec,SWE,Sweden,sesame,Sesame,254.0
+2012,Jan-Dec,SWE,Sweden,gum_arabic,Gum arabic,1369.0
+2012,Jan-Dec,CHE,Switzerland,other,Other,1.0
+2012,Jan-Dec,CHE,Switzerland,sesame,Sesame,1185.0
+2012,Jan-Dec,GBR,United Kingdom,other,Other,581.0
+2012,Jan-Dec,GBR,United Kingdom,hides_skins,Hides and skins,5426.0
+2012,Jan-Dec,GBR,United Kingdom,livestock,Livestock,78.0
+2012,Jan-Dec,GBR,United Kingdom,sesame,Sesame,8055.0
+2012,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,1068.0
+2012,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,4819.0
+2012,Jan-Dec,POL,Poland,other,Other,18136.0
+2012,Jan-Dec,POL,Poland,livestock,Livestock,177.0
+2012,Jan-Dec,POL,Poland,sesame,Sesame,348.0
+2012,Jan-Dec,RUS,Russian Federation,other,Other,88.0
+2012,Jan-Dec,TUR,Türkiye,other,Other,530.0
+2012,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,756.0
+2012,Jan-Dec,TUR,Türkiye,meat,Meat,284.0
+2012,Jan-Dec,TUR,Türkiye,livestock,Livestock,3019.0
+2012,Jan-Dec,TUR,Türkiye,sesame,Sesame,519.0
+2012,Jan-Dec,UKR,Ukraine,other,Other,55.0
+2012,Jan-Dec,DJI,Djibouti,other,Other,1.0
+2012,Jan-Dec,EGY,Egypt,other,Other,42687.0
+2012,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,163.0
+2012,Jan-Dec,EGY,Egypt,meat,Meat,15305.0
+2012,Jan-Dec,EGY,Egypt,livestock,Livestock,46730.0
+2012,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,1834.0
+2012,Jan-Dec,EGY,Egypt,sesame,Sesame,21375.0
+2012,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,4182.0
+2012,Jan-Dec,EGY,Egypt,cotton,Cotton,940.0
+2012,Jan-Dec,ERI,Eritrea,other,Other,16800.0
+2012,Jan-Dec,ERI,Eritrea,sesame,Sesame,54.0
+2012,Jan-Dec,ERI,Eritrea,cotton,Cotton,360.0
+2012,Jan-Dec,ERI,Eritrea,petroleum,Petroleum,40631.0
+2012,Jan-Dec,ETH,Ethiopia,other,Other,9374.0
+2012,Jan-Dec,ETH,Ethiopia,livestock,Livestock,1587.0
+2012,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,167619.0
+2012,Jan-Dec,KEN,Kenya,other,Other,7119.0
+2012,Jan-Dec,KEN,Kenya,livestock,Livestock,2642.0
+2012,Jan-Dec,LBY,Libya,other,Other,282.0
+2012,Jan-Dec,LBY,Libya,livestock,Livestock,96.0
+2012,Jan-Dec,NAM,Namibia,other,Other,86.0
+2012,Jan-Dec,SWZ,Eswatini,livestock,Livestock,414.0
+2012,Jan-Dec,UGA,Uganda,other,Other,398.0
+2012,Jan-Dec,NGA,Nigeria,other,Other,122.0
+2012,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,364.0
+2012,Jan-Dec,NGA,Nigeria,meat,Meat,10.0
+2012,Jan-Dec,TUN,Tunisia,other,Other,88.0
+2012,Jan-Dec,TUN,Tunisia,livestock,Livestock,270.0
+2012,Jan-Dec,TUN,Tunisia,sesame,Sesame,647.0
+2012,Jan-Dec,SSD,South Sudan,other,Other,80.0
+2012,Jan-Dec,SSD,South Sudan,livestock,Livestock,204.0
+2012,Jan-Dec,BGD,Bangladesh,cotton,Cotton,2602.0
+2012,Jan-Dec,CHN,People's Republic of China,other,Other,3042.0
+2012,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,3710.0
+2012,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,1695.0
+2012,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,100.0
+2012,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,42164.0
+2012,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,58.0
+2012,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,2992.0
+2012,Jan-Dec,HKG,Hong Kong,other,Other,64.0
+2012,Jan-Dec,IND,India,other,Other,2848.0
+2012,Jan-Dec,IND,India,hides_skins,Hides and skins,254.0
+2012,Jan-Dec,IND,India,livestock,Livestock,1097.0
+2012,Jan-Dec,IND,India,groundnuts,Groundnuts,507.0
+2012,Jan-Dec,IND,India,sesame,Sesame,13105.0
+2012,Jan-Dec,IND,India,gum_arabic,Gum arabic,5761.0
+2012,Jan-Dec,IND,India,cotton,Cotton,388.0
+2012,Jan-Dec,IDN,Indonesia,other,Other,34.0
+2012,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,66.0
+2012,Jan-Dec,IDN,Indonesia,cotton,Cotton,56.0
+2012,Jan-Dec,MYS,Malaysia,other,Other,10.0
+2012,Jan-Dec,MYS,Malaysia,sesame,Sesame,131.0
+2012,Jan-Dec,PAK,Pakistan,other,Other,131.0
+2012,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,520.0
+2012,Jan-Dec,PAK,Pakistan,meat,Meat,250.0
+2012,Jan-Dec,PAK,Pakistan,livestock,Livestock,354.0
+2012,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,312.0
+2012,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,40.0
+2012,Jan-Dec,KOR,South Korea,other,Other,1.0
+2012,Jan-Dec,KOR,South Korea,livestock,Livestock,11.0
+2012,Jan-Dec,SGP,Singapore,other,Other,3479.0
+2012,Jan-Dec,SGP,Singapore,livestock,Livestock,1.0
+2012,Jan-Dec,SGP,Singapore,sesame,Sesame,338.0
+2012,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,325.0
+2012,Jan-Dec,TWN,"Taiwan, Province of China",cake_meal,Cake and meal,800.0
+2012,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,41.0
+2012,Jan-Dec,THA,Thailand,other,Other,1.0
+2012,Jan-Dec,THA,Thailand,sesame,Sesame,132.0
+2012,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,28.0
+2012,Jan-Dec,BHR,Bahrain,other,Other,318.0
+2012,Jan-Dec,BHR,Bahrain,hides_skins,Hides and skins,409.0
+2012,Jan-Dec,BHR,Bahrain,meat,Meat,18.0
+2012,Jan-Dec,IRQ,Iraq,other,Other,57.0
+2012,Jan-Dec,JOR,Jordan,other,Other,3912.0
+2012,Jan-Dec,JOR,Jordan,hides_skins,Hides and skins,61.0
+2012,Jan-Dec,JOR,Jordan,meat,Meat,8457.0
+2012,Jan-Dec,JOR,Jordan,livestock,Livestock,152.0
+2012,Jan-Dec,JOR,Jordan,cake_meal,Cake and meal,196.0
+2012,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,255.0
+2012,Jan-Dec,JOR,Jordan,sesame,Sesame,11181.0
+2012,Jan-Dec,KWT,Kuwait,other,Other,444.0
+2012,Jan-Dec,KWT,Kuwait,meat,Meat,446.0
+2012,Jan-Dec,KWT,Kuwait,livestock,Livestock,388.0
+2012,Jan-Dec,KWT,Kuwait,sesame,Sesame,1862.0
+2012,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,1.0
+2012,Jan-Dec,LBN,Lebanon,other,Other,1329.0
+2012,Jan-Dec,LBN,Lebanon,hides_skins,Hides and skins,1928.0
+2012,Jan-Dec,LBN,Lebanon,livestock,Livestock,3397.0
+2012,Jan-Dec,LBN,Lebanon,sesame,Sesame,22352.0
+2012,Jan-Dec,OMN,Oman,other,Other,9.0
+2012,Jan-Dec,OMN,Oman,meat,Meat,159.0
+2012,Jan-Dec,OMN,Oman,livestock,Livestock,610.0
+2012,Jan-Dec,QAT,Qatar,other,Other,1654.0
+2012,Jan-Dec,QAT,Qatar,meat,Meat,1486.0
+2012,Jan-Dec,QAT,Qatar,livestock,Livestock,1309.0
+2012,Jan-Dec,QAT,Qatar,sesame,Sesame,50.0
+2012,Jan-Dec,SAU,Saudi Arabia,other,Other,3862.0
+2012,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,2331.0
+2012,Jan-Dec,SAU,Saudi Arabia,meat,Meat,270.0
+2012,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,273467.0
+2012,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,28890.0
+2012,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,176.0
+2012,Jan-Dec,SYR,Syrian Arab Republic,other,Other,3038.0
+2012,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,105.0
+2012,Jan-Dec,SYR,Syrian Arab Republic,meat,Meat,68.0
+2012,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,1505.0
+2012,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,135.0
+2012,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,11201.0
+2012,Jan-Dec,ARE,United Arab Emirates,other,Other,16761.0
+2012,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,3176.0
+2012,Jan-Dec,ARE,United Arab Emirates,meat,Meat,3250.0
+2012,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,12418.0
+2012,Jan-Dec,ARE,United Arab Emirates,gold,Gold,2064209.0
+2012,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,575.0
+2012,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,354.0
+2012,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,26448.0
+2012,Jan-Dec,YEM,Yemen,other,Other,1412.0
+2012,Jan-Dec,YEM,Yemen,livestock,Livestock,6.0
+2012,Jan-Dec,YEM,Yemen,sesame,Sesame,143.0
+2012,Jan-Dec,BRA,Brazil,other,Other,4.0
+2012,Jan-Dec,MEX,Mexico,other,Other,2060.0
+2012,Jan-Dec,MEX,Mexico,livestock,Livestock,159.0
+2012,Jan-Dec,MEX,Mexico,sesame,Sesame,108.0
+2013,Jan-Dec,AUT,Austria,other,Other,2.0
+2013,Jan-Dec,AUS,Australia,other,Other,5.0
+2013,Jan-Dec,BEL,Belgium,other,Other,1484.0
+2013,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,58.0
+2013,Jan-Dec,CAN,Canada,other,Other,52.0
+2013,Jan-Dec,CAN,Canada,gold,Gold,122658.0
+2013,Jan-Dec,CAN,Canada,gum_arabic,Gum arabic,94.0
+2013,Jan-Dec,DNK,Denmark,livestock,Livestock,94.0
+2013,Jan-Dec,FIN,Finland,other,Other,11355.0
+2013,Jan-Dec,FRA,France,other,Other,30066.0
+2013,Jan-Dec,FRA,France,sesame,Sesame,31.0
+2013,Jan-Dec,FRA,France,gum_arabic,Gum arabic,23389.0
+2013,Jan-Dec,DEU,Germany,other,Other,6451.0
+2013,Jan-Dec,DEU,Germany,livestock,Livestock,1.0
+2013,Jan-Dec,DEU,Germany,sesame,Sesame,214.0
+2013,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,2827.0
+2013,Jan-Dec,DEU,Germany,cotton,Cotton,1789.0
+2013,Jan-Dec,GRC,Greece,other,Other,285.0
+2013,Jan-Dec,GRC,Greece,sesame,Sesame,5945.0
+2013,Jan-Dec,IRL,Ireland,other,Other,341.0
+2013,Jan-Dec,ITA,Italy,other,Other,9189.0
+2013,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,420.0
+2013,Jan-Dec,ITA,Italy,livestock,Livestock,110.0
+2013,Jan-Dec,ITA,Italy,sesame,Sesame,1228.0
+2013,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,355.0
+2013,Jan-Dec,JPN,Japan,other,Other,5128.0
+2013,Jan-Dec,JPN,Japan,groundnuts,Groundnuts,36.0
+2013,Jan-Dec,JPN,Japan,sesame,Sesame,1128.0
+2013,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,1.0
+2013,Jan-Dec,NLD,Netherlands,other,Other,18865.0
+2013,Jan-Dec,NLD,Netherlands,sesame,Sesame,1128.0
+2013,Jan-Dec,PRT,Portugal,other,Other,11423.0
+2013,Jan-Dec,PRT,Portugal,cotton,Cotton,171.0
+2013,Jan-Dec,ESP,Spain,other,Other,7604.0
+2013,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,23.0
+2013,Jan-Dec,ESP,Spain,livestock,Livestock,22.0
+2013,Jan-Dec,ESP,Spain,sesame,Sesame,153.0
+2013,Jan-Dec,ESP,Spain,gum_arabic,Gum arabic,44.0
+2013,Jan-Dec,SWE,Sweden,other,Other,965.0
+2013,Jan-Dec,SWE,Sweden,gum_arabic,Gum arabic,25.0
+2013,Jan-Dec,CHE,Switzerland,other,Other,4.0
+2013,Jan-Dec,GBR,United Kingdom,other,Other,14715.0
+2013,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,668.0
+2013,Jan-Dec,GBR,United Kingdom,sesame,Sesame,1524.0
+2013,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,889.0
+2013,Jan-Dec,USA,United States of America,other,Other,4246.0
+2013,Jan-Dec,USA,United States of America,livestock,Livestock,1.0
+2013,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,4023.0
+2013,Jan-Dec,BGR,Bulgaria,other,Other,88.0
+2013,Jan-Dec,CYP,Cyprus,sesame,Sesame,31.0
+2013,Jan-Dec,POL,Poland,other,Other,12646.0
+2013,Jan-Dec,POL,Poland,sesame,Sesame,652.0
+2013,Jan-Dec,TUR,Türkiye,other,Other,3123.0
+2013,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,1715.0
+2013,Jan-Dec,TUR,Türkiye,meat,Meat,131.0
+2013,Jan-Dec,TUR,Türkiye,livestock,Livestock,241.0
+2013,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,215.0
+2013,Jan-Dec,TUR,Türkiye,sesame,Sesame,12872.0
+2013,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,63.0
+2013,Jan-Dec,DJI,Djibouti,other,Other,428.0
+2013,Jan-Dec,EGY,Egypt,other,Other,14629.0
+2013,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,1158.0
+2013,Jan-Dec,EGY,Egypt,meat,Meat,95.0
+2013,Jan-Dec,EGY,Egypt,livestock,Livestock,18692.0
+2013,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,4010.0
+2013,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,7822.0
+2013,Jan-Dec,EGY,Egypt,sesame,Sesame,39767.0
+2013,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,344.0
+2013,Jan-Dec,EGY,Egypt,cotton,Cotton,9849.0
+2013,Jan-Dec,ERI,Eritrea,other,Other,44604.0
+2013,Jan-Dec,ERI,Eritrea,livestock,Livestock,1634.0
+2013,Jan-Dec,ERI,Eritrea,cake_meal,Cake and meal,664.0
+2013,Jan-Dec,ETH,Ethiopia,other,Other,2490.0
+2013,Jan-Dec,ETH,Ethiopia,groundnuts,Groundnuts,189.0
+2013,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,48644.0
+2013,Jan-Dec,KEN,Kenya,other,Other,20383.0
+2013,Jan-Dec,LBY,Libya,other,Other,913.0
+2013,Jan-Dec,LBY,Libya,sesame,Sesame,52.0
+2013,Jan-Dec,LBY,Libya,gum_arabic,Gum arabic,6.0
+2013,Jan-Dec,MDG,Madagascar,other,Other,12.0
+2013,Jan-Dec,MWI,Malawi,other,Other,8.0
+2013,Jan-Dec,SYC,Seychelles,other,Other,1.0
+2013,Jan-Dec,UGA,Uganda,other,Other,1305.0
+2013,Jan-Dec,DZA,Algeria,other,Other,101.0
+2013,Jan-Dec,DZA,Algeria,groundnuts,Groundnuts,38.0
+2013,Jan-Dec,DZA,Algeria,sesame,Sesame,962.0
+2013,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,134.0
+2013,Jan-Dec,MAR,Morocco,other,Other,2.0
+2013,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,1926.0
+2013,Jan-Dec,TUN,Tunisia,other,Other,1327.0
+2013,Jan-Dec,TUN,Tunisia,hides_skins,Hides and skins,137.0
+2013,Jan-Dec,TUN,Tunisia,sesame,Sesame,9790.0
+2013,Jan-Dec,SSD,South Sudan,other,Other,326.0
+2013,Jan-Dec,SSD,South Sudan,livestock,Livestock,1.0
+2013,Jan-Dec,BGD,Bangladesh,cotton,Cotton,4083.0
+2013,Jan-Dec,CHN,People's Republic of China,other,Other,13243.0
+2013,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,2550.0
+2013,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,296.0
+2013,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,6427.0
+2013,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,653.0
+2013,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,59642.0
+2013,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,1024.0
+2013,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,23639.0
+2013,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,3910565.0
+2013,Jan-Dec,HKG,Hong Kong,other,Other,25.0
+2013,Jan-Dec,HKG,Hong Kong,livestock,Livestock,1.0
+2013,Jan-Dec,IND,India,other,Other,13574.0
+2013,Jan-Dec,IND,India,hides_skins,Hides and skins,985.0
+2013,Jan-Dec,IND,India,livestock,Livestock,13.0
+2013,Jan-Dec,IND,India,cake_meal,Cake and meal,64.0
+2013,Jan-Dec,IND,India,groundnuts,Groundnuts,4240.0
+2013,Jan-Dec,IND,India,sesame,Sesame,19614.0
+2013,Jan-Dec,IND,India,gum_arabic,Gum arabic,7118.0
+2013,Jan-Dec,IND,India,cotton,Cotton,4202.0
+2013,Jan-Dec,IDN,Indonesia,other,Other,734.0
+2013,Jan-Dec,IDN,Indonesia,hides_skins,Hides and skins,21.0
+2013,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,1064.0
+2013,Jan-Dec,IDN,Indonesia,cotton,Cotton,58.0
+2013,Jan-Dec,MYS,Malaysia,other,Other,82.0
+2013,Jan-Dec,MYS,Malaysia,sesame,Sesame,445.0
+2013,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,81.0
+2013,Jan-Dec,PAK,Pakistan,other,Other,1364.0
+2013,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,1264.0
+2013,Jan-Dec,PAK,Pakistan,livestock,Livestock,38.0
+2013,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,216.0
+2013,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,11.0
+2013,Jan-Dec,PAK,Pakistan,cotton,Cotton,1507.0
+2013,Jan-Dec,KOR,South Korea,other,Other,32.0
+2013,Jan-Dec,KOR,South Korea,sesame,Sesame,6363.0
+2013,Jan-Dec,SGP,Singapore,other,Other,4498.0
+2013,Jan-Dec,SGP,Singapore,cake_meal,Cake and meal,903.0
+2013,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,176.0
+2013,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,2.0
+2013,Jan-Dec,TWN,"Taiwan, Province of China",cake_meal,Cake and meal,853.0
+2013,Jan-Dec,TWN,"Taiwan, Province of China",groundnuts,Groundnuts,250.0
+2013,Jan-Dec,TWN,"Taiwan, Province of China",sesame,Sesame,1410.0
+2013,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,12.0
+2013,Jan-Dec,THA,Thailand,other,Other,254.0
+2013,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,172.0
+2013,Jan-Dec,THA,Thailand,cotton,Cotton,77.0
+2013,Jan-Dec,BHR,Bahrain,other,Other,419.0
+2013,Jan-Dec,BHR,Bahrain,gum_arabic,Gum arabic,11.0
+2013,Jan-Dec,IRQ,Iraq,other,Other,56.0
+2013,Jan-Dec,IRQ,Iraq,groundnuts,Groundnuts,57.0
+2013,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,9.0
+2013,Jan-Dec,JOR,Jordan,other,Other,9460.0
+2013,Jan-Dec,JOR,Jordan,meat,Meat,709.0
+2013,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,2263.0
+2013,Jan-Dec,JOR,Jordan,sesame,Sesame,16761.0
+2013,Jan-Dec,KWT,Kuwait,other,Other,873.0
+2013,Jan-Dec,KWT,Kuwait,meat,Meat,9.0
+2013,Jan-Dec,KWT,Kuwait,groundnuts,Groundnuts,22.0
+2013,Jan-Dec,KWT,Kuwait,sesame,Sesame,922.0
+2013,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,5.0
+2013,Jan-Dec,LBN,Lebanon,other,Other,2521.0
+2013,Jan-Dec,LBN,Lebanon,groundnuts,Groundnuts,20.0
+2013,Jan-Dec,LBN,Lebanon,sesame,Sesame,24768.0
+2013,Jan-Dec,OMN,Oman,other,Other,58.0
+2013,Jan-Dec,OMN,Oman,livestock,Livestock,41.0
+2013,Jan-Dec,OMN,Oman,cake_meal,Cake and meal,1199.0
+2013,Jan-Dec,QAT,Qatar,other,Other,2545.0
+2013,Jan-Dec,QAT,Qatar,meat,Meat,69.0
+2013,Jan-Dec,QAT,Qatar,livestock,Livestock,2205.0
+2013,Jan-Dec,QAT,Qatar,cake_meal,Cake and meal,454.0
+2013,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,2.0
+2013,Jan-Dec,SAU,Saudi Arabia,other,Other,90293.0
+2013,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,20766.0
+2013,Jan-Dec,SAU,Saudi Arabia,meat,Meat,24.0
+2013,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,292298.0
+2013,Jan-Dec,SAU,Saudi Arabia,gold,Gold,1922.0
+2013,Jan-Dec,SAU,Saudi Arabia,cake_meal,Cake and meal,5637.0
+2013,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,60.0
+2013,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,32664.0
+2013,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,248.0
+2013,Jan-Dec,SYR,Syrian Arab Republic,other,Other,68.0
+2013,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,87.0
+2013,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,2.0
+2013,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,627.0
+2013,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,7632.0
+2013,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,34.0
+2013,Jan-Dec,ARE,United Arab Emirates,other,Other,99580.0
+2013,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,103.0
+2013,Jan-Dec,ARE,United Arab Emirates,meat,Meat,2302.0
+2013,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,36981.0
+2013,Jan-Dec,ARE,United Arab Emirates,gold,Gold,923847.0
+2013,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,881.0
+2013,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,1668.0
+2013,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,6693.0
+2013,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,350.0
+2013,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,27900.0
+2013,Jan-Dec,YEM,Yemen,other,Other,1742.0
+2013,Jan-Dec,YEM,Yemen,hides_skins,Hides and skins,16.0
+2013,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,1687.0
+2013,Jan-Dec,YEM,Yemen,sesame,Sesame,590.0
+2013,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,24.0
+2013,Jan-Dec,YEM,Yemen,petroleum,Petroleum,25923.0
+2013,Jan-Dec,BRA,Brazil,other,Other,71.0
+2013,Jan-Dec,MEX,Mexico,other,Other,3913.0
+2013,Jan-Dec,MEX,Mexico,groundnuts,Groundnuts,762.0
+2013,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,10.0
+2014,Jan-Dec,AUS,Australia,other,Other,26.0
+2014,Jan-Dec,AUS,Australia,livestock,Livestock,247.0
+2014,Jan-Dec,AUS,Australia,sesame,Sesame,897.0
+2014,Jan-Dec,BEL,Belgium,other,Other,9135.0
+2014,Jan-Dec,BEL,Belgium,sesame,Sesame,171.0
+2014,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,76.0
+2014,Jan-Dec,CAN,Canada,other,Other,994.0
+2014,Jan-Dec,CAN,Canada,gold,Gold,62121.0
+2014,Jan-Dec,FIN,Finland,other,Other,204.0
+2014,Jan-Dec,FRA,France,other,Other,18019.0
+2014,Jan-Dec,FRA,France,gum_arabic,Gum arabic,21912.0
+2014,Jan-Dec,DEU,Germany,other,Other,9951.0
+2014,Jan-Dec,DEU,Germany,livestock,Livestock,9.0
+2014,Jan-Dec,DEU,Germany,sesame,Sesame,461.0
+2014,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,1454.0
+2014,Jan-Dec,DEU,Germany,cotton,Cotton,1380.0
+2014,Jan-Dec,GRC,Greece,other,Other,244.0
+2014,Jan-Dec,GRC,Greece,sesame,Sesame,16785.0
+2014,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,4.0
+2014,Jan-Dec,IRL,Ireland,gum_arabic,Gum arabic,347.0
+2014,Jan-Dec,ITA,Italy,other,Other,8734.0
+2014,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,1143.0
+2014,Jan-Dec,ITA,Italy,sesame,Sesame,232.0
+2014,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,522.0
+2014,Jan-Dec,JPN,Japan,other,Other,2996.0
+2014,Jan-Dec,JPN,Japan,sesame,Sesame,805.0
+2014,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,194.0
+2014,Jan-Dec,NLD,Netherlands,other,Other,4980.0
+2014,Jan-Dec,NLD,Netherlands,sesame,Sesame,620.0
+2014,Jan-Dec,PRT,Portugal,other,Other,838.0
+2014,Jan-Dec,ESP,Spain,other,Other,1277.0
+2014,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,74.0
+2014,Jan-Dec,ESP,Spain,sesame,Sesame,226.0
+2014,Jan-Dec,ESP,Spain,gum_arabic,Gum arabic,34.0
+2014,Jan-Dec,SWE,Sweden,other,Other,2.0
+2014,Jan-Dec,SWE,Sweden,petroleum,Petroleum,552.0
+2014,Jan-Dec,CHE,Switzerland,other,Other,477.0
+2014,Jan-Dec,GBR,United Kingdom,other,Other,10226.0
+2014,Jan-Dec,GBR,United Kingdom,livestock,Livestock,1.0
+2014,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,1011.0
+2014,Jan-Dec,GBR,United Kingdom,petroleum,Petroleum,1.0
+2014,Jan-Dec,USA,United States of America,other,Other,4837.0
+2014,Jan-Dec,USA,United States of America,sesame,Sesame,559.0
+2014,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,5731.0
+2014,Jan-Dec,HUN,Hungary,other,Other,10.0
+2014,Jan-Dec,POL,Poland,other,Other,7887.0
+2014,Jan-Dec,POL,Poland,sesame,Sesame,1222.0
+2014,Jan-Dec,ROU,Romania,other,Other,7261.0
+2014,Jan-Dec,ROU,Romania,petroleum,Petroleum,2209.0
+2014,Jan-Dec,TUR,Türkiye,other,Other,1779.0
+2014,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,959.0
+2014,Jan-Dec,TUR,Türkiye,livestock,Livestock,553.0
+2014,Jan-Dec,TUR,Türkiye,gold,Gold,550.0
+2014,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,451.0
+2014,Jan-Dec,TUR,Türkiye,sesame,Sesame,16613.0
+2014,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,266.0
+2014,Jan-Dec,TUR,Türkiye,cotton,Cotton,40.0
+2014,Jan-Dec,DJI,Djibouti,other,Other,2.0
+2014,Jan-Dec,EGY,Egypt,other,Other,28372.0
+2014,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,53.0
+2014,Jan-Dec,EGY,Egypt,meat,Meat,234.0
+2014,Jan-Dec,EGY,Egypt,livestock,Livestock,119952.0
+2014,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,745.0
+2014,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,188.0
+2014,Jan-Dec,EGY,Egypt,sesame,Sesame,51483.0
+2014,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,338.0
+2014,Jan-Dec,EGY,Egypt,cotton,Cotton,11033.0
+2014,Jan-Dec,EGY,Egypt,petroleum,Petroleum,96.0
+2014,Jan-Dec,ERI,Eritrea,other,Other,17813.0
+2014,Jan-Dec,ERI,Eritrea,cake_meal,Cake and meal,297.0
+2014,Jan-Dec,ERI,Eritrea,gum_arabic,Gum arabic,1151.0
+2014,Jan-Dec,ETH,Ethiopia,other,Other,21046.0
+2014,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,861.0
+2014,Jan-Dec,ETH,Ethiopia,cotton,Cotton,3152.0
+2014,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,90715.0
+2014,Jan-Dec,KEN,Kenya,other,Other,989.0
+2014,Jan-Dec,LBY,Libya,other,Other,3645.0
+2014,Jan-Dec,LBY,Libya,livestock,Livestock,1398.0
+2014,Jan-Dec,LBY,Libya,gum_arabic,Gum arabic,24.0
+2014,Jan-Dec,MDG,Madagascar,other,Other,10.0
+2014,Jan-Dec,MWI,Malawi,other,Other,59.0
+2014,Jan-Dec,MUS,Mauritius,other,Other,45.0
+2014,Jan-Dec,RWA,Rwanda,other,Other,47.0
+2014,Jan-Dec,SYC,Seychelles,other,Other,1.0
+2014,Jan-Dec,SYC,Seychelles,groundnuts,Groundnuts,60.0
+2014,Jan-Dec,SWZ,Eswatini,other,Other,433.0
+2014,Jan-Dec,SWZ,Eswatini,gold,Gold,7737.0
+2014,Jan-Dec,SWZ,Eswatini,sesame,Sesame,138.0
+2014,Jan-Dec,SWZ,Eswatini,petroleum,Petroleum,509.0
+2014,Jan-Dec,UGA,Uganda,other,Other,3024.0
+2014,Jan-Dec,DZA,Algeria,other,Other,99.0
+2014,Jan-Dec,DZA,Algeria,sesame,Sesame,1742.0
+2014,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,12.0
+2014,Jan-Dec,MAR,Morocco,other,Other,5.0
+2014,Jan-Dec,NGA,Nigeria,other,Other,203.0
+2014,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,3502.0
+2014,Jan-Dec,SSD,South Sudan,other,Other,452.0
+2014,Jan-Dec,BGD,Bangladesh,cotton,Cotton,1831.0
+2014,Jan-Dec,CHN,People's Republic of China,other,Other,14725.0
+2014,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,817.0
+2014,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,585.0
+2014,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,2373.0
+2014,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,139928.0
+2014,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,2946.0
+2014,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,11263.0
+2014,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,1142137.0
+2014,Jan-Dec,HKG,Hong Kong,other,Other,3.0
+2014,Jan-Dec,HKG,Hong Kong,livestock,Livestock,6.0
+2014,Jan-Dec,IND,India,other,Other,22870.0
+2014,Jan-Dec,IND,India,hides_skins,Hides and skins,1568.0
+2014,Jan-Dec,IND,India,livestock,Livestock,22.0
+2014,Jan-Dec,IND,India,gold,Gold,1435.0
+2014,Jan-Dec,IND,India,cake_meal,Cake and meal,50.0
+2014,Jan-Dec,IND,India,groundnuts,Groundnuts,136.0
+2014,Jan-Dec,IND,India,sesame,Sesame,11848.0
+2014,Jan-Dec,IND,India,gum_arabic,Gum arabic,5374.0
+2014,Jan-Dec,IND,India,cotton,Cotton,1027.0
+2014,Jan-Dec,IDN,Indonesia,other,Other,322.0
+2014,Jan-Dec,IDN,Indonesia,livestock,Livestock,11.0
+2014,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,105.0
+2014,Jan-Dec,MYS,Malaysia,other,Other,28.0
+2014,Jan-Dec,MYS,Malaysia,livestock,Livestock,2.0
+2014,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,50.0
+2014,Jan-Dec,PAK,Pakistan,other,Other,110.0
+2014,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,1563.0
+2014,Jan-Dec,PAK,Pakistan,livestock,Livestock,17.0
+2014,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,87.0
+2014,Jan-Dec,KOR,South Korea,other,Other,29.0
+2014,Jan-Dec,KOR,South Korea,livestock,Livestock,4.0
+2014,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,31.0
+2014,Jan-Dec,SGP,Singapore,other,Other,2771.0
+2014,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,400.0
+2014,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,6.0
+2014,Jan-Dec,THA,Thailand,other,Other,99.0
+2014,Jan-Dec,THA,Thailand,livestock,Livestock,9.0
+2014,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,33.0
+2014,Jan-Dec,THA,Thailand,cotton,Cotton,316.0
+2014,Jan-Dec,BHR,Bahrain,other,Other,868.0
+2014,Jan-Dec,BHR,Bahrain,meat,Meat,34.0
+2014,Jan-Dec,BHR,Bahrain,sesame,Sesame,235.0
+2014,Jan-Dec,BHR,Bahrain,gum_arabic,Gum arabic,24.0
+2014,Jan-Dec,IRQ,Iraq,other,Other,201.0
+2014,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,88.0
+2014,Jan-Dec,JOR,Jordan,other,Other,10587.0
+2014,Jan-Dec,JOR,Jordan,meat,Meat,33.0
+2014,Jan-Dec,JOR,Jordan,cake_meal,Cake and meal,10.0
+2014,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,624.0
+2014,Jan-Dec,JOR,Jordan,sesame,Sesame,20864.0
+2014,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,9.0
+2014,Jan-Dec,KWT,Kuwait,other,Other,2478.0
+2014,Jan-Dec,KWT,Kuwait,meat,Meat,2.0
+2014,Jan-Dec,KWT,Kuwait,livestock,Livestock,13483.0
+2014,Jan-Dec,KWT,Kuwait,sesame,Sesame,629.0
+2014,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,47.0
+2014,Jan-Dec,LBN,Lebanon,other,Other,926.0
+2014,Jan-Dec,LBN,Lebanon,livestock,Livestock,68.0
+2014,Jan-Dec,LBN,Lebanon,cake_meal,Cake and meal,29.0
+2014,Jan-Dec,LBN,Lebanon,sesame,Sesame,28238.0
+2014,Jan-Dec,LBN,Lebanon,gum_arabic,Gum arabic,64.0
+2014,Jan-Dec,OMN,Oman,other,Other,77.0
+2014,Jan-Dec,OMN,Oman,meat,Meat,14.0
+2014,Jan-Dec,OMN,Oman,cake_meal,Cake and meal,1877.0
+2014,Jan-Dec,OMN,Oman,sesame,Sesame,608.0
+2014,Jan-Dec,QAT,Qatar,other,Other,9843.0
+2014,Jan-Dec,QAT,Qatar,meat,Meat,361.0
+2014,Jan-Dec,QAT,Qatar,livestock,Livestock,102.0
+2014,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,5.0
+2014,Jan-Dec,SAU,Saudi Arabia,other,Other,30888.0
+2014,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,18632.0
+2014,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,537828.0
+2014,Jan-Dec,SAU,Saudi Arabia,cake_meal,Cake and meal,3023.0
+2014,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,44567.0
+2014,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,311.0
+2014,Jan-Dec,SAU,Saudi Arabia,petroleum,Petroleum,10.0
+2014,Jan-Dec,SYR,Syrian Arab Republic,other,Other,734.0
+2014,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,68.0
+2014,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,45381.0
+2014,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,1190.0
+2014,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,12867.0
+2014,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,24.0
+2014,Jan-Dec,ARE,United Arab Emirates,other,Other,68612.0
+2014,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,139.0
+2014,Jan-Dec,ARE,United Arab Emirates,meat,Meat,1203.0
+2014,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,21949.0
+2014,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1187593.0
+2014,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,2046.0
+2014,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,13127.0
+2014,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,368.0
+2014,Jan-Dec,ARE,United Arab Emirates,petroleum,Petroleum,16987.0
+2014,Jan-Dec,YEM,Yemen,other,Other,5585.0
+2014,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,206.0
+2014,Jan-Dec,YEM,Yemen,sesame,Sesame,2967.0
+2014,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,339.0
+2014,Jan-Dec,BRA,Brazil,other,Other,143.0
+2014,Jan-Dec,BRA,Brazil,gum_arabic,Gum arabic,12.0
+2014,Jan-Dec,MEX,Mexico,other,Other,4653.0
+2014,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,24.0
+2014,Jan-Dec,TUN,Tunisia,other,Other,87.0
+2014,Jan-Dec,TUN,Tunisia,sesame,Sesame,16750.0
+2014,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,15.0
+2015,Jan-Dec,AUS,Australia,other,Other,14.0
+2015,Jan-Dec,AUS,Australia,livestock,Livestock,1.0
+2015,Jan-Dec,AUS,Australia,sesame,Sesame,562.0
+2015,Jan-Dec,BEL,Belgium,other,Other,1211.0
+2015,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,101.0
+2015,Jan-Dec,CAN,Canada,other,Other,14.0
+2015,Jan-Dec,CAN,Canada,livestock,Livestock,8249.0
+2015,Jan-Dec,CAN,Canada,gold,Gold,19869.0
+2015,Jan-Dec,FIN,Finland,other,Other,1.0
+2015,Jan-Dec,FRA,France,other,Other,2091.0
+2015,Jan-Dec,FRA,France,gum_arabic,Gum arabic,43573.0
+2015,Jan-Dec,DEU,Germany,other,Other,2593.0
+2015,Jan-Dec,DEU,Germany,livestock,Livestock,6.0
+2015,Jan-Dec,DEU,Germany,gold,Gold,4432.0
+2015,Jan-Dec,DEU,Germany,sesame,Sesame,49.0
+2015,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,2272.0
+2015,Jan-Dec,DEU,Germany,cotton,Cotton,1865.0
+2015,Jan-Dec,GRC,Greece,other,Other,106.0
+2015,Jan-Dec,GRC,Greece,sesame,Sesame,15677.0
+2015,Jan-Dec,IRL,Ireland,gum_arabic,Gum arabic,189.0
+2015,Jan-Dec,ITA,Italy,other,Other,2574.0
+2015,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,1025.0
+2015,Jan-Dec,ITA,Italy,meat,Meat,53.0
+2015,Jan-Dec,ITA,Italy,sesame,Sesame,588.0
+2015,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,1521.0
+2015,Jan-Dec,JPN,Japan,other,Other,2004.0
+2015,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,326.0
+2015,Jan-Dec,NLD,Netherlands,other,Other,8245.0
+2015,Jan-Dec,NLD,Netherlands,hides_skins,Hides and skins,80.0
+2015,Jan-Dec,NLD,Netherlands,sesame,Sesame,24.0
+2015,Jan-Dec,NOR,Norway,other,Other,4.0
+2015,Jan-Dec,PRT,Portugal,other,Other,8243.0
+2015,Jan-Dec,ESP,Spain,other,Other,32.0
+2015,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,24.0
+2015,Jan-Dec,ESP,Spain,sesame,Sesame,293.0
+2015,Jan-Dec,SWE,Sweden,other,Other,3.0
+2015,Jan-Dec,SWE,Sweden,hides_skins,Hides and skins,23.0
+2015,Jan-Dec,CHE,Switzerland,cotton,Cotton,383.0
+2015,Jan-Dec,GBR,United Kingdom,other,Other,5121.0
+2015,Jan-Dec,GBR,United Kingdom,hides_skins,Hides and skins,3.0
+2015,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,2339.0
+2015,Jan-Dec,USA,United States of America,other,Other,43.0
+2015,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,2756.0
+2015,Jan-Dec,BGR,Bulgaria,other,Other,75.0
+2015,Jan-Dec,POL,Poland,sesame,Sesame,1715.0
+2015,Jan-Dec,ROU,Romania,other,Other,7542.0
+2015,Jan-Dec,RUS,Russian Federation,other,Other,2.0
+2015,Jan-Dec,RUS,Russian Federation,gum_arabic,Gum arabic,130.0
+2015,Jan-Dec,TUR,Türkiye,other,Other,1828.0
+2015,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,2425.0
+2015,Jan-Dec,TUR,Türkiye,meat,Meat,188.0
+2015,Jan-Dec,TUR,Türkiye,livestock,Livestock,403.0
+2015,Jan-Dec,TUR,Türkiye,gold,Gold,602.0
+2015,Jan-Dec,TUR,Türkiye,sesame,Sesame,25110.0
+2015,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,99.0
+2015,Jan-Dec,TUR,Türkiye,cotton,Cotton,4382.0
+2015,Jan-Dec,UKR,Ukraine,other,Other,57.0
+2015,Jan-Dec,UKR,Ukraine,gum_arabic,Gum arabic,111.0
+2015,Jan-Dec,DJI,Djibouti,other,Other,102.0
+2015,Jan-Dec,ETH,Ethiopia,other,Other,30849.0
+2015,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,1949.0
+2015,Jan-Dec,ETH,Ethiopia,gum_arabic,Gum arabic,241.0
+2015,Jan-Dec,ETH,Ethiopia,cotton,Cotton,396.0
+2015,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,53276.0
+2015,Jan-Dec,KEN,Kenya,other,Other,1181.0
+2015,Jan-Dec,KEN,Kenya,hides_skins,Hides and skins,4.0
+2015,Jan-Dec,UGA,Uganda,other,Other,142.0
+2015,Jan-Dec,EGY,Egypt,other,Other,23559.0
+2015,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,326.0
+2015,Jan-Dec,EGY,Egypt,meat,Meat,886.0
+2015,Jan-Dec,EGY,Egypt,livestock,Livestock,222918.0
+2015,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,458.0
+2015,Jan-Dec,EGY,Egypt,sesame,Sesame,44002.0
+2015,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,438.0
+2015,Jan-Dec,EGY,Egypt,cotton,Cotton,11779.0
+2015,Jan-Dec,RWA,Rwanda,other,Other,156.0
+2015,Jan-Dec,BDI,Burundi,gold,Gold,423.0
+2015,Jan-Dec,ERI,Eritrea,other,Other,16685.0
+2015,Jan-Dec,ERI,Eritrea,cake_meal,Cake and meal,121.0
+2015,Jan-Dec,ERI,Eritrea,groundnuts,Groundnuts,94.0
+2015,Jan-Dec,ERI,Eritrea,gum_arabic,Gum arabic,4526.0
+2015,Jan-Dec,LBY,Libya,other,Other,165.0
+2015,Jan-Dec,LBY,Libya,livestock,Livestock,7.0
+2015,Jan-Dec,LBY,Libya,sesame,Sesame,294.0
+2015,Jan-Dec,LBY,Libya,gum_arabic,Gum arabic,5.0
+2015,Jan-Dec,SWZ,Eswatini,other,Other,329.0
+2015,Jan-Dec,MAR,Morocco,other,Other,17.0
+2015,Jan-Dec,MAR,Morocco,gold,Gold,5074.0
+2015,Jan-Dec,DZA,Algeria,hides_skins,Hides and skins,858.0
+2015,Jan-Dec,DZA,Algeria,sesame,Sesame,2608.0
+2015,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,38.0
+2015,Jan-Dec,TUN,Tunisia,other,Other,54.0
+2015,Jan-Dec,TUN,Tunisia,sesame,Sesame,12905.0
+2015,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,18.0
+2015,Jan-Dec,NGA,Nigeria,other,Other,6.0
+2015,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,2172.0
+2015,Jan-Dec,NGA,Nigeria,gum_arabic,Gum arabic,78.0
+2015,Jan-Dec,NAM,Namibia,other,Other,15.0
+2015,Jan-Dec,SOM,Somalia,other,Other,50.0
+2015,Jan-Dec,SSD,South Sudan,other,Other,656.0
+2015,Jan-Dec,CHN,People's Republic of China,other,Other,5682.0
+2015,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,1214.0
+2015,Jan-Dec,CHN,People's Republic of China,meat,Meat,113.0
+2015,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,780.0
+2015,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,135715.0
+2015,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,1668.0
+2015,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,20441.0
+2015,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,573906.0
+2015,Jan-Dec,HKG,Hong Kong,other,Other,13.0
+2015,Jan-Dec,HKG,Hong Kong,livestock,Livestock,1862.0
+2015,Jan-Dec,IND,India,other,Other,13477.0
+2015,Jan-Dec,IND,India,hides_skins,Hides and skins,1686.0
+2015,Jan-Dec,IND,India,meat,Meat,141.0
+2015,Jan-Dec,IND,India,gold,Gold,4385.0
+2015,Jan-Dec,IND,India,groundnuts,Groundnuts,76.0
+2015,Jan-Dec,IND,India,sesame,Sesame,5872.0
+2015,Jan-Dec,IND,India,gum_arabic,Gum arabic,11718.0
+2015,Jan-Dec,IDN,Indonesia,other,Other,69.0
+2015,Jan-Dec,IDN,Indonesia,livestock,Livestock,15.0
+2015,Jan-Dec,IDN,Indonesia,gold,Gold,4727.0
+2015,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,83.0
+2015,Jan-Dec,MYS,Malaysia,other,Other,230.0
+2015,Jan-Dec,MYS,Malaysia,livestock,Livestock,1.0
+2015,Jan-Dec,MYS,Malaysia,sesame,Sesame,2.0
+2015,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,23.0
+2015,Jan-Dec,PAK,Pakistan,other,Other,245.0
+2015,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,262.0
+2015,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,61.0
+2015,Jan-Dec,KOR,South Korea,other,Other,157.0
+2015,Jan-Dec,KOR,South Korea,sesame,Sesame,1236.0
+2015,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,75.0
+2015,Jan-Dec,SGP,Singapore,other,Other,1401.0
+2015,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,63.0
+2015,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,27.0
+2015,Jan-Dec,TWN,"Taiwan, Province of China",cake_meal,Cake and meal,50.0
+2015,Jan-Dec,TWN,"Taiwan, Province of China",sesame,Sesame,183.0
+2015,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,22.0
+2015,Jan-Dec,THA,Thailand,other,Other,115.0
+2015,Jan-Dec,THA,Thailand,livestock,Livestock,925.0
+2015,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,24.0
+2015,Jan-Dec,BHR,Bahrain,other,Other,467.0
+2015,Jan-Dec,BHR,Bahrain,meat,Meat,16.0
+2015,Jan-Dec,BHR,Bahrain,livestock,Livestock,39.0
+2015,Jan-Dec,BHR,Bahrain,gum_arabic,Gum arabic,1.0
+2015,Jan-Dec,IRQ,Iraq,other,Other,74.0
+2015,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,90.0
+2015,Jan-Dec,JOR,Jordan,other,Other,6259.0
+2015,Jan-Dec,JOR,Jordan,meat,Meat,34.0
+2015,Jan-Dec,JOR,Jordan,cake_meal,Cake and meal,4.0
+2015,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,732.0
+2015,Jan-Dec,JOR,Jordan,sesame,Sesame,21960.0
+2015,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,14.0
+2015,Jan-Dec,KWT,Kuwait,other,Other,1635.0
+2015,Jan-Dec,KWT,Kuwait,meat,Meat,3.0
+2015,Jan-Dec,KWT,Kuwait,livestock,Livestock,3424.0
+2015,Jan-Dec,KWT,Kuwait,sesame,Sesame,1631.0
+2015,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,10.0
+2015,Jan-Dec,LBN,Lebanon,other,Other,26.0
+2015,Jan-Dec,LBN,Lebanon,sesame,Sesame,36851.0
+2015,Jan-Dec,OMN,Oman,other,Other,339.0
+2015,Jan-Dec,OMN,Oman,meat,Meat,31.0
+2015,Jan-Dec,OMN,Oman,sesame,Sesame,43.0
+2015,Jan-Dec,QAT,Qatar,other,Other,4212.0
+2015,Jan-Dec,QAT,Qatar,meat,Meat,10009.0
+2015,Jan-Dec,QAT,Qatar,livestock,Livestock,7523.0
+2015,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,126.0
+2015,Jan-Dec,SAU,Saudi Arabia,other,Other,25517.0
+2015,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,16448.0
+2015,Jan-Dec,SAU,Saudi Arabia,meat,Meat,23276.0
+2015,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,542521.0
+2015,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,49416.0
+2015,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,442.0
+2015,Jan-Dec,SYR,Syrian Arab Republic,other,Other,166.0
+2015,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,511.0
+2015,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,2.0
+2015,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,846.0
+2015,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,9296.0
+2015,Jan-Dec,ARE,United Arab Emirates,other,Other,32029.0
+2015,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,993.0
+2015,Jan-Dec,ARE,United Arab Emirates,meat,Meat,10825.0
+2015,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,852.0
+2015,Jan-Dec,ARE,United Arab Emirates,gold,Gold,686185.0
+2015,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,7726.0
+2015,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,1682.0
+2015,Jan-Dec,YEM,Yemen,other,Other,1532.0
+2015,Jan-Dec,YEM,Yemen,sesame,Sesame,1376.0
+2015,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,26.0
+2015,Jan-Dec,BRA,Brazil,other,Other,379.0
+2015,Jan-Dec,BRA,Brazil,gum_arabic,Gum arabic,20.0
+2015,Jan-Dec,MEX,Mexico,other,Other,3093.0
+2015,Jan-Dec,MEX,Mexico,sesame,Sesame,345.0
+2015,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,39.0
+2016,Jan-Dec,AUS,Australia,other,Other,2399.0
+2016,Jan-Dec,AUS,Australia,cake_meal,Cake and meal,1.0
+2016,Jan-Dec,AUS,Australia,sesame,Sesame,116.0
+2016,Jan-Dec,BEL,Belgium,other,Other,589.0
+2016,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,1614.0
+2016,Jan-Dec,CAN,Canada,other,Other,23.0
+2016,Jan-Dec,CAN,Canada,gum_arabic,Gum arabic,97.0
+2016,Jan-Dec,DNK,Denmark,other,Other,2712.0
+2016,Jan-Dec,DNK,Denmark,gum_arabic,Gum arabic,3988.0
+2016,Jan-Dec,DNK,Denmark,cotton,Cotton,459.0
+2016,Jan-Dec,FRA,France,other,Other,3075.0
+2016,Jan-Dec,FRA,France,gum_arabic,Gum arabic,43080.0
+2016,Jan-Dec,DEU,Germany,other,Other,6357.0
+2016,Jan-Dec,DEU,Germany,gold,Gold,4867.0
+2016,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,2732.0
+2016,Jan-Dec,DEU,Germany,cotton,Cotton,193.0
+2016,Jan-Dec,GRC,Greece,other,Other,39.0
+2016,Jan-Dec,GRC,Greece,sesame,Sesame,9911.0
+2016,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,216.0
+2016,Jan-Dec,ITA,Italy,other,Other,9110.0
+2016,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,630.0
+2016,Jan-Dec,ITA,Italy,sesame,Sesame,55.0
+2016,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,7064.0
+2016,Jan-Dec,JPN,Japan,other,Other,652.0
+2016,Jan-Dec,JPN,Japan,livestock,Livestock,101.0
+2016,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,2638.0
+2016,Jan-Dec,NLD,Netherlands,other,Other,17439.0
+2016,Jan-Dec,NLD,Netherlands,sesame,Sesame,266.0
+2016,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,97.0
+2016,Jan-Dec,NOR,Norway,other,Other,15.0
+2016,Jan-Dec,ESP,Spain,other,Other,59.0
+2016,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,34.0
+2016,Jan-Dec,ESP,Spain,sesame,Sesame,81.0
+2016,Jan-Dec,SWE,Sweden,other,Other,4.0
+2016,Jan-Dec,SWE,Sweden,livestock,Livestock,1.0
+2016,Jan-Dec,CHE,Switzerland,other,Other,280.0
+2016,Jan-Dec,GBR,United Kingdom,other,Other,3726.0
+2016,Jan-Dec,GBR,United Kingdom,livestock,Livestock,1.0
+2016,Jan-Dec,GBR,United Kingdom,sesame,Sesame,315.0
+2016,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,6869.0
+2016,Jan-Dec,USA,United States of America,other,Other,1017.0
+2016,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,8786.0
+2016,Jan-Dec,BGR,Bulgaria,other,Other,3.0
+2016,Jan-Dec,BGR,Bulgaria,sesame,Sesame,19.0
+2016,Jan-Dec,POL,Poland,other,Other,15691.0
+2016,Jan-Dec,POL,Poland,sesame,Sesame,922.0
+2016,Jan-Dec,ROU,Romania,other,Other,4726.0
+2016,Jan-Dec,ROU,Romania,sesame,Sesame,16.0
+2016,Jan-Dec,RUS,Russian Federation,other,Other,49.0
+2016,Jan-Dec,RUS,Russian Federation,groundnuts,Groundnuts,79.0
+2016,Jan-Dec,TUR,Türkiye,other,Other,5635.0
+2016,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,1228.0
+2016,Jan-Dec,TUR,Türkiye,livestock,Livestock,13.0
+2016,Jan-Dec,TUR,Türkiye,gold,Gold,4698.0
+2016,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,1588.0
+2016,Jan-Dec,TUR,Türkiye,sesame,Sesame,19438.0
+2016,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,155.0
+2016,Jan-Dec,TUR,Türkiye,cotton,Cotton,13378.0
+2016,Jan-Dec,UKR,Ukraine,other,Other,204.0
+2016,Jan-Dec,UKR,Ukraine,livestock,Livestock,1.0
+2016,Jan-Dec,UKR,Ukraine,groundnuts,Groundnuts,62.0
+2016,Jan-Dec,DJI,Djibouti,other,Other,73.0
+2016,Jan-Dec,DJI,Djibouti,groundnuts,Groundnuts,123.0
+2016,Jan-Dec,DJI,Djibouti,sesame,Sesame,39.0
+2016,Jan-Dec,EGY,Egypt,other,Other,21146.0
+2016,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,439.0
+2016,Jan-Dec,EGY,Egypt,meat,Meat,21498.0
+2016,Jan-Dec,EGY,Egypt,livestock,Livestock,275583.0
+2016,Jan-Dec,EGY,Egypt,gold,Gold,121.0
+2016,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,24.0
+2016,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,1590.0
+2016,Jan-Dec,EGY,Egypt,sesame,Sesame,60569.0
+2016,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,606.0
+2016,Jan-Dec,EGY,Egypt,cotton,Cotton,30279.0
+2016,Jan-Dec,ERI,Eritrea,other,Other,16721.0
+2016,Jan-Dec,ERI,Eritrea,groundnuts,Groundnuts,48.0
+2016,Jan-Dec,ERI,Eritrea,gum_arabic,Gum arabic,4004.0
+2016,Jan-Dec,ETH,Ethiopia,other,Other,6267.0
+2016,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,579.0
+2016,Jan-Dec,ETH,Ethiopia,groundnuts,Groundnuts,154.0
+2016,Jan-Dec,ETH,Ethiopia,cotton,Cotton,120.0
+2016,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,64651.0
+2016,Jan-Dec,KEN,Kenya,other,Other,189.0
+2016,Jan-Dec,LBY,Libya,other,Other,352.0
+2016,Jan-Dec,LBY,Libya,sesame,Sesame,230.0
+2016,Jan-Dec,MDG,Madagascar,other,Other,10.0
+2016,Jan-Dec,MWI,Malawi,gum_arabic,Gum arabic,7.0
+2016,Jan-Dec,SWZ,Eswatini,other,Other,1430.0
+2016,Jan-Dec,SWZ,Eswatini,gum_arabic,Gum arabic,51.0
+2016,Jan-Dec,UGA,Uganda,other,Other,76.0
+2016,Jan-Dec,ZWE,Zimbabwe,other,Other,3.0
+2016,Jan-Dec,DZA,Algeria,other,Other,130.0
+2016,Jan-Dec,DZA,Algeria,groundnuts,Groundnuts,24.0
+2016,Jan-Dec,DZA,Algeria,sesame,Sesame,1902.0
+2016,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,51.0
+2016,Jan-Dec,MAR,Morocco,gold,Gold,5360.0
+2016,Jan-Dec,NGA,Nigeria,other,Other,7.0
+2016,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,1530.0
+2016,Jan-Dec,TUN,Tunisia,other,Other,627.0
+2016,Jan-Dec,TUN,Tunisia,groundnuts,Groundnuts,16.0
+2016,Jan-Dec,TUN,Tunisia,sesame,Sesame,7989.0
+2016,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,48.0
+2016,Jan-Dec,SSD,South Sudan,other,Other,440.0
+2016,Jan-Dec,BGD,Bangladesh,other,Other,191.0
+2016,Jan-Dec,CHN,People's Republic of China,other,Other,10310.0
+2016,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,746.0
+2016,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,5.0
+2016,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,18659.0
+2016,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,391.0
+2016,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,140453.0
+2016,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,767.0
+2016,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,16997.0
+2016,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,271062.0
+2016,Jan-Dec,HKG,Hong Kong,other,Other,59.0
+2016,Jan-Dec,HKG,Hong Kong,livestock,Livestock,12.0
+2016,Jan-Dec,IND,India,other,Other,43467.0
+2016,Jan-Dec,IND,India,hides_skins,Hides and skins,1692.0
+2016,Jan-Dec,IND,India,cake_meal,Cake and meal,17.0
+2016,Jan-Dec,IND,India,groundnuts,Groundnuts,1509.0
+2016,Jan-Dec,IND,India,sesame,Sesame,26397.0
+2016,Jan-Dec,IND,India,gum_arabic,Gum arabic,11945.0
+2016,Jan-Dec,IND,India,cotton,Cotton,3377.0
+2016,Jan-Dec,IDN,Indonesia,hides_skins,Hides and skins,15.0
+2016,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,3168.0
+2016,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,313.0
+2016,Jan-Dec,IDN,Indonesia,cotton,Cotton,354.0
+2016,Jan-Dec,MYS,Malaysia,other,Other,55.0
+2016,Jan-Dec,MYS,Malaysia,livestock,Livestock,3.0
+2016,Jan-Dec,MYS,Malaysia,groundnuts,Groundnuts,211.0
+2016,Jan-Dec,MYS,Malaysia,sesame,Sesame,1.0
+2016,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,356.0
+2016,Jan-Dec,MYS,Malaysia,cotton,Cotton,2608.0
+2016,Jan-Dec,PAK,Pakistan,other,Other,1154.0
+2016,Jan-Dec,PAK,Pakistan,livestock,Livestock,1.0
+2016,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,1540.0
+2016,Jan-Dec,PAK,Pakistan,sesame,Sesame,64.0
+2016,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,120.0
+2016,Jan-Dec,PAK,Pakistan,cotton,Cotton,9023.0
+2016,Jan-Dec,KOR,South Korea,other,Other,131.0
+2016,Jan-Dec,KOR,South Korea,livestock,Livestock,3.0
+2016,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,86.0
+2016,Jan-Dec,SGP,Singapore,other,Other,5948.0
+2016,Jan-Dec,SGP,Singapore,livestock,Livestock,1.0
+2016,Jan-Dec,SGP,Singapore,sesame,Sesame,594.0
+2016,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,1502.0
+2016,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,14.0
+2016,Jan-Dec,TWN,"Taiwan, Province of China",cake_meal,Cake and meal,51.0
+2016,Jan-Dec,TWN,"Taiwan, Province of China",groundnuts,Groundnuts,112.0
+2016,Jan-Dec,TWN,"Taiwan, Province of China",sesame,Sesame,95.0
+2016,Jan-Dec,TWN,"Taiwan, Province of China",cotton,Cotton,365.0
+2016,Jan-Dec,THA,Thailand,other,Other,147.0
+2016,Jan-Dec,THA,Thailand,livestock,Livestock,8.0
+2016,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,222.0
+2016,Jan-Dec,BHR,Bahrain,other,Other,447.0
+2016,Jan-Dec,BHR,Bahrain,meat,Meat,134.0
+2016,Jan-Dec,BHR,Bahrain,livestock,Livestock,494.0
+2016,Jan-Dec,BHR,Bahrain,sesame,Sesame,152.0
+2016,Jan-Dec,BHR,Bahrain,gum_arabic,Gum arabic,12.0
+2016,Jan-Dec,IRQ,Iraq,other,Other,1565.0
+2016,Jan-Dec,IRQ,Iraq,meat,Meat,25.0
+2016,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,178.0
+2016,Jan-Dec,JOR,Jordan,other,Other,7948.0
+2016,Jan-Dec,JOR,Jordan,cake_meal,Cake and meal,8.0
+2016,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,2229.0
+2016,Jan-Dec,JOR,Jordan,sesame,Sesame,18858.0
+2016,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,673.0
+2016,Jan-Dec,KWT,Kuwait,other,Other,849.0
+2016,Jan-Dec,KWT,Kuwait,meat,Meat,797.0
+2016,Jan-Dec,KWT,Kuwait,livestock,Livestock,1446.0
+2016,Jan-Dec,KWT,Kuwait,sesame,Sesame,2034.0
+2016,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,25.0
+2016,Jan-Dec,LBN,Lebanon,other,Other,2080.0
+2016,Jan-Dec,LBN,Lebanon,groundnuts,Groundnuts,43.0
+2016,Jan-Dec,LBN,Lebanon,sesame,Sesame,22192.0
+2016,Jan-Dec,OMN,Oman,other,Other,974.0
+2016,Jan-Dec,OMN,Oman,meat,Meat,13.0
+2016,Jan-Dec,OMN,Oman,livestock,Livestock,383.0
+2016,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,166.0
+2016,Jan-Dec,OMN,Oman,sesame,Sesame,719.0
+2016,Jan-Dec,QAT,Qatar,other,Other,7046.0
+2016,Jan-Dec,QAT,Qatar,meat,Meat,7008.0
+2016,Jan-Dec,QAT,Qatar,livestock,Livestock,822.0
+2016,Jan-Dec,QAT,Qatar,cake_meal,Cake and meal,185.0
+2016,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,209.0
+2016,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,3.0
+2016,Jan-Dec,SAU,Saudi Arabia,other,Other,36801.0
+2016,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,7132.0
+2016,Jan-Dec,SAU,Saudi Arabia,meat,Meat,2311.0
+2016,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,430669.0
+2016,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,44.0
+2016,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,28952.0
+2016,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,560.0
+2016,Jan-Dec,SYR,Syrian Arab Republic,other,Other,300.0
+2016,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,62.0
+2016,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,3.0
+2016,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,1692.0
+2016,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,11040.0
+2016,Jan-Dec,ARE,United Arab Emirates,other,Other,59340.0
+2016,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,515.0
+2016,Jan-Dec,ARE,United Arab Emirates,meat,Meat,5274.0
+2016,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,1465.0
+2016,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1028792.0
+2016,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,4833.0
+2016,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,2741.0
+2016,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,11565.0
+2016,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,670.0
+2016,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,491.0
+2016,Jan-Dec,YEM,Yemen,other,Other,5735.0
+2016,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,1270.0
+2016,Jan-Dec,YEM,Yemen,sesame,Sesame,3206.0
+2016,Jan-Dec,BRA,Brazil,other,Other,409.0
+2016,Jan-Dec,BRA,Brazil,gum_arabic,Gum arabic,4.0
+2016,Jan-Dec,MEX,Mexico,other,Other,4149.0
+2016,Jan-Dec,MEX,Mexico,sesame,Sesame,347.0
+2016,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,18.0
+2017,Jan-Dec,AUS,Australia,other,Other,75.0
+2017,Jan-Dec,AUS,Australia,groundnuts,Groundnuts,1.0
+2017,Jan-Dec,AUS,Australia,sesame,Sesame,404.0
+2017,Jan-Dec,AUS,Australia,gum_arabic,Gum arabic,2.0
+2017,Jan-Dec,BEL,Belgium,other,Other,718.0
+2017,Jan-Dec,BEL,Belgium,groundnuts,Groundnuts,161.0
+2017,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,1928.0
+2017,Jan-Dec,DNK,Denmark,other,Other,556.0
+2017,Jan-Dec,DNK,Denmark,gum_arabic,Gum arabic,473.0
+2017,Jan-Dec,FIN,Finland,gum_arabic,Gum arabic,638.0
+2017,Jan-Dec,FRA,France,other,Other,6668.0
+2017,Jan-Dec,FRA,France,groundnuts,Groundnuts,89.0
+2017,Jan-Dec,FRA,France,gum_arabic,Gum arabic,52059.0
+2017,Jan-Dec,FRA,France,cotton,Cotton,320.0
+2017,Jan-Dec,DEU,Germany,other,Other,1966.0
+2017,Jan-Dec,DEU,Germany,gold,Gold,4390.0
+2017,Jan-Dec,DEU,Germany,sesame,Sesame,43.0
+2017,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,10199.0
+2017,Jan-Dec,DEU,Germany,cotton,Cotton,3094.0
+2017,Jan-Dec,GRC,Greece,other,Other,263.0
+2017,Jan-Dec,GRC,Greece,sesame,Sesame,9028.0
+2017,Jan-Dec,ITA,Italy,other,Other,10379.0
+2017,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,1109.0
+2017,Jan-Dec,ITA,Italy,sesame,Sesame,690.0
+2017,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,5282.0
+2017,Jan-Dec,JPN,Japan,other,Other,975.0
+2017,Jan-Dec,JPN,Japan,meat,Meat,6.0
+2017,Jan-Dec,JPN,Japan,sesame,Sesame,246.0
+2017,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,2230.0
+2017,Jan-Dec,NLD,Netherlands,other,Other,2965.0
+2017,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,148.0
+2017,Jan-Dec,NLD,Netherlands,sesame,Sesame,361.0
+2017,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,393.0
+2017,Jan-Dec,PRT,Portugal,other,Other,6.0
+2017,Jan-Dec,ESP,Spain,other,Other,13143.0
+2017,Jan-Dec,ESP,Spain,groundnuts,Groundnuts,14.0
+2017,Jan-Dec,ESP,Spain,sesame,Sesame,285.0
+2017,Jan-Dec,SWE,Sweden,other,Other,79.0
+2017,Jan-Dec,CHE,Switzerland,other,Other,563.0
+2017,Jan-Dec,GBR,United Kingdom,other,Other,12878.0
+2017,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,14.0
+2017,Jan-Dec,GBR,United Kingdom,sesame,Sesame,482.0
+2017,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,6218.0
+2017,Jan-Dec,USA,United States of America,other,Other,314.0
+2017,Jan-Dec,USA,United States of America,meat,Meat,1.0
+2017,Jan-Dec,USA,United States of America,sesame,Sesame,29.0
+2017,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,15989.0
+2017,Jan-Dec,BGR,Bulgaria,other,Other,20.0
+2017,Jan-Dec,BGR,Bulgaria,groundnuts,Groundnuts,13.0
+2017,Jan-Dec,BGR,Bulgaria,sesame,Sesame,21.0
+2017,Jan-Dec,HUN,Hungary,groundnuts,Groundnuts,64.0
+2017,Jan-Dec,POL,Poland,sesame,Sesame,666.0
+2017,Jan-Dec,ROU,Romania,other,Other,65.0
+2017,Jan-Dec,ROU,Romania,petroleum,Petroleum,18921.0
+2017,Jan-Dec,RUS,Russian Federation,other,Other,30.0
+2017,Jan-Dec,TUR,Türkiye,other,Other,5780.0
+2017,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,1291.0
+2017,Jan-Dec,TUR,Türkiye,gold,Gold,5755.0
+2017,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,1123.0
+2017,Jan-Dec,TUR,Türkiye,sesame,Sesame,29882.0
+2017,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,110.0
+2017,Jan-Dec,TUR,Türkiye,cotton,Cotton,22765.0
+2017,Jan-Dec,UKR,Ukraine,gum_arabic,Gum arabic,255.0
+2017,Jan-Dec,DJI,Djibouti,other,Other,14741.0
+2017,Jan-Dec,DJI,Djibouti,groundnuts,Groundnuts,51.0
+2017,Jan-Dec,DJI,Djibouti,sesame,Sesame,29.0
+2017,Jan-Dec,EGY,Egypt,other,Other,23323.0
+2017,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,586.0
+2017,Jan-Dec,EGY,Egypt,meat,Meat,29889.0
+2017,Jan-Dec,EGY,Egypt,livestock,Livestock,290837.0
+2017,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,1197.0
+2017,Jan-Dec,EGY,Egypt,sesame,Sesame,64172.0
+2017,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,425.0
+2017,Jan-Dec,EGY,Egypt,cotton,Cotton,39840.0
+2017,Jan-Dec,ERI,Eritrea,other,Other,19071.0
+2017,Jan-Dec,ERI,Eritrea,hides_skins,Hides and skins,73.0
+2017,Jan-Dec,ETH,Ethiopia,other,Other,22021.0
+2017,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,6034.0
+2017,Jan-Dec,ETH,Ethiopia,groundnuts,Groundnuts,48.0
+2017,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,94802.0
+2017,Jan-Dec,KEN,Kenya,other,Other,21660.0
+2017,Jan-Dec,KEN,Kenya,hides_skins,Hides and skins,143.0
+2017,Jan-Dec,LBY,Libya,other,Other,659.0
+2017,Jan-Dec,LBY,Libya,groundnuts,Groundnuts,55.0
+2017,Jan-Dec,SYC,Seychelles,other,Other,65.0
+2017,Jan-Dec,SWZ,Eswatini,other,Other,114.0
+2017,Jan-Dec,UGA,Uganda,other,Other,53.0
+2017,Jan-Dec,DZA,Algeria,other,Other,1.0
+2017,Jan-Dec,DZA,Algeria,groundnuts,Groundnuts,275.0
+2017,Jan-Dec,DZA,Algeria,sesame,Sesame,1384.0
+2017,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,383.0
+2017,Jan-Dec,MAR,Morocco,other,Other,46.0
+2017,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,3161.0
+2017,Jan-Dec,SOM,Somalia,other,Other,5251.0
+2017,Jan-Dec,SOM,Somalia,groundnuts,Groundnuts,14.0
+2017,Jan-Dec,SOM,Somalia,sesame,Sesame,13.0
+2017,Jan-Dec,TUN,Tunisia,other,Other,159.0
+2017,Jan-Dec,TUN,Tunisia,sesame,Sesame,7465.0
+2017,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,11.0
+2017,Jan-Dec,SSD,South Sudan,other,Other,777.0
+2017,Jan-Dec,BGD,Bangladesh,cotton,Cotton,295.0
+2017,Jan-Dec,CHN,People's Republic of China,other,Other,66648.0
+2017,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,18.0
+2017,Jan-Dec,CHN,People's Republic of China,meat,Meat,3511.0
+2017,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,21.0
+2017,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,21071.0
+2017,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,8509.0
+2017,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,187264.0
+2017,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,1824.0
+2017,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,24477.0
+2017,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,300858.0
+2017,Jan-Dec,HKG,Hong Kong,meat,Meat,33.0
+2017,Jan-Dec,IND,India,other,Other,54797.0
+2017,Jan-Dec,IND,India,hides_skins,Hides and skins,511.0
+2017,Jan-Dec,IND,India,cake_meal,Cake and meal,275.0
+2017,Jan-Dec,IND,India,groundnuts,Groundnuts,6985.0
+2017,Jan-Dec,IND,India,sesame,Sesame,15508.0
+2017,Jan-Dec,IND,India,gum_arabic,Gum arabic,11036.0
+2017,Jan-Dec,IND,India,cotton,Cotton,1463.0
+2017,Jan-Dec,IDN,Indonesia,other,Other,1214.0
+2017,Jan-Dec,IDN,Indonesia,meat,Meat,3.0
+2017,Jan-Dec,IDN,Indonesia,cake_meal,Cake and meal,10.0
+2017,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,22252.0
+2017,Jan-Dec,IDN,Indonesia,sesame,Sesame,60.0
+2017,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,239.0
+2017,Jan-Dec,MYS,Malaysia,other,Other,159.0
+2017,Jan-Dec,MYS,Malaysia,meat,Meat,2.0
+2017,Jan-Dec,MYS,Malaysia,groundnuts,Groundnuts,7134.0
+2017,Jan-Dec,MYS,Malaysia,sesame,Sesame,3.0
+2017,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,582.0
+2017,Jan-Dec,MYS,Malaysia,cotton,Cotton,4725.0
+2017,Jan-Dec,PAK,Pakistan,other,Other,5966.0
+2017,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,50.0
+2017,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,2400.0
+2017,Jan-Dec,PAK,Pakistan,sesame,Sesame,72.0
+2017,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,27.0
+2017,Jan-Dec,PAK,Pakistan,cotton,Cotton,40183.0
+2017,Jan-Dec,KOR,South Korea,other,Other,2034.0
+2017,Jan-Dec,KOR,South Korea,meat,Meat,2.0
+2017,Jan-Dec,KOR,South Korea,sesame,Sesame,290.0
+2017,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,171.0
+2017,Jan-Dec,SGP,Singapore,groundnuts,Groundnuts,139.0
+2017,Jan-Dec,SGP,Singapore,sesame,Sesame,1303.0
+2017,Jan-Dec,SGP,Singapore,cotton,Cotton,310.0
+2017,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,143.0
+2017,Jan-Dec,TWN,"Taiwan, Province of China",meat,Meat,8.0
+2017,Jan-Dec,TWN,"Taiwan, Province of China",groundnuts,Groundnuts,763.0
+2017,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,81.0
+2017,Jan-Dec,THA,Thailand,other,Other,16.0
+2017,Jan-Dec,THA,Thailand,meat,Meat,7.0
+2017,Jan-Dec,THA,Thailand,groundnuts,Groundnuts,1768.0
+2017,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,391.0
+2017,Jan-Dec,BHR,Bahrain,other,Other,193.0
+2017,Jan-Dec,BHR,Bahrain,meat,Meat,452.0
+2017,Jan-Dec,BHR,Bahrain,livestock,Livestock,1951.0
+2017,Jan-Dec,BHR,Bahrain,sesame,Sesame,116.0
+2017,Jan-Dec,IRQ,Iraq,other,Other,898.0
+2017,Jan-Dec,IRQ,Iraq,meat,Meat,20.0
+2017,Jan-Dec,IRQ,Iraq,groundnuts,Groundnuts,14.0
+2017,Jan-Dec,IRQ,Iraq,sesame,Sesame,73.0
+2017,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,12.0
+2017,Jan-Dec,JOR,Jordan,other,Other,6512.0
+2017,Jan-Dec,JOR,Jordan,hides_skins,Hides and skins,18.0
+2017,Jan-Dec,JOR,Jordan,meat,Meat,2.0
+2017,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,1866.0
+2017,Jan-Dec,JOR,Jordan,sesame,Sesame,16549.0
+2017,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,19.0
+2017,Jan-Dec,KWT,Kuwait,other,Other,1652.0
+2017,Jan-Dec,KWT,Kuwait,meat,Meat,772.0
+2017,Jan-Dec,KWT,Kuwait,livestock,Livestock,1100.0
+2017,Jan-Dec,KWT,Kuwait,sesame,Sesame,1803.0
+2017,Jan-Dec,LBN,Lebanon,other,Other,559.0
+2017,Jan-Dec,LBN,Lebanon,meat,Meat,41.0
+2017,Jan-Dec,LBN,Lebanon,groundnuts,Groundnuts,119.0
+2017,Jan-Dec,LBN,Lebanon,sesame,Sesame,13279.0
+2017,Jan-Dec,OMN,Oman,other,Other,112.0
+2017,Jan-Dec,OMN,Oman,meat,Meat,31.0
+2017,Jan-Dec,OMN,Oman,livestock,Livestock,170.0
+2017,Jan-Dec,OMN,Oman,cake_meal,Cake and meal,5.0
+2017,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,51.0
+2017,Jan-Dec,OMN,Oman,sesame,Sesame,142.0
+2017,Jan-Dec,QAT,Qatar,other,Other,5775.0
+2017,Jan-Dec,QAT,Qatar,meat,Meat,2725.0
+2017,Jan-Dec,QAT,Qatar,livestock,Livestock,10726.0
+2017,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,4.0
+2017,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,9.0
+2017,Jan-Dec,SAU,Saudi Arabia,other,Other,20456.0
+2017,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,7967.0
+2017,Jan-Dec,SAU,Saudi Arabia,meat,Meat,3879.0
+2017,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,531193.0
+2017,Jan-Dec,SAU,Saudi Arabia,gold,Gold,21698.0
+2017,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,161.0
+2017,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,26366.0
+2017,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,503.0
+2017,Jan-Dec,SYR,Syrian Arab Republic,other,Other,267.0
+2017,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,377.0
+2017,Jan-Dec,SYR,Syrian Arab Republic,meat,Meat,7.0
+2017,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,1961.0
+2017,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,13537.0
+2017,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,33.0
+2017,Jan-Dec,ARE,United Arab Emirates,other,Other,85484.0
+2017,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,21.0
+2017,Jan-Dec,ARE,United Arab Emirates,meat,Meat,13518.0
+2017,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,4111.0
+2017,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1487831.0
+2017,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,296.0
+2017,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,5767.0
+2017,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,11255.0
+2017,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,2030.0
+2017,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,372.0
+2017,Jan-Dec,YEM,Yemen,other,Other,6701.0
+2017,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,2252.0
+2017,Jan-Dec,YEM,Yemen,sesame,Sesame,814.0
+2017,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,3.0
+2017,Jan-Dec,BRA,Brazil,other,Other,129.0
+2017,Jan-Dec,MEX,Mexico,other,Other,966.0
+2017,Jan-Dec,MEX,Mexico,sesame,Sesame,226.0
+2017,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,32.0
+2018,Jan-Dec,DJI,Djibouti,sorghum,Sorghum,2076.0
+2018,Jan-Dec,DJI,Djibouti,other,Other,73.0
+2018,Jan-Dec,EGY,Egypt,cotton,Cotton,39631.0
+2018,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,291.0
+2018,Jan-Dec,EGY,Egypt,sesame,Sesame,105592.0
+2018,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,3637.0
+2018,Jan-Dec,EGY,Egypt,livestock,Livestock,260625.0
+2018,Jan-Dec,EGY,Egypt,meat,Meat,29727.0
+2018,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,43.0
+2018,Jan-Dec,EGY,Egypt,other,Other,29587.0
+2018,Jan-Dec,ERI,Eritrea,cotton,Cotton,147.0
+2018,Jan-Dec,ERI,Eritrea,sorghum,Sorghum,1767.0
+2018,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,66626.0
+2018,Jan-Dec,ETH,Ethiopia,cotton,Cotton,519.0
+2018,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,2526.0
+2018,Jan-Dec,ETH,Ethiopia,sorghum,Sorghum,188.0
+2018,Jan-Dec,ETH,Ethiopia,other,Other,16822.0
+2018,Jan-Dec,KEN,Kenya,sorghum,Sorghum,11419.0
+2018,Jan-Dec,KEN,Kenya,other,Other,127.0
+2018,Jan-Dec,LBY,Libya,groundnuts,Groundnuts,29.0
+2018,Jan-Dec,LBY,Libya,other,Other,421.0
+2018,Jan-Dec,MDG,Madagascar,other,Other,30.0
+2018,Jan-Dec,SYC,Seychelles,sesame,Sesame,41.0
+2018,Jan-Dec,SWZ,Eswatini,sesame,Sesame,481.0
+2018,Jan-Dec,SWZ,Eswatini,other,Other,90.0
+2018,Jan-Dec,UGA,Uganda,other,Other,77.0
+2018,Jan-Dec,COM,Comoros,other,Other,2.0
+2018,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,383.0
+2018,Jan-Dec,DZA,Algeria,sesame,Sesame,4613.0
+2018,Jan-Dec,DZA,Algeria,groundnuts,Groundnuts,568.0
+2018,Jan-Dec,DZA,Algeria,other,Other,20.0
+2018,Jan-Dec,MAR,Morocco,gum_arabic,Gum arabic,23.0
+2018,Jan-Dec,MAR,Morocco,other,Other,37.0
+2018,Jan-Dec,NGA,Nigeria,petroleum,Petroleum,331.0
+2018,Jan-Dec,NGA,Nigeria,gold,Gold,51.0
+2018,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,2056.0
+2018,Jan-Dec,NGA,Nigeria,other,Other,415.0
+2018,Jan-Dec,SOM,Somalia,sorghum,Sorghum,1265.0
+2018,Jan-Dec,SOM,Somalia,other,Other,121.0
+2018,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,205.0
+2018,Jan-Dec,TUN,Tunisia,sesame,Sesame,12136.0
+2018,Jan-Dec,TUN,Tunisia,groundnuts,Groundnuts,183.0
+2018,Jan-Dec,TUN,Tunisia,other,Other,60.0
+2018,Jan-Dec,SSD,South Sudan,sesame,Sesame,900.0
+2018,Jan-Dec,SSD,South Sudan,other,Other,1421.0
+2018,Jan-Dec,BGD,Bangladesh,cotton,Cotton,3411.0
+2018,Jan-Dec,BGD,Bangladesh,livestock,Livestock,3.0
+2018,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,440367.0
+2018,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,46644.0
+2018,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,2702.0
+2018,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,214307.0
+2018,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,5711.0
+2018,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,19916.0
+2018,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,46.0
+2018,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,1873.0
+2018,Jan-Dec,CHN,People's Republic of China,other,Other,18965.0
+2018,Jan-Dec,HKG,Hong Kong,cake_meal,Cake and meal,457.0
+2018,Jan-Dec,HKG,Hong Kong,livestock,Livestock,2.0
+2018,Jan-Dec,HKG,Hong Kong,other,Other,2.0
+2018,Jan-Dec,IND,India,cotton,Cotton,2763.0
+2018,Jan-Dec,IND,India,gum_arabic,Gum arabic,12932.0
+2018,Jan-Dec,IND,India,sesame,Sesame,49464.0
+2018,Jan-Dec,IND,India,groundnuts,Groundnuts,1362.0
+2018,Jan-Dec,IND,India,hides_skins,Hides and skins,297.0
+2018,Jan-Dec,IND,India,other,Other,87733.0
+2018,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,321.0
+2018,Jan-Dec,IDN,Indonesia,sesame,Sesame,256.0
+2018,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,32042.0
+2018,Jan-Dec,IDN,Indonesia,livestock,Livestock,8.0
+2018,Jan-Dec,IDN,Indonesia,other,Other,257.0
+2018,Jan-Dec,MYS,Malaysia,cotton,Cotton,1148.0
+2018,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,227.0
+2018,Jan-Dec,MYS,Malaysia,sesame,Sesame,372.0
+2018,Jan-Dec,MYS,Malaysia,groundnuts,Groundnuts,109.0
+2018,Jan-Dec,MYS,Malaysia,livestock,Livestock,4.0
+2018,Jan-Dec,MYS,Malaysia,other,Other,66.0
+2018,Jan-Dec,PAK,Pakistan,cotton,Cotton,47509.0
+2018,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,26.0
+2018,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,228.0
+2018,Jan-Dec,PAK,Pakistan,livestock,Livestock,1.0
+2018,Jan-Dec,PAK,Pakistan,other,Other,14040.0
+2018,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,81.0
+2018,Jan-Dec,KOR,South Korea,livestock,Livestock,1.0
+2018,Jan-Dec,KOR,South Korea,other,Other,3729.0
+2018,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,62.0
+2018,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,10.0
+2018,Jan-Dec,TWN,"Taiwan, Province of China",other,Other,31.0
+2018,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,186.0
+2018,Jan-Dec,THA,Thailand,groundnuts,Groundnuts,13.0
+2018,Jan-Dec,THA,Thailand,livestock,Livestock,10.0
+2018,Jan-Dec,THA,Thailand,other,Other,30.0
+2018,Jan-Dec,BHR,Bahrain,sesame,Sesame,248.0
+2018,Jan-Dec,BHR,Bahrain,livestock,Livestock,1180.0
+2018,Jan-Dec,BHR,Bahrain,meat,Meat,5018.0
+2018,Jan-Dec,BHR,Bahrain,other,Other,494.0
+2018,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,119.0
+2018,Jan-Dec,IRQ,Iraq,sesame,Sesame,426.0
+2018,Jan-Dec,IRQ,Iraq,cake_meal,Cake and meal,14.0
+2018,Jan-Dec,IRQ,Iraq,sorghum,Sorghum,38.0
+2018,Jan-Dec,IRQ,Iraq,other,Other,496.0
+2018,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,90.0
+2018,Jan-Dec,JOR,Jordan,sesame,Sesame,17423.0
+2018,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,1770.0
+2018,Jan-Dec,JOR,Jordan,other,Other,3736.0
+2018,Jan-Dec,KWT,Kuwait,sesame,Sesame,2104.0
+2018,Jan-Dec,KWT,Kuwait,cake_meal,Cake and meal,13.0
+2018,Jan-Dec,KWT,Kuwait,livestock,Livestock,1919.0
+2018,Jan-Dec,KWT,Kuwait,meat,Meat,2409.0
+2018,Jan-Dec,KWT,Kuwait,other,Other,1302.0
+2018,Jan-Dec,LBN,Lebanon,gum_arabic,Gum arabic,16.0
+2018,Jan-Dec,LBN,Lebanon,sesame,Sesame,25861.0
+2018,Jan-Dec,LBN,Lebanon,groundnuts,Groundnuts,241.0
+2018,Jan-Dec,LBN,Lebanon,livestock,Livestock,3429.0
+2018,Jan-Dec,LBN,Lebanon,sorghum,Sorghum,61.0
+2018,Jan-Dec,LBN,Lebanon,other,Other,677.0
+2018,Jan-Dec,OMN,Oman,sesame,Sesame,582.0
+2018,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,195.0
+2018,Jan-Dec,OMN,Oman,livestock,Livestock,670.0
+2018,Jan-Dec,OMN,Oman,meat,Meat,269.0
+2018,Jan-Dec,OMN,Oman,other,Other,1427.0
+2018,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,27.0
+2018,Jan-Dec,QAT,Qatar,sesame,Sesame,19.0
+2018,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,1.0
+2018,Jan-Dec,QAT,Qatar,cake_meal,Cake and meal,54.0
+2018,Jan-Dec,QAT,Qatar,livestock,Livestock,13590.0
+2018,Jan-Dec,QAT,Qatar,meat,Meat,10522.0
+2018,Jan-Dec,QAT,Qatar,sorghum,Sorghum,140.0
+2018,Jan-Dec,QAT,Qatar,other,Other,11388.0
+2018,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,677.0
+2018,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,41905.0
+2018,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,39.0
+2018,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,483948.0
+2018,Jan-Dec,SAU,Saudi Arabia,meat,Meat,127.0
+2018,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,6955.0
+2018,Jan-Dec,SAU,Saudi Arabia,sorghum,Sorghum,1844.0
+2018,Jan-Dec,SAU,Saudi Arabia,other,Other,13845.0
+2018,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,164.0
+2018,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,19111.0
+2018,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,2333.0
+2018,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,6.0
+2018,Jan-Dec,SYR,Syrian Arab Republic,hides_skins,Hides and skins,83.0
+2018,Jan-Dec,SYR,Syrian Arab Republic,other,Other,382.0
+2018,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,598.0
+2018,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,2649.0
+2018,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,18984.0
+2018,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,2822.0
+2018,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,2658.0
+2018,Jan-Dec,ARE,United Arab Emirates,gold,Gold,818875.0
+2018,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,281.0
+2018,Jan-Dec,ARE,United Arab Emirates,meat,Meat,18165.0
+2018,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,1.0
+2018,Jan-Dec,ARE,United Arab Emirates,sorghum,Sorghum,2233.0
+2018,Jan-Dec,ARE,United Arab Emirates,other,Other,77376.0
+2018,Jan-Dec,YEM,Yemen,sesame,Sesame,2066.0
+2018,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,2099.0
+2018,Jan-Dec,YEM,Yemen,other,Other,10205.0
+2018,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,96.0
+2018,Jan-Dec,MEX,Mexico,sesame,Sesame,14.0
+2018,Jan-Dec,FRA,France,other,Other,540.0
+2018,Jan-Dec,FRA,France,sesame,Sesame,154.0
+2018,Jan-Dec,FRA,France,gum_arabic,Gum arabic,52101.0
+2018,Jan-Dec,DEU,Germany,other,Other,1928.0
+2018,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,10105.0
+2018,Jan-Dec,DEU,Germany,cotton,Cotton,897.0
+2018,Jan-Dec,GRC,Greece,other,Other,76.0
+2018,Jan-Dec,GRC,Greece,sesame,Sesame,8370.0
+2018,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,239.0
+2018,Jan-Dec,ITA,Italy,other,Other,2211.0
+2018,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,793.0
+2018,Jan-Dec,ITA,Italy,gold,Gold,4962.0
+2018,Jan-Dec,ITA,Italy,sesame,Sesame,588.0
+2018,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,2806.0
+2018,Jan-Dec,JPN,Japan,other,Other,705.0
+2018,Jan-Dec,JPN,Japan,livestock,Livestock,4.0
+2018,Jan-Dec,JPN,Japan,sesame,Sesame,55.0
+2018,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,1527.0
+2018,Jan-Dec,NLD,Netherlands,other,Other,10438.0
+2018,Jan-Dec,NLD,Netherlands,livestock,Livestock,1.0
+2018,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,227.0
+2018,Jan-Dec,NLD,Netherlands,sesame,Sesame,257.0
+2018,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,147.0
+2018,Jan-Dec,ESP,Spain,sorghum,Sorghum,4432.0
+2018,Jan-Dec,ESP,Spain,sesame,Sesame,101.0
+2018,Jan-Dec,GBR,United Kingdom,other,Other,721.0
+2018,Jan-Dec,GBR,United Kingdom,sorghum,Sorghum,67.0
+2018,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,7913.0
+2018,Jan-Dec,USA,United States of America,other,Other,69.0
+2018,Jan-Dec,USA,United States of America,meat,Meat,2.0
+2018,Jan-Dec,USA,United States of America,livestock,Livestock,24.0
+2018,Jan-Dec,USA,United States of America,sesame,Sesame,186.0
+2018,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,14934.0
+2018,Jan-Dec,BEL,Belgium,other,Other,2.0
+2018,Jan-Dec,BEL,Belgium,sorghum,Sorghum,153.0
+2018,Jan-Dec,BEL,Belgium,groundnuts,Groundnuts,761.0
+2018,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,661.0
+2018,Jan-Dec,CAN,Canada,other,Other,17.0
+2018,Jan-Dec,CAN,Canada,sesame,Sesame,43.0
+2018,Jan-Dec,AUS,Australia,other,Other,8.0
+2018,Jan-Dec,AUS,Australia,gum_arabic,Gum arabic,2.0
+2018,Jan-Dec,FIN,Finland,meat,Meat,12.0
+2018,Jan-Dec,SWE,Sweden,other,Other,215.0
+2018,Jan-Dec,SWE,Sweden,meat,Meat,9.0
+2018,Jan-Dec,IRL,Ireland,other,Other,7.0
+2018,Jan-Dec,NOR,Norway,other,Other,10.0
+2018,Jan-Dec,BGR,Bulgaria,sesame,Sesame,114.0
+2018,Jan-Dec,CYP,Cyprus,sesame,Sesame,326.0
+2018,Jan-Dec,POL,Poland,other,Other,6.0
+2018,Jan-Dec,POL,Poland,sesame,Sesame,242.0
+2018,Jan-Dec,POL,Poland,gum_arabic,Gum arabic,210.0
+2018,Jan-Dec,ROU,Romania,other,Other,72.0
+2018,Jan-Dec,ROU,Romania,sorghum,Sorghum,890.0
+2018,Jan-Dec,ROU,Romania,sesame,Sesame,14.0
+2018,Jan-Dec,ROU,Romania,petroleum,Petroleum,12066.0
+2018,Jan-Dec,RUS,Russian Federation,other,Other,14.0
+2018,Jan-Dec,RUS,Russian Federation,sesame,Sesame,15.0
+2018,Jan-Dec,TUR,Türkiye,other,Other,9256.0
+2018,Jan-Dec,TUR,Türkiye,sorghum,Sorghum,83.0
+2018,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,1270.0
+2018,Jan-Dec,TUR,Türkiye,gold,Gold,8342.0
+2018,Jan-Dec,TUR,Türkiye,cake_meal,Cake and meal,705.0
+2018,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,456.0
+2018,Jan-Dec,TUR,Türkiye,sesame,Sesame,40376.0
+2018,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,67.0
+2018,Jan-Dec,TUR,Türkiye,cotton,Cotton,15748.0
+2018,Jan-Dec,UKR,Ukraine,other,Other,60.0
+2018,Jan-Dec,UKR,Ukraine,sesame,Sesame,51.0
+2019,Jan-Dec,EGY,Egypt,cotton,Cotton,32468.0
+2019,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,792.0
+2019,Jan-Dec,EGY,Egypt,sesame,Sesame,106257.0
+2019,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,7973.0
+2019,Jan-Dec,EGY,Egypt,cake_meal,Cake and meal,2.0
+2019,Jan-Dec,EGY,Egypt,livestock,Livestock,167914.0
+2019,Jan-Dec,EGY,Egypt,meat,Meat,24814.0
+2019,Jan-Dec,EGY,Egypt,sorghum,Sorghum,36.0
+2019,Jan-Dec,EGY,Egypt,melon_seeds,Melon seeds,5751.0
+2019,Jan-Dec,EGY,Egypt,chickpea,Chickpea,9.0
+2019,Jan-Dec,EGY,Egypt,other_agricultural,Other agricultural,18917.0
+2019,Jan-Dec,EGY,Egypt,other,Other,1280.0
+2019,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,474068.0
+2019,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,42539.0
+2019,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,1873.0
+2019,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,139044.0
+2019,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,46495.0
+2019,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,20151.0
+2019,Jan-Dec,CHN,People's Republic of China,livestock,Livestock,2.0
+2019,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,452.0
+2019,Jan-Dec,CHN,People's Republic of China,sorghum,Sorghum,53.0
+2019,Jan-Dec,CHN,People's Republic of China,melon_seeds,Melon seeds,3442.0
+2019,Jan-Dec,CHN,People's Republic of China,chickpea,Chickpea,1044.0
+2019,Jan-Dec,CHN,People's Republic of China,other,Other,18490.0
+2019,Jan-Dec,SAU,Saudi Arabia,petroleum,Petroleum,169.0
+2019,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,660.0
+2019,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,64427.0
+2019,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,151.0
+2019,Jan-Dec,SAU,Saudi Arabia,cake_meal,Cake and meal,11191.0
+2019,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,410879.0
+2019,Jan-Dec,SAU,Saudi Arabia,meat,Meat,2321.0
+2019,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,5850.0
+2019,Jan-Dec,SAU,Saudi Arabia,sorghum,Sorghum,7817.0
+2019,Jan-Dec,SAU,Saudi Arabia,melon_seeds,Melon seeds,1415.0
+2019,Jan-Dec,SAU,Saudi Arabia,chickpea,Chickpea,14.0
+2019,Jan-Dec,SAU,Saudi Arabia,other_agricultural,Other agricultural,1603.0
+2019,Jan-Dec,SAU,Saudi Arabia,other,Other,3651.0
+2019,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,952.0
+2019,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,1939.0
+2019,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,37102.0
+2019,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,4158.0
+2019,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,48023.0
+2019,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1175046.0
+2019,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,239.0
+2019,Jan-Dec,ARE,United Arab Emirates,meat,Meat,10554.0
+2019,Jan-Dec,ARE,United Arab Emirates,sorghum,Sorghum,1014.0
+2019,Jan-Dec,ARE,United Arab Emirates,melon_seeds,Melon seeds,1049.0
+2019,Jan-Dec,ARE,United Arab Emirates,chickpea,Chickpea,401.0
+2019,Jan-Dec,ARE,United Arab Emirates,other_agricultural,Other agricultural,1843.0
+2019,Jan-Dec,ARE,United Arab Emirates,other,Other,16412.0
+2019,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,83.0
+2019,Jan-Dec,JOR,Jordan,sesame,Sesame,88217.0
+2019,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,934.0
+2019,Jan-Dec,JOR,Jordan,cake_meal,Cake and meal,106.0
+2019,Jan-Dec,JOR,Jordan,livestock,Livestock,11.0
+2019,Jan-Dec,JOR,Jordan,sorghum,Sorghum,160.0
+2019,Jan-Dec,JOR,Jordan,melon_seeds,Melon seeds,191.0
+2019,Jan-Dec,JOR,Jordan,chickpea,Chickpea,56.0
+2019,Jan-Dec,JOR,Jordan,other_agricultural,Other agricultural,1399.0
+2019,Jan-Dec,JOR,Jordan,other,Other,65.0
+2019,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,48.0
+2019,Jan-Dec,QAT,Qatar,sesame,Sesame,8338.0
+2019,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,1.0
+2019,Jan-Dec,QAT,Qatar,cake_meal,Cake and meal,7519.0
+2019,Jan-Dec,QAT,Qatar,livestock,Livestock,4521.0
+2019,Jan-Dec,QAT,Qatar,meat,Meat,4162.0
+2019,Jan-Dec,QAT,Qatar,sorghum,Sorghum,182.0
+2019,Jan-Dec,QAT,Qatar,melon_seeds,Melon seeds,1.0
+2019,Jan-Dec,QAT,Qatar,chickpea,Chickpea,1.0
+2019,Jan-Dec,QAT,Qatar,other_agricultural,Other agricultural,88.0
+2019,Jan-Dec,QAT,Qatar,other,Other,120.0
+2019,Jan-Dec,LBN,Lebanon,cotton,Cotton,287.0
+2019,Jan-Dec,LBN,Lebanon,gum_arabic,Gum arabic,32.0
+2019,Jan-Dec,LBN,Lebanon,sesame,Sesame,24453.0
+2019,Jan-Dec,LBN,Lebanon,groundnuts,Groundnuts,36.0
+2019,Jan-Dec,LBN,Lebanon,cake_meal,Cake and meal,200.0
+2019,Jan-Dec,LBN,Lebanon,livestock,Livestock,2.0
+2019,Jan-Dec,LBN,Lebanon,sorghum,Sorghum,78.0
+2019,Jan-Dec,LBN,Lebanon,melon_seeds,Melon seeds,663.0
+2019,Jan-Dec,LBN,Lebanon,other_agricultural,Other agricultural,389.0
+2019,Jan-Dec,LBN,Lebanon,other,Other,33.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,148.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,27513.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,3285.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,cake_meal,Cake and meal,8.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,15.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,sorghum,Sorghum,1817.0
+2019,Jan-Dec,SYR,Syrian Arab Republic,melon_seeds,Melon seeds,159.0
+2019,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,18.0
+2019,Jan-Dec,KWT,Kuwait,sesame,Sesame,3102.0
+2019,Jan-Dec,KWT,Kuwait,cake_meal,Cake and meal,1462.0
+2019,Jan-Dec,KWT,Kuwait,livestock,Livestock,1650.0
+2019,Jan-Dec,KWT,Kuwait,meat,Meat,1968.0
+2019,Jan-Dec,KWT,Kuwait,sorghum,Sorghum,2.0
+2019,Jan-Dec,KWT,Kuwait,other_agricultural,Other agricultural,602.0
+2019,Jan-Dec,KWT,Kuwait,other,Other,251.0
+2019,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,10.0
+2019,Jan-Dec,YEM,Yemen,sesame,Sesame,1373.0
+2019,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,2849.0
+2019,Jan-Dec,YEM,Yemen,cake_meal,Cake and meal,11.0
+2019,Jan-Dec,YEM,Yemen,melon_seeds,Melon seeds,4243.0
+2019,Jan-Dec,YEM,Yemen,other_agricultural,Other agricultural,32.0
+2019,Jan-Dec,YEM,Yemen,other,Other,30.0
+2019,Jan-Dec,OMN,Oman,sesame,Sesame,1408.0
+2019,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,153.0
+2019,Jan-Dec,OMN,Oman,cake_meal,Cake and meal,39.0
+2019,Jan-Dec,OMN,Oman,livestock,Livestock,1895.0
+2019,Jan-Dec,OMN,Oman,meat,Meat,406.0
+2019,Jan-Dec,OMN,Oman,sorghum,Sorghum,71.0
+2019,Jan-Dec,OMN,Oman,melon_seeds,Melon seeds,1037.0
+2019,Jan-Dec,OMN,Oman,other_agricultural,Other agricultural,90.0
+2019,Jan-Dec,OMN,Oman,other,Other,11.0
+2019,Jan-Dec,BHR,Bahrain,cake_meal,Cake and meal,919.0
+2019,Jan-Dec,BHR,Bahrain,livestock,Livestock,330.0
+2019,Jan-Dec,BHR,Bahrain,meat,Meat,2301.0
+2019,Jan-Dec,BHR,Bahrain,other_agricultural,Other agricultural,21.0
+2019,Jan-Dec,BHR,Bahrain,other,Other,50.0
+2019,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,274.0
+2019,Jan-Dec,IRQ,Iraq,cake_meal,Cake and meal,5.0
+2019,Jan-Dec,IRQ,Iraq,meat,Meat,38.0
+2019,Jan-Dec,IRQ,Iraq,sorghum,Sorghum,72.0
+2019,Jan-Dec,IRQ,Iraq,other_agricultural,Other agricultural,113.0
+2019,Jan-Dec,IND,India,cotton,Cotton,4940.0
+2019,Jan-Dec,IND,India,gum_arabic,Gum arabic,9237.0
+2019,Jan-Dec,IND,India,sesame,Sesame,89696.0
+2019,Jan-Dec,IND,India,groundnuts,Groundnuts,3393.0
+2019,Jan-Dec,IND,India,cake_meal,Cake and meal,243.0
+2019,Jan-Dec,IND,India,hides_skins,Hides and skins,50.0
+2019,Jan-Dec,IND,India,melon_seeds,Melon seeds,20924.0
+2019,Jan-Dec,IND,India,chickpea,Chickpea,12087.0
+2019,Jan-Dec,IND,India,other_agricultural,Other agricultural,3434.0
+2019,Jan-Dec,IND,India,other,Other,8154.0
+2019,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,107.0
+2019,Jan-Dec,IDN,Indonesia,sesame,Sesame,1777.0
+2019,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,73846.0
+2019,Jan-Dec,IDN,Indonesia,cake_meal,Cake and meal,152.0
+2019,Jan-Dec,IDN,Indonesia,melon_seeds,Melon seeds,1120.0
+2019,Jan-Dec,IDN,Indonesia,other_agricultural,Other agricultural,51.0
+2019,Jan-Dec,IDN,Indonesia,other,Other,2.0
+2019,Jan-Dec,PAK,Pakistan,cotton,Cotton,33643.0
+2019,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,755.0
+2019,Jan-Dec,PAK,Pakistan,sorghum,Sorghum,76.0
+2019,Jan-Dec,PAK,Pakistan,other,Other,1.0
+2019,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,155.0
+2019,Jan-Dec,KOR,South Korea,other_agricultural,Other agricultural,11.0
+2019,Jan-Dec,KOR,South Korea,other,Other,4191.0
+2019,Jan-Dec,BGD,Bangladesh,cotton,Cotton,2791.0
+2019,Jan-Dec,BGD,Bangladesh,groundnuts,Groundnuts,13.0
+2019,Jan-Dec,SGP,Singapore,sesame,Sesame,113.0
+2019,Jan-Dec,SGP,Singapore,groundnuts,Groundnuts,78.0
+2019,Jan-Dec,SGP,Singapore,other,Other,1265.0
+2019,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,269.0
+2019,Jan-Dec,MYS,Malaysia,sesame,Sesame,237.0
+2019,Jan-Dec,MYS,Malaysia,groundnuts,Groundnuts,503.0
+2019,Jan-Dec,MYS,Malaysia,other_agricultural,Other agricultural,2.0
+2019,Jan-Dec,MYS,Malaysia,other,Other,10.0
+2019,Jan-Dec,DJI,Djibouti,cake_meal,Cake and meal,60.0
+2019,Jan-Dec,DJI,Djibouti,sorghum,Sorghum,1524.0
+2019,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,28704.0
+2019,Jan-Dec,ETH,Ethiopia,gum_arabic,Gum arabic,3812.0
+2019,Jan-Dec,ETH,Ethiopia,cake_meal,Cake and meal,105.0
+2019,Jan-Dec,ETH,Ethiopia,meat,Meat,6.0
+2019,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,945.0
+2019,Jan-Dec,ETH,Ethiopia,sorghum,Sorghum,128.0
+2019,Jan-Dec,ETH,Ethiopia,other_agricultural,Other agricultural,14430.0
+2019,Jan-Dec,ETH,Ethiopia,other,Other,4954.0
+2019,Jan-Dec,KEN,Kenya,sorghum,Sorghum,8587.0
+2019,Jan-Dec,KEN,Kenya,melon_seeds,Melon seeds,14.0
+2019,Jan-Dec,KEN,Kenya,other_agricultural,Other agricultural,13.0
+2019,Jan-Dec,KEN,Kenya,other,Other,181.0
+2019,Jan-Dec,LBY,Libya,petroleum,Petroleum,165.0
+2019,Jan-Dec,LBY,Libya,sesame,Sesame,275.0
+2019,Jan-Dec,LBY,Libya,cake_meal,Cake and meal,18.0
+2019,Jan-Dec,LBY,Libya,other_agricultural,Other agricultural,300.0
+2019,Jan-Dec,LBY,Libya,other,Other,1.0
+2019,Jan-Dec,SYC,Seychelles,sesame,Sesame,679.0
+2019,Jan-Dec,UGA,Uganda,meat,Meat,2.0
+2019,Jan-Dec,UGA,Uganda,other_agricultural,Other agricultural,29.0
+2019,Jan-Dec,UGA,Uganda,other,Other,107.0
+2019,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,30.0
+2019,Jan-Dec,DZA,Algeria,sesame,Sesame,3343.0
+2019,Jan-Dec,DZA,Algeria,groundnuts,Groundnuts,40.0
+2019,Jan-Dec,SOM,Somalia,sorghum,Sorghum,4152.0
+2019,Jan-Dec,SOM,Somalia,other,Other,49.0
+2019,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,38.0
+2019,Jan-Dec,TUN,Tunisia,sesame,Sesame,7099.0
+2019,Jan-Dec,TUN,Tunisia,groundnuts,Groundnuts,293.0
+2019,Jan-Dec,TUN,Tunisia,other_agricultural,Other agricultural,90.0
+2019,Jan-Dec,SSD,South Sudan,sorghum,Sorghum,1518.0
+2019,Jan-Dec,SSD,South Sudan,other,Other,741.0
+2019,Jan-Dec,NGA,Nigeria,petroleum,Petroleum,185.0
+2019,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,283.0
+2019,Jan-Dec,NGA,Nigeria,other_agricultural,Other agricultural,48.0
+2019,Jan-Dec,NGA,Nigeria,other,Other,37.0
+2019,Jan-Dec,MAR,Morocco,gum_arabic,Gum arabic,46.0
+2019,Jan-Dec,MAR,Morocco,other_agricultural,Other agricultural,43.0
+2019,Jan-Dec,BRA,Brazil,gum_arabic,Gum arabic,15.0
+2019,Jan-Dec,BRA,Brazil,other_agricultural,Other agricultural,485.0
+2019,Jan-Dec,BRA,Brazil,other,Other,22.0
+2019,Jan-Dec,MEX,Mexico,gum_arabic,Gum arabic,52.0
+2019,Jan-Dec,MEX,Mexico,sesame,Sesame,222.0
+2019,Jan-Dec,CHE,Switzerland,cotton,Cotton,13589.0
+2019,Jan-Dec,CHE,Switzerland,gum_arabic,Gum arabic,811.0
+2019,Jan-Dec,CHE,Switzerland,sesame,Sesame,88671.0
+2019,Jan-Dec,CHE,Switzerland,groundnuts,Groundnuts,44872.0
+2019,Jan-Dec,CHE,Switzerland,cake_meal,Cake and meal,19357.0
+2019,Jan-Dec,CHE,Switzerland,livestock,Livestock,5.0
+2019,Jan-Dec,CHE,Switzerland,meat,Meat,1.0
+2019,Jan-Dec,CHE,Switzerland,hides_skins,Hides and skins,230.0
+2019,Jan-Dec,CHE,Switzerland,other_agricultural,Other agricultural,149.0
+2019,Jan-Dec,CHE,Switzerland,other,Other,9066.0
+2019,Jan-Dec,FRA,France,gum_arabic,Gum arabic,56693.0
+2019,Jan-Dec,FRA,France,groundnuts,Groundnuts,27.0
+2019,Jan-Dec,FRA,France,other_agricultural,Other agricultural,5.0
+2019,Jan-Dec,FRA,France,other,Other,12.0
+2019,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,4428.0
+2019,Jan-Dec,ITA,Italy,sesame,Sesame,1535.0
+2019,Jan-Dec,ITA,Italy,gold,Gold,39199.0
+2019,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,450.0
+2019,Jan-Dec,ITA,Italy,sorghum,Sorghum,1.0
+2019,Jan-Dec,ITA,Italy,other,Other,309.0
+2019,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,223.0
+2019,Jan-Dec,GRC,Greece,sesame,Sesame,12655.0
+2019,Jan-Dec,GRC,Greece,groundnuts,Groundnuts,113.0
+2019,Jan-Dec,GRC,Greece,other_agricultural,Other agricultural,4.0
+2019,Jan-Dec,DEU,Germany,cotton,Cotton,573.0
+2019,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,8383.0
+2019,Jan-Dec,DEU,Germany,sesame,Sesame,68.0
+2019,Jan-Dec,DEU,Germany,melon_seeds,Melon seeds,30.0
+2019,Jan-Dec,DEU,Germany,other_agricultural,Other agricultural,1381.0
+2019,Jan-Dec,DEU,Germany,other,Other,2211.0
+2019,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,6920.0
+2019,Jan-Dec,GBR,United Kingdom,sesame,Sesame,23.0
+2019,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,114.0
+2019,Jan-Dec,GBR,United Kingdom,sorghum,Sorghum,382.0
+2019,Jan-Dec,GBR,United Kingdom,other_agricultural,Other agricultural,85.0
+2019,Jan-Dec,GBR,United Kingdom,other,Other,99.0
+2019,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,6691.0
+2019,Jan-Dec,USA,United States of America,livestock,Livestock,7.0
+2019,Jan-Dec,USA,United States of America,other_agricultural,Other agricultural,198.0
+2019,Jan-Dec,USA,United States of America,other,Other,9.0
+2019,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,2738.0
+2019,Jan-Dec,JPN,Japan,sesame,Sesame,1830.0
+2019,Jan-Dec,JPN,Japan,livestock,Livestock,2.0
+2019,Jan-Dec,JPN,Japan,other_agricultural,Other agricultural,390.0
+2019,Jan-Dec,JPN,Japan,other,Other,10.0
+2019,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,875.0
+2019,Jan-Dec,BEL,Belgium,groundnuts,Groundnuts,688.0
+2019,Jan-Dec,BEL,Belgium,cake_meal,Cake and meal,7.0
+2019,Jan-Dec,BEL,Belgium,sorghum,Sorghum,284.0
+2019,Jan-Dec,BEL,Belgium,chickpea,Chickpea,103.0
+2019,Jan-Dec,BEL,Belgium,other,Other,1.0
+2019,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,268.0
+2019,Jan-Dec,NLD,Netherlands,sesame,Sesame,565.0
+2019,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,733.0
+2019,Jan-Dec,NLD,Netherlands,sorghum,Sorghum,270.0
+2019,Jan-Dec,NLD,Netherlands,other_agricultural,Other agricultural,120.0
+2019,Jan-Dec,CAN,Canada,sesame,Sesame,688.0
+2019,Jan-Dec,CAN,Canada,other,Other,34.0
+2019,Jan-Dec,TUR,Türkiye,cotton,Cotton,23482.0
+2019,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,384.0
+2019,Jan-Dec,TUR,Türkiye,sesame,Sesame,57729.0
+2019,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,1172.0
+2019,Jan-Dec,TUR,Türkiye,cake_meal,Cake and meal,9.0
+2019,Jan-Dec,TUR,Türkiye,gold,Gold,6520.0
+2019,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,1215.0
+2019,Jan-Dec,TUR,Türkiye,sorghum,Sorghum,1183.0
+2019,Jan-Dec,TUR,Türkiye,melon_seeds,Melon seeds,2023.0
+2019,Jan-Dec,TUR,Türkiye,other_agricultural,Other agricultural,258.0
+2019,Jan-Dec,TUR,Türkiye,other,Other,1095.0
+2019,Jan-Dec,ROU,Romania,petroleum,Petroleum,28352.0
+2019,Jan-Dec,ROU,Romania,sesame,Sesame,23.0
+2019,Jan-Dec,UKR,Ukraine,groundnuts,Groundnuts,177.0
+2019,Jan-Dec,UKR,Ukraine,other,Other,882.0
+2019,Jan-Dec,BGR,Bulgaria,cotton,Cotton,478.0
+2019,Jan-Dec,CYP,Cyprus,sesame,Sesame,109.0
+2019,Jan-Dec,CYP,Cyprus,groundnuts,Groundnuts,228.0
+2020,Jan-Dec,BEL,Belgium,gum_arabic,Gum arabic,1296.0
+2020,Jan-Dec,BEL,Belgium,sorghum,Sorghum,371.0
+2020,Jan-Dec,BEL,Belgium,other,Other,1.0
+2020,Jan-Dec,CAN,Canada,sesame,Sesame,857.0
+2020,Jan-Dec,CAN,Canada,other,Other,17.0
+2020,Jan-Dec,FRA,France,gum_arabic,Gum arabic,51733.0
+2020,Jan-Dec,FRA,France,other_agricultural,Other agricultural,4.0
+2020,Jan-Dec,FRA,France,other,Other,959.0
+2020,Jan-Dec,DEU,Germany,cotton,Cotton,243.0
+2020,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,11118.0
+2020,Jan-Dec,DEU,Germany,groundnuts,Groundnuts,137.0
+2020,Jan-Dec,DEU,Germany,meat,Meat,20.0
+2020,Jan-Dec,DEU,Germany,other_agricultural,Other agricultural,1781.0
+2020,Jan-Dec,DEU,Germany,other,Other,39.0
+2020,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,261.0
+2020,Jan-Dec,GRC,Greece,sesame,Sesame,9222.0
+2020,Jan-Dec,GRC,Greece,cake_meal,Cake and meal,226.0
+2020,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,4125.0
+2020,Jan-Dec,ITA,Italy,sesame,Sesame,1050.0
+2020,Jan-Dec,ITA,Italy,gold,Gold,70312.0
+2020,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,396.0
+2020,Jan-Dec,ITA,Italy,other,Other,11794.0
+2020,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,1416.0
+2020,Jan-Dec,JPN,Japan,sesame,Sesame,882.0
+2020,Jan-Dec,JPN,Japan,livestock,Livestock,2.0
+2020,Jan-Dec,JPN,Japan,other_agricultural,Other agricultural,475.0
+2020,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,508.0
+2020,Jan-Dec,NLD,Netherlands,sesame,Sesame,45.0
+2020,Jan-Dec,NLD,Netherlands,groundnuts,Groundnuts,311.0
+2020,Jan-Dec,NLD,Netherlands,sorghum,Sorghum,49.0
+2020,Jan-Dec,NLD,Netherlands,other_agricultural,Other agricultural,240.0
+2020,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,7372.0
+2020,Jan-Dec,GBR,United Kingdom,sesame,Sesame,68.0
+2020,Jan-Dec,GBR,United Kingdom,groundnuts,Groundnuts,133.0
+2020,Jan-Dec,GBR,United Kingdom,melon_seeds,Melon seeds,2.0
+2020,Jan-Dec,GBR,United Kingdom,other_agricultural,Other agricultural,121.0
+2020,Jan-Dec,GBR,United Kingdom,other,Other,180.0
+2020,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,7980.0
+2020,Jan-Dec,USA,United States of America,sesame,Sesame,1.0
+2020,Jan-Dec,USA,United States of America,livestock,Livestock,1.0
+2020,Jan-Dec,USA,United States of America,other_agricultural,Other agricultural,523.0
+2020,Jan-Dec,USA,United States of America,other,Other,78.0
+2020,Jan-Dec,AUS,Australia,other_agricultural,Other agricultural,18.0
+2020,Jan-Dec,AUS,Australia,other,Other,19.0
+2020,Jan-Dec,NOR,Norway,other_agricultural,Other agricultural,2.0
+2020,Jan-Dec,NOR,Norway,other,Other,5.0
+2020,Jan-Dec,BGR,Bulgaria,gum_arabic,Gum arabic,88.0
+2020,Jan-Dec,CZE,Czech Republic,sesame,Sesame,23.0
+2020,Jan-Dec,POL,Poland,gum_arabic,Gum arabic,199.0
+2020,Jan-Dec,POL,Poland,sesame,Sesame,51.0
+2020,Jan-Dec,RUS,Russian Federation,sesame,Sesame,43.0
+2020,Jan-Dec,TUR,Türkiye,cotton,Cotton,32677.0
+2020,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,139.0
+2020,Jan-Dec,TUR,Türkiye,sesame,Sesame,53585.0
+2020,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,1206.0
+2020,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,1364.0
+2020,Jan-Dec,TUR,Türkiye,melon_seeds,Melon seeds,3131.0
+2020,Jan-Dec,TUR,Türkiye,chickpea,Chickpea,10.0
+2020,Jan-Dec,TUR,Türkiye,other_agricultural,Other agricultural,326.0
+2020,Jan-Dec,TUR,Türkiye,other,Other,1124.0
+2020,Jan-Dec,UKR,Ukraine,livestock,Livestock,10.0
+2020,Jan-Dec,UKR,Ukraine,other_agricultural,Other agricultural,18.0
+2020,Jan-Dec,UKR,Ukraine,other,Other,325.0
+2020,Jan-Dec,DJI,Djibouti,cake_meal,Cake and meal,67.0
+2020,Jan-Dec,DJI,Djibouti,hides_skins,Hides and skins,349.0
+2020,Jan-Dec,EGY,Egypt,cotton,Cotton,22905.0
+2020,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,1216.0
+2020,Jan-Dec,EGY,Egypt,sesame,Sesame,119786.0
+2020,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,7558.0
+2020,Jan-Dec,EGY,Egypt,livestock,Livestock,167401.0
+2020,Jan-Dec,EGY,Egypt,meat,Meat,20921.0
+2020,Jan-Dec,EGY,Egypt,melon_seeds,Melon seeds,4266.0
+2020,Jan-Dec,EGY,Egypt,chickpea,Chickpea,9.0
+2020,Jan-Dec,EGY,Egypt,other_agricultural,Other agricultural,17666.0
+2020,Jan-Dec,EGY,Egypt,other,Other,2088.0
+2020,Jan-Dec,ERI,Eritrea,sorghum,Sorghum,17.0
+2020,Jan-Dec,ETH,Ethiopia,petroleum,Petroleum,19745.0
+2020,Jan-Dec,ETH,Ethiopia,gum_arabic,Gum arabic,1848.0
+2020,Jan-Dec,ETH,Ethiopia,livestock,Livestock,1.0
+2020,Jan-Dec,ETH,Ethiopia,other_agricultural,Other agricultural,8078.0
+2020,Jan-Dec,ETH,Ethiopia,other,Other,6549.0
+2020,Jan-Dec,KEN,Kenya,groundnuts,Groundnuts,1.0
+2020,Jan-Dec,KEN,Kenya,other_agricultural,Other agricultural,12.0
+2020,Jan-Dec,KEN,Kenya,other,Other,329.0
+2020,Jan-Dec,LBY,Libya,other_agricultural,Other agricultural,308.0
+2020,Jan-Dec,RWA,Rwanda,other,Other,2.0
+2020,Jan-Dec,SWZ,Eswatini,other,Other,974.0
+2020,Jan-Dec,UGA,Uganda,other_agricultural,Other agricultural,17.0
+2020,Jan-Dec,UGA,Uganda,other,Other,8.0
+2020,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,114.0
+2020,Jan-Dec,DZA,Algeria,sesame,Sesame,3639.0
+2020,Jan-Dec,DZA,Algeria,groundnuts,Groundnuts,230.0
+2020,Jan-Dec,DZA,Algeria,other,Other,24.0
+2020,Jan-Dec,NGA,Nigeria,petroleum,Petroleum,225.0
+2020,Jan-Dec,NGA,Nigeria,sesame,Sesame,107.0
+2020,Jan-Dec,NGA,Nigeria,meat,Meat,66.0
+2020,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,1026.0
+2020,Jan-Dec,NGA,Nigeria,other,Other,198.0
+2020,Jan-Dec,SOM,Somalia,other_agricultural,Other agricultural,7.0
+2020,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,140.0
+2020,Jan-Dec,TUN,Tunisia,sesame,Sesame,7577.0
+2020,Jan-Dec,TUN,Tunisia,groundnuts,Groundnuts,414.0
+2020,Jan-Dec,TUN,Tunisia,other_agricultural,Other agricultural,59.0
+2020,Jan-Dec,SSD,South Sudan,sorghum,Sorghum,4695.0
+2020,Jan-Dec,SSD,South Sudan,other,Other,500.0
+2020,Jan-Dec,BGD,Bangladesh,cotton,Cotton,5148.0
+2020,Jan-Dec,CHN,People's Republic of China,petroleum,Petroleum,45064.0
+2020,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,42634.0
+2020,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,3085.0
+2020,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,307739.0
+2020,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,259791.0
+2020,Jan-Dec,CHN,People's Republic of China,cake_meal,Cake and meal,37506.0
+2020,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,655.0
+2020,Jan-Dec,CHN,People's Republic of China,melon_seeds,Melon seeds,1267.0
+2020,Jan-Dec,CHN,People's Republic of China,other_agricultural,Other agricultural,1680.0
+2020,Jan-Dec,CHN,People's Republic of China,other,Other,52925.0
+2020,Jan-Dec,HKG,Hong Kong,other,Other,1.0
+2020,Jan-Dec,IND,India,cotton,Cotton,973.0
+2020,Jan-Dec,IND,India,gum_arabic,Gum arabic,5358.0
+2020,Jan-Dec,IND,India,sesame,Sesame,70165.0
+2020,Jan-Dec,IND,India,groundnuts,Groundnuts,5375.0
+2020,Jan-Dec,IND,India,hides_skins,Hides and skins,126.0
+2020,Jan-Dec,IND,India,melon_seeds,Melon seeds,36780.0
+2020,Jan-Dec,IND,India,chickpea,Chickpea,23968.0
+2020,Jan-Dec,IND,India,other_agricultural,Other agricultural,11563.0
+2020,Jan-Dec,IND,India,other,Other,4381.0
+2020,Jan-Dec,IDN,Indonesia,cotton,Cotton,378.0
+2020,Jan-Dec,IDN,Indonesia,gum_arabic,Gum arabic,4.0
+2020,Jan-Dec,IDN,Indonesia,sesame,Sesame,180.0
+2020,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,28538.0
+2020,Jan-Dec,IDN,Indonesia,livestock,Livestock,1.0
+2020,Jan-Dec,IDN,Indonesia,melon_seeds,Melon seeds,167.0
+2020,Jan-Dec,IDN,Indonesia,chickpea,Chickpea,274.0
+2020,Jan-Dec,IDN,Indonesia,other_agricultural,Other agricultural,58.0
+2020,Jan-Dec,IDN,Indonesia,other,Other,13.0
+2020,Jan-Dec,MYS,Malaysia,gum_arabic,Gum arabic,345.0
+2020,Jan-Dec,MYS,Malaysia,sesame,Sesame,266.0
+2020,Jan-Dec,MYS,Malaysia,groundnuts,Groundnuts,629.0
+2020,Jan-Dec,MYS,Malaysia,other_agricultural,Other agricultural,5.0
+2020,Jan-Dec,MYS,Malaysia,other,Other,2.0
+2020,Jan-Dec,PAK,Pakistan,cotton,Cotton,48542.0
+2020,Jan-Dec,PAK,Pakistan,sesame,Sesame,45.0
+2020,Jan-Dec,PAK,Pakistan,hides_skins,Hides and skins,29.0
+2020,Jan-Dec,PAK,Pakistan,chickpea,Chickpea,570.0
+2020,Jan-Dec,PAK,Pakistan,other_agricultural,Other agricultural,34.0
+2020,Jan-Dec,KOR,South Korea,gum_arabic,Gum arabic,42.0
+2020,Jan-Dec,KOR,South Korea,other,Other,5571.0
+2020,Jan-Dec,SGP,Singapore,other,Other,2.0
+2020,Jan-Dec,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,25.0
+2020,Jan-Dec,TWN,"Taiwan, Province of China",sesame,Sesame,1314.0
+2020,Jan-Dec,TWN,"Taiwan, Province of China",livestock,Livestock,3.0
+2020,Jan-Dec,TWN,"Taiwan, Province of China",other_agricultural,Other agricultural,18.0
+2020,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,894.0
+2020,Jan-Dec,THA,Thailand,livestock,Livestock,2.0
+2020,Jan-Dec,BHR,Bahrain,sesame,Sesame,226.0
+2020,Jan-Dec,BHR,Bahrain,cake_meal,Cake and meal,132.0
+2020,Jan-Dec,BHR,Bahrain,meat,Meat,522.0
+2020,Jan-Dec,BHR,Bahrain,other_agricultural,Other agricultural,173.0
+2020,Jan-Dec,BHR,Bahrain,other,Other,3.0
+2020,Jan-Dec,IRQ,Iraq,gum_arabic,Gum arabic,563.0
+2020,Jan-Dec,IRQ,Iraq,meat,Meat,7.0
+2020,Jan-Dec,IRQ,Iraq,melon_seeds,Melon seeds,62.0
+2020,Jan-Dec,IRQ,Iraq,other_agricultural,Other agricultural,205.0
+2020,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,19.0
+2020,Jan-Dec,JOR,Jordan,sesame,Sesame,23008.0
+2020,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,744.0
+2020,Jan-Dec,JOR,Jordan,cake_meal,Cake and meal,113.0
+2020,Jan-Dec,JOR,Jordan,meat,Meat,1.0
+2020,Jan-Dec,JOR,Jordan,melon_seeds,Melon seeds,95.0
+2020,Jan-Dec,JOR,Jordan,other_agricultural,Other agricultural,78.0
+2020,Jan-Dec,JOR,Jordan,other,Other,86.0
+2020,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,41.0
+2020,Jan-Dec,KWT,Kuwait,sesame,Sesame,1382.0
+2020,Jan-Dec,KWT,Kuwait,cake_meal,Cake and meal,2614.0
+2020,Jan-Dec,KWT,Kuwait,livestock,Livestock,5.0
+2020,Jan-Dec,KWT,Kuwait,meat,Meat,7237.0
+2020,Jan-Dec,KWT,Kuwait,other_agricultural,Other agricultural,1045.0
+2020,Jan-Dec,KWT,Kuwait,other,Other,44.0
+2020,Jan-Dec,LBN,Lebanon,sesame,Sesame,28336.0
+2020,Jan-Dec,LBN,Lebanon,groundnuts,Groundnuts,178.0
+2020,Jan-Dec,LBN,Lebanon,cake_meal,Cake and meal,113.0
+2020,Jan-Dec,LBN,Lebanon,meat,Meat,5.0
+2020,Jan-Dec,LBN,Lebanon,melon_seeds,Melon seeds,1014.0
+2020,Jan-Dec,LBN,Lebanon,chickpea,Chickpea,279.0
+2020,Jan-Dec,LBN,Lebanon,other_agricultural,Other agricultural,165.0
+2020,Jan-Dec,OMN,Oman,sesame,Sesame,3234.0
+2020,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,146.0
+2020,Jan-Dec,OMN,Oman,cake_meal,Cake and meal,313.0
+2020,Jan-Dec,OMN,Oman,livestock,Livestock,11179.0
+2020,Jan-Dec,OMN,Oman,meat,Meat,1671.0
+2020,Jan-Dec,OMN,Oman,melon_seeds,Melon seeds,1494.0
+2020,Jan-Dec,OMN,Oman,chickpea,Chickpea,1.0
+2020,Jan-Dec,OMN,Oman,other_agricultural,Other agricultural,66.0
+2020,Jan-Dec,OMN,Oman,other,Other,23.0
+2020,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,86.0
+2020,Jan-Dec,QAT,Qatar,sesame,Sesame,230.0
+2020,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,2.0
+2020,Jan-Dec,QAT,Qatar,cake_meal,Cake and meal,12447.0
+2020,Jan-Dec,QAT,Qatar,livestock,Livestock,6690.0
+2020,Jan-Dec,QAT,Qatar,meat,Meat,4381.0
+2020,Jan-Dec,QAT,Qatar,sorghum,Sorghum,59.0
+2020,Jan-Dec,QAT,Qatar,other_agricultural,Other agricultural,152.0
+2020,Jan-Dec,QAT,Qatar,other,Other,253.0
+2020,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,1193.0
+2020,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,63350.0
+2020,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,4469.0
+2020,Jan-Dec,SAU,Saudi Arabia,cake_meal,Cake and meal,16969.0
+2020,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,179635.0
+2020,Jan-Dec,SAU,Saudi Arabia,meat,Meat,6632.0
+2020,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,1743.0
+2020,Jan-Dec,SAU,Saudi Arabia,sorghum,Sorghum,1226.0
+2020,Jan-Dec,SAU,Saudi Arabia,melon_seeds,Melon seeds,2774.0
+2020,Jan-Dec,SAU,Saudi Arabia,chickpea,Chickpea,2.0
+2020,Jan-Dec,SAU,Saudi Arabia,other_agricultural,Other agricultural,4438.0
+2020,Jan-Dec,SAU,Saudi Arabia,other,Other,2462.0
+2020,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,23.0
+2020,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,21332.0
+2020,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,1351.0
+2020,Jan-Dec,SYR,Syrian Arab Republic,livestock,Livestock,3.0
+2020,Jan-Dec,SYR,Syrian Arab Republic,other_agricultural,Other agricultural,20.0
+2020,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,11713.0
+2020,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,2161.0
+2020,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,67373.0
+2020,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,39106.0
+2020,Jan-Dec,ARE,United Arab Emirates,cake_meal,Cake and meal,41997.0
+2020,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1410110.0
+2020,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,1572.0
+2020,Jan-Dec,ARE,United Arab Emirates,meat,Meat,24192.0
+2020,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,160.0
+2020,Jan-Dec,ARE,United Arab Emirates,sorghum,Sorghum,259.0
+2020,Jan-Dec,ARE,United Arab Emirates,melon_seeds,Melon seeds,7210.0
+2020,Jan-Dec,ARE,United Arab Emirates,chickpea,Chickpea,943.0
+2020,Jan-Dec,ARE,United Arab Emirates,other_agricultural,Other agricultural,11240.0
+2020,Jan-Dec,ARE,United Arab Emirates,other,Other,19492.0
+2020,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,142.0
+2020,Jan-Dec,YEM,Yemen,sesame,Sesame,2960.0
+2020,Jan-Dec,YEM,Yemen,groundnuts,Groundnuts,1128.0
+2020,Jan-Dec,YEM,Yemen,melon_seeds,Melon seeds,8151.0
+2020,Jan-Dec,YEM,Yemen,other_agricultural,Other agricultural,156.0
+2020,Jan-Dec,YEM,Yemen,other,Other,5.0
+2020,Jan-Dec,BRA,Brazil,other_agricultural,Other agricultural,704.0
+2020,Jan-Dec,MEX,Mexico,sesame,Sesame,158.0
+2020,Jan-Dec,ESP,Spain,hides_skins,Hides and skins,18.0
+2020,Jan-Dec,SWE,Sweden,sesame,Sesame,1.0
+2020,Jan-Dec,SWE,Sweden,other_agricultural,Other agricultural,3.0
+2021,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,1227.0
+2021,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,5382.0
+2021,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,24516.0
+2021,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,22473.0
+2021,Jan-Dec,ARE,United Arab Emirates,fodder,Fodder,25584.0
+2021,Jan-Dec,ARE,United Arab Emirates,gold,Gold,2054605.0
+2021,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,62.0
+2021,Jan-Dec,ARE,United Arab Emirates,meat,Meat,28199.0
+2021,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,54.0
+2021,Jan-Dec,ARE,United Arab Emirates,sorghum,Sorghum,3521.0
+2021,Jan-Dec,ARE,United Arab Emirates,melon_seeds,Melon seeds,4377.0
+2021,Jan-Dec,ARE,United Arab Emirates,chickpea,Chickpea,52.0
+2021,Jan-Dec,ARE,United Arab Emirates,other_agricultural,Other agricultural,1924.0
+2021,Jan-Dec,ARE,United Arab Emirates,other,Other,31083.0
+2021,Jan-Dec,SAU,Saudi Arabia,cotton,Cotton,41.0
+2021,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,551.0
+2021,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,35780.0
+2021,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,266.0
+2021,Jan-Dec,SAU,Saudi Arabia,fodder,Fodder,12703.0
+2021,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,246345.0
+2021,Jan-Dec,SAU,Saudi Arabia,meat,Meat,36547.0
+2021,Jan-Dec,SAU,Saudi Arabia,hides_skins,Hides and skins,379.0
+2021,Jan-Dec,SAU,Saudi Arabia,sorghum,Sorghum,3998.0
+2021,Jan-Dec,SAU,Saudi Arabia,melon_seeds,Melon seeds,1011.0
+2021,Jan-Dec,SAU,Saudi Arabia,chickpea,Chickpea,60.0
+2021,Jan-Dec,SAU,Saudi Arabia,other_agricultural,Other agricultural,1078.0
+2021,Jan-Dec,SAU,Saudi Arabia,other,Other,26575.0
+2021,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,37623.0
+2021,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,2759.0
+2021,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,186133.0
+2021,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,352742.0
+2021,Jan-Dec,CHN,People's Republic of China,fodder,Fodder,18791.0
+2021,Jan-Dec,CHN,People's Republic of China,meat,Meat,7.0
+2021,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,60.0
+2021,Jan-Dec,CHN,People's Republic of China,melon_seeds,Melon seeds,557.0
+2021,Jan-Dec,CHN,People's Republic of China,chickpea,Chickpea,432.0
+2021,Jan-Dec,CHN,People's Republic of China,other_agricultural,Other agricultural,1541.0
+2021,Jan-Dec,CHN,People's Republic of China,other,Other,13846.0
+2021,Jan-Dec,EGY,Egypt,cotton,Cotton,49985.0
+2021,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,2714.0
+2021,Jan-Dec,EGY,Egypt,sesame,Sesame,120759.0
+2021,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,13994.0
+2021,Jan-Dec,EGY,Egypt,fodder,Fodder,150.0
+2021,Jan-Dec,EGY,Egypt,livestock,Livestock,256415.0
+2021,Jan-Dec,EGY,Egypt,meat,Meat,26989.0
+2021,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,38.0
+2021,Jan-Dec,EGY,Egypt,melon_seeds,Melon seeds,11235.0
+2021,Jan-Dec,EGY,Egypt,chickpea,Chickpea,2057.0
+2021,Jan-Dec,EGY,Egypt,other_agricultural,Other agricultural,9399.0
+2021,Jan-Dec,EGY,Egypt,other,Other,2624.0
+2021,Jan-Dec,IND,India,cotton,Cotton,175.0
+2021,Jan-Dec,IND,India,gum_arabic,Gum arabic,9479.0
+2021,Jan-Dec,IND,India,sesame,Sesame,21991.0
+2021,Jan-Dec,IND,India,groundnuts,Groundnuts,3724.0
+2021,Jan-Dec,IND,India,hides_skins,Hides and skins,216.0
+2021,Jan-Dec,IND,India,sorghum,Sorghum,63.0
+2021,Jan-Dec,IND,India,melon_seeds,Melon seeds,8880.0
+2021,Jan-Dec,IND,India,chickpea,Chickpea,18467.0
+2021,Jan-Dec,IND,India,other_agricultural,Other agricultural,17806.0
+2021,Jan-Dec,IND,India,other,Other,6177.0
+2021,Jan-Dec,PAK,Pakistan,cotton,Cotton,39250.0
+2021,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,206.0
+2021,Jan-Dec,PAK,Pakistan,other_agricultural,Other agricultural,80.0
+2021,Jan-Dec,ETH,Ethiopia,petroleum_products,Petroleum products,35282.0
+2021,Jan-Dec,ETH,Ethiopia,cotton,Cotton,66.0
+2021,Jan-Dec,ETH,Ethiopia,gum_arabic,Gum arabic,1248.0
+2021,Jan-Dec,ETH,Ethiopia,hides_skins,Hides and skins,2645.0
+2021,Jan-Dec,ETH,Ethiopia,other_agricultural,Other agricultural,1857.0
+2021,Jan-Dec,ETH,Ethiopia,other,Other,2701.0
+2021,Jan-Dec,IDN,Indonesia,groundnuts,Groundnuts,23537.0
+2021,Jan-Dec,IDN,Indonesia,melon_seeds,Melon seeds,267.0
+2021,Jan-Dec,IDN,Indonesia,chickpea,Chickpea,257.0
+2021,Jan-Dec,IDN,Indonesia,other_agricultural,Other agricultural,321.0
+2021,Jan-Dec,IDN,Indonesia,other,Other,2.0
+2022,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,6532.0
+2022,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,3570.0
+2022,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,33310.0
+2022,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,5397.0
+2022,Jan-Dec,ARE,United Arab Emirates,fodder,Fodder,40193.0
+2022,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1914360.0
+2022,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,25.0
+2022,Jan-Dec,ARE,United Arab Emirates,meat,Meat,19213.0
+2022,Jan-Dec,ARE,United Arab Emirates,sorghum,Sorghum,137.0
+2022,Jan-Dec,ARE,United Arab Emirates,melon_seeds,Melon seeds,3052.0
+2022,Jan-Dec,ARE,United Arab Emirates,chickpea,Chickpea,1.0
+2022,Jan-Dec,ARE,United Arab Emirates,other_agricultural,Other agricultural,4468.0
+2022,Jan-Dec,ARE,United Arab Emirates,other,Other,45930.0
+2022,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,716.0
+2022,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,23366.0
+2022,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,797.0
+2022,Jan-Dec,SAU,Saudi Arabia,fodder,Fodder,12507.0
+2022,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,228311.0
+2022,Jan-Dec,SAU,Saudi Arabia,meat,Meat,40959.0
+2022,Jan-Dec,SAU,Saudi Arabia,sorghum,Sorghum,6202.0
+2022,Jan-Dec,SAU,Saudi Arabia,melon_seeds,Melon seeds,392.0
+2022,Jan-Dec,SAU,Saudi Arabia,chickpea,Chickpea,77.0
+2022,Jan-Dec,SAU,Saudi Arabia,other_agricultural,Other agricultural,767.0
+2022,Jan-Dec,SAU,Saudi Arabia,other,Other,3207.0
+2022,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,53825.0
+2022,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,4014.0
+2022,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,155171.0
+2022,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,304377.0
+2022,Jan-Dec,CHN,People's Republic of China,fodder,Fodder,40147.0
+2022,Jan-Dec,CHN,People's Republic of China,meat,Meat,2.0
+2022,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,535.0
+2022,Jan-Dec,CHN,People's Republic of China,melon_seeds,Melon seeds,1257.0
+2022,Jan-Dec,CHN,People's Republic of China,chickpea,Chickpea,309.0
+2022,Jan-Dec,CHN,People's Republic of China,other_agricultural,Other agricultural,1015.0
+2022,Jan-Dec,CHN,People's Republic of China,other,Other,15455.0
+2022,Jan-Dec,EGY,Egypt,cotton,Cotton,92235.0
+2022,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,1475.0
+2022,Jan-Dec,EGY,Egypt,sesame,Sesame,143243.0
+2022,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,13947.0
+2022,Jan-Dec,EGY,Egypt,fodder,Fodder,1893.0
+2022,Jan-Dec,EGY,Egypt,gold,Gold,107560.0
+2022,Jan-Dec,EGY,Egypt,livestock,Livestock,197654.0
+2022,Jan-Dec,EGY,Egypt,meat,Meat,20526.0
+2022,Jan-Dec,EGY,Egypt,melon_seeds,Melon seeds,32622.0
+2022,Jan-Dec,EGY,Egypt,chickpea,Chickpea,1427.0
+2022,Jan-Dec,EGY,Egypt,other_agricultural,Other agricultural,15931.0
+2022,Jan-Dec,EGY,Egypt,other,Other,6896.0
+2022,Jan-Dec,TUR,Türkiye,cotton,Cotton,133291.0
+2022,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,2770.0
+2022,Jan-Dec,TUR,Türkiye,sesame,Sesame,41623.0
+2022,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,577.0
+2022,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,2301.0
+2022,Jan-Dec,TUR,Türkiye,melon_seeds,Melon seeds,6045.0
+2022,Jan-Dec,TUR,Türkiye,other_agricultural,Other agricultural,6.0
+2022,Jan-Dec,TUR,Türkiye,other,Other,615.0
+2022,Jan-Dec,IND,India,cotton,Cotton,6094.0
+2022,Jan-Dec,IND,India,gum_arabic,Gum arabic,10068.0
+2022,Jan-Dec,IND,India,sesame,Sesame,16628.0
+2022,Jan-Dec,IND,India,groundnuts,Groundnuts,473.0
+2022,Jan-Dec,IND,India,melon_seeds,Melon seeds,40699.0
+2022,Jan-Dec,IND,India,chickpea,Chickpea,1538.0
+2022,Jan-Dec,IND,India,other_agricultural,Other agricultural,9435.0
+2022,Jan-Dec,IND,India,other,Other,10009.0
+2022,Jan-Dec,PAK,Pakistan,cotton,Cotton,81502.0
+2022,Jan-Dec,PAK,Pakistan,gum_arabic,Gum arabic,80.0
+2022,Jan-Dec,PAK,Pakistan,chickpea,Chickpea,6435.0
+2022,Jan-Dec,PAK,Pakistan,other_agricultural,Other agricultural,95.0
+2022,Jan-Dec,FRA,France,gum_arabic,Gum arabic,57507.0
+2022,Jan-Dec,FRA,France,other_agricultural,Other agricultural,24.0
+2022,Jan-Dec,FRA,France,other,Other,27.0
+2023,Jan-Mar,ARE,United Arab Emirates,gold,Gold,518922.72
+2023,Jan-Mar,SAU,Saudi Arabia,petroleum_products,Petroleum products,3136.95
+2023,Jan-Mar,SAU,Saudi Arabia,gum_arabic,Gum arabic,208.76
+2023,Jan-Mar,SAU,Saudi Arabia,sesame,Sesame,25258.91
+2023,Jan-Mar,SAU,Saudi Arabia,groundnuts,Groundnuts,62.41
+2023,Jan-Mar,SAU,Saudi Arabia,fodder,Fodder,8153.0
+2023,Jan-Mar,SAU,Saudi Arabia,livestock,Livestock,132347.62
+2023,Jan-Mar,SAU,Saudi Arabia,meat,Meat,10024.99
+2023,Jan-Mar,SAU,Saudi Arabia,hides_skins,Hides and skins,2607.82
+2023,Jan-Mar,SAU,Saudi Arabia,sorghum,Sorghum,731.78
+2023,Jan-Mar,SAU,Saudi Arabia,melon_seeds,Melon seeds,40.93
+2023,Jan-Mar,SAU,Saudi Arabia,chickpea,Chickpea,20.43
+2023,Jan-Mar,SAU,Saudi Arabia,other_agricultural,Other agricultural,578.57
+2023,Jan-Mar,CHN,People's Republic of China,petroleum_products,Petroleum products,0.2
+2023,Jan-Mar,CHN,People's Republic of China,cotton,Cotton,19049.62
+2023,Jan-Mar,CHN,People's Republic of China,gum_arabic,Gum arabic,1150.47
+2023,Jan-Mar,CHN,People's Republic of China,sesame,Sesame,103333.99
+2023,Jan-Mar,CHN,People's Republic of China,groundnuts,Groundnuts,247924.36
+2023,Jan-Mar,CHN,People's Republic of China,fodder,Fodder,12665.81
+2023,Jan-Mar,CHN,People's Republic of China,meat,Meat,20.0
+2023,Jan-Mar,CHN,People's Republic of China,hides_skins,Hides and skins,398.0
+2023,Jan-Mar,CHN,People's Republic of China,melon_seeds,Melon seeds,4127.97
+2023,Jan-Mar,CHN,People's Republic of China,chickpea,Chickpea,95.58
+2023,Jan-Mar,CHN,People's Republic of China,other_agricultural,Other agricultural,300.0
+2023,Jan-Mar,EGY,Egypt,petroleum_products,Petroleum products,0.04
+2023,Jan-Mar,EGY,Egypt,cotton,Cotton,39322.32
+2023,Jan-Mar,EGY,Egypt,gum_arabic,Gum arabic,261.3
+2023,Jan-Mar,EGY,Egypt,sesame,Sesame,40901.09
+2023,Jan-Mar,EGY,Egypt,groundnuts,Groundnuts,5890.9
+2023,Jan-Mar,EGY,Egypt,fodder,Fodder,311.8
+2023,Jan-Mar,EGY,Egypt,gold,Gold,4226.45
+2023,Jan-Mar,EGY,Egypt,livestock,Livestock,120255.06
+2023,Jan-Mar,EGY,Egypt,meat,Meat,7890.11
+2023,Jan-Mar,EGY,Egypt,sorghum,Sorghum,889.74
+2023,Jan-Mar,EGY,Egypt,melon_seeds,Melon seeds,7032.13
+2023,Jan-Mar,EGY,Egypt,chickpea,Chickpea,34.0
+2023,Jan-Mar,EGY,Egypt,other_agricultural,Other agricultural,3270.8
+2023,Jan-Mar,TUR,Türkiye,cotton,Cotton,19267.93
+2023,Jan-Mar,TUR,Türkiye,sesame,Sesame,43143.31
+2023,Jan-Mar,TUR,Türkiye,groundnuts,Groundnuts,340.0
+2023,Jan-Mar,TUR,Türkiye,hides_skins,Hides and skins,660.13
+2023,Jan-Mar,TUR,Türkiye,melon_seeds,Melon seeds,1269.67
+2023,Jan-Mar,TUR,Türkiye,chickpea,Chickpea,176.89
+2023,Jan-Mar,TUR,Türkiye,other_agricultural,Other agricultural,38.61
+2023,Jan-Mar,IND,India,cotton,Cotton,350.36
+2023,Jan-Mar,IND,India,gum_arabic,Gum arabic,1814.4
+2023,Jan-Mar,IND,India,sesame,Sesame,18259.12
+2023,Jan-Mar,IND,India,groundnuts,Groundnuts,463.05
+2023,Jan-Mar,IND,India,hides_skins,Hides and skins,55.0
+2023,Jan-Mar,IND,India,melon_seeds,Melon seeds,2583.62
+2023,Jan-Mar,IND,India,chickpea,Chickpea,14590.83
+2023,Jan-Mar,IND,India,other_agricultural,Other agricultural,2593.93
+2023,Jan-Mar,PAK,Pakistan,cotton,Cotton,28583.21
+2023,Jan-Mar,PAK,Pakistan,groundnuts,Groundnuts,30.76
+2023,Jan-Mar,PAK,Pakistan,chickpea,Chickpea,2719.29
+2023,Jan-Mar,PAK,Pakistan,other_agricultural,Other agricultural,102.85
+2023,Jan-Mar,FRA,France,gum_arabic,Gum arabic,18450.46
+2023,Jan-Mar,FRA,France,chickpea,Chickpea,6.42
+2023,Jan-Mar,FRA,France,other_agricultural,Other agricultural,30.42
+2024,Jan-Dec,ARE,United Arab Emirates,gold,Gold,1520186.0
+2024,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,28138.0
+2024,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,23054.0
+2024,Jan-Dec,ARE,United Arab Emirates,fodder,Fodder,21555.0
+2024,Jan-Dec,ARE,United Arab Emirates,melon_seeds,Melon seeds,20621.0
+2024,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,19834.0
+2024,Jan-Dec,ARE,United Arab Emirates,other_agricultural,Other agricultural,14819.0
+2024,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,7841.0
+2024,Jan-Dec,ARE,United Arab Emirates,minerals,Other minerals,4114.0
+2024,Jan-Dec,ARE,United Arab Emirates,chickpea,Chickpea,2144.0
+2024,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,1399.0
+2024,Jan-Dec,ARE,United Arab Emirates,manufactured_goods,Manufactured goods,610.0
+2024,Jan-Dec,ARE,United Arab Emirates,other,Other,385.0
+2024,Jan-Dec,ARE,United Arab Emirates,hides_skins,Hides and skins,56.0
+2024,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,377736.0
+2024,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,38806.0
+2024,Jan-Dec,SAU,Saudi Arabia,other_agricultural,Other agricultural,11482.0
+2024,Jan-Dec,SAU,Saudi Arabia,fodder,Fodder,3183.0
+2024,Jan-Dec,SAU,Saudi Arabia,meat,Meat,2209.0
+2024,Jan-Dec,SAU,Saudi Arabia,manufactured_goods,Manufactured goods,1556.0
+2024,Jan-Dec,SAU,Saudi Arabia,melon_seeds,Melon seeds,1399.0
+2024,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,414.0
+2024,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,251.0
+2024,Jan-Dec,SAU,Saudi Arabia,other,Other,179.0
+2024,Jan-Dec,SAU,Saudi Arabia,chickpea,Chickpea,142.0
+2024,Jan-Dec,SAU,Saudi Arabia,cotton,Cotton,63.0
+2024,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,197530.0
+2024,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,63586.0
+2024,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,10062.0
+2024,Jan-Dec,CHN,People's Republic of China,melon_seeds,Melon seeds,4814.0
+2024,Jan-Dec,CHN,People's Republic of China,other_agricultural,Other agricultural,3629.0
+2024,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,2988.0
+2024,Jan-Dec,CHN,People's Republic of China,fodder,Fodder,1965.0
+2024,Jan-Dec,CHN,People's Republic of China,chickpea,Chickpea,1776.0
+2024,Jan-Dec,CHN,People's Republic of China,minerals,Other minerals,743.0
+2024,Jan-Dec,CHN,People's Republic of China,manufactured_goods,Manufactured goods,44.0
+2024,Jan-Dec,CHN,People's Republic of China,other,Other,26.0
+2024,Jan-Dec,EGY,Egypt,livestock,Livestock,123802.0
+2024,Jan-Dec,EGY,Egypt,sesame,Sesame,67335.0
+2024,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,34251.0
+2024,Jan-Dec,EGY,Egypt,cotton,Cotton,17495.0
+2024,Jan-Dec,EGY,Egypt,gold,Gold,16288.0
+2024,Jan-Dec,EGY,Egypt,other_agricultural,Other agricultural,13403.0
+2024,Jan-Dec,EGY,Egypt,melon_seeds,Melon seeds,2480.0
+2024,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,796.0
+2024,Jan-Dec,EGY,Egypt,other,Other,538.0
+2024,Jan-Dec,EGY,Egypt,manufactured_goods,Manufactured goods,480.0
+2024,Jan-Dec,EGY,Egypt,fodder,Fodder,91.0
+2024,Jan-Dec,EGY,Egypt,minerals,Other minerals,19.0
+2024,Jan-Dec,IND,India,melon_seeds,Melon seeds,38791.0
+2024,Jan-Dec,IND,India,other_agricultural,Other agricultural,36857.0
+2024,Jan-Dec,IND,India,groundnuts,Groundnuts,26612.0
+2024,Jan-Dec,IND,India,sesame,Sesame,17773.0
+2024,Jan-Dec,IND,India,chickpea,Chickpea,11414.0
+2024,Jan-Dec,IND,India,gum_arabic,Gum arabic,6129.0
+2024,Jan-Dec,IND,India,minerals,Other minerals,1480.0
+2024,Jan-Dec,IND,India,cotton,Cotton,1139.0
+2024,Jan-Dec,IND,India,other,Other,71.0
+2024,Jan-Dec,IND,India,manufactured_goods,Manufactured goods,29.0
+2024,Jan-Dec,IND,India,hides_skins,Hides and skins,27.0
+2024,Jan-Dec,PAK,Pakistan,cotton,Cotton,37029.0
+2024,Jan-Dec,PAK,Pakistan,groundnuts,Groundnuts,4048.0
+2024,Jan-Dec,PAK,Pakistan,chickpea,Chickpea,107.0
+2024,Jan-Dec,FRA,France,gum_arabic,Gum arabic,35067.0
+2024,Jan-Dec,FRA,France,other_agricultural,Other agricultural,19.0
+2024,Jan-Dec,FRA,France,manufactured_goods,Manufactured goods,9.0
+2024,Jan-Dec,FRA,France,other,Other,2.0
+2024,Jan-Dec,SSD,South Sudan,sesame,Sesame,31487.0
+2024,Jan-Dec,SSD,South Sudan,other_agricultural,Other agricultural,6148.0
+2024,Jan-Dec,SSD,South Sudan,melon_seeds,Melon seeds,4174.0
+2024,Jan-Dec,SSD,South Sudan,minerals,Other minerals,2038.0
+2024,Jan-Dec,SSD,South Sudan,gum_arabic,Gum arabic,1744.0
+2024,Jan-Dec,SSD,South Sudan,livestock,Livestock,600.0
+2024,Jan-Dec,SSD,South Sudan,other,Other,557.0
+2024,Jan-Dec,SSD,South Sudan,petroleum_products,Petroleum products,221.0
+2024,Jan-Dec,SSD,South Sudan,groundnuts,Groundnuts,45.0
+2024,Jan-Dec,OMN,Oman,gold,Gold,24647.0
+2024,Jan-Dec,OMN,Oman,sesame,Sesame,5294.0
+2024,Jan-Dec,OMN,Oman,fodder,Fodder,2290.0
+2024,Jan-Dec,OMN,Oman,other_agricultural,Other agricultural,232.0
+2024,Jan-Dec,OMN,Oman,melon_seeds,Melon seeds,151.0
+2024,Jan-Dec,OMN,Oman,groundnuts,Groundnuts,95.0
+2024,Jan-Dec,OMN,Oman,manufactured_goods,Manufactured goods,16.0
+2024,Jan-Dec,OMN,Oman,gum_arabic,Gum arabic,4.0
+2024,Jan-Dec,OMN,Oman,other,Other,1.0
+2024,Jan-Dec,JOR,Jordan,sesame,Sesame,21786.0
+2024,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,951.0
+2024,Jan-Dec,JOR,Jordan,melon_seeds,Melon seeds,182.0
+2024,Jan-Dec,JOR,Jordan,other_agricultural,Other agricultural,141.0
+2024,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,57.0
+2024,Jan-Dec,JOR,Jordan,manufactured_goods,Manufactured goods,3.0
+2024,Jan-Dec,TUR,Türkiye,sesame,Sesame,20151.0
+2024,Jan-Dec,TUR,Türkiye,cotton,Cotton,6399.0
+2024,Jan-Dec,TUR,Türkiye,melon_seeds,Melon seeds,2941.0
+2024,Jan-Dec,TUR,Türkiye,gold,Gold,1228.0
+2024,Jan-Dec,TUR,Türkiye,other,Other,1207.0
+2024,Jan-Dec,TUR,Türkiye,groundnuts,Groundnuts,1056.0
+2024,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,480.0
+2024,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,335.0
+2024,Jan-Dec,TUR,Türkiye,other_agricultural,Other agricultural,328.0
+2024,Jan-Dec,LBN,Lebanon,sesame,Sesame,16211.0
+2024,Jan-Dec,LBN,Lebanon,melon_seeds,Melon seeds,475.0
+2024,Jan-Dec,LBN,Lebanon,manufactured_goods,Manufactured goods,115.0
+2024,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,14461.0
+2024,Jan-Dec,SYR,Syrian Arab Republic,groundnuts,Groundnuts,588.0
+2024,Jan-Dec,SYR,Syrian Arab Republic,gum_arabic,Gum arabic,49.0
+2024,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,8119.0
+2024,Jan-Dec,USA,United States of America,manufactured_goods,Manufactured goods,584.0
+2024,Jan-Dec,QAT,Qatar,gold,Gold,7862.0
+2024,Jan-Dec,QAT,Qatar,fodder,Fodder,3224.0
+2024,Jan-Dec,QAT,Qatar,other_agricultural,Other agricultural,529.0
+2024,Jan-Dec,QAT,Qatar,manufactured_goods,Manufactured goods,160.0
+2024,Jan-Dec,QAT,Qatar,meat,Meat,97.0
+2024,Jan-Dec,QAT,Qatar,livestock,Livestock,53.0
+2024,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,42.0
+2024,Jan-Dec,QAT,Qatar,chickpea,Chickpea,5.0
+2024,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,4.0
+2024,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,7596.0
+2024,Jan-Dec,ITA,Italy,other,Other,3516.0
+2024,Jan-Dec,ITA,Italy,manufactured_goods,Manufactured goods,2240.0
+2024,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,6601.0
+2024,Jan-Dec,DEU,Germany,other_agricultural,Other agricultural,273.0
+2024,Jan-Dec,TUN,Tunisia,sesame,Sesame,5632.0
+2024,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,89.0
+2024,Jan-Dec,TUN,Tunisia,groundnuts,Groundnuts,65.0
+2024,Jan-Dec,TUN,Tunisia,other_agricultural,Other agricultural,40.0
+2024,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,4864.0
+2024,Jan-Dec,GBR,United Kingdom,other_agricultural,Other agricultural,35.0
+2024,Jan-Dec,GBR,United Kingdom,manufactured_goods,Manufactured goods,7.0
+2024,Jan-Dec,GBR,United Kingdom,sesame,Sesame,1.0
+2024,Jan-Dec,GBR,United Kingdom,chickpea,Chickpea,1.0
+2024,Jan-Dec,ETH,Ethiopia,other_agricultural,Other agricultural,4301.0
+2024,Jan-Dec,ETH,Ethiopia,gum_arabic,Gum arabic,1339.0
+2024,Jan-Dec,ETH,Ethiopia,other,Other,64.0
+2024,Jan-Dec,GRC,Greece,sesame,Sesame,4152.0
+2024,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,49.0
+2025,Jan-Dec,ARE,United Arab Emirates,gold,Gold,864929.2
+2025,Jan-Dec,ARE,United Arab Emirates,fodder,Fodder,23051.37
+2025,Jan-Dec,ARE,United Arab Emirates,melon_seeds,Melon seeds,14997.48
+2025,Jan-Dec,ARE,United Arab Emirates,sesame,Sesame,14924.51
+2025,Jan-Dec,ARE,United Arab Emirates,other_agricultural,Other agricultural,3655.19
+2025,Jan-Dec,ARE,United Arab Emirates,gum_arabic,Gum arabic,2165.1
+2025,Jan-Dec,ARE,United Arab Emirates,minerals,Other minerals,1315.26
+2025,Jan-Dec,ARE,United Arab Emirates,manufactured_goods,Manufactured goods,535.43
+2025,Jan-Dec,ARE,United Arab Emirates,other,Other,391.07
+2025,Jan-Dec,ARE,United Arab Emirates,cotton,Cotton,258.67
+2025,Jan-Dec,ARE,United Arab Emirates,livestock,Livestock,7.62
+2025,Jan-Dec,ARE,United Arab Emirates,groundnuts,Groundnuts,1.05
+2025,Jan-Dec,ARE,United Arab Emirates,chickpea,Chickpea,0.41
+2025,Jan-Dec,EGY,Egypt,gold,Gold,516841.14
+2025,Jan-Dec,EGY,Egypt,sesame,Sesame,100371.58
+2025,Jan-Dec,EGY,Egypt,livestock,Livestock,66762.39
+2025,Jan-Dec,EGY,Egypt,cotton,Cotton,15647.33
+2025,Jan-Dec,EGY,Egypt,other_agricultural,Other agricultural,8111.69
+2025,Jan-Dec,EGY,Egypt,melon_seeds,Melon seeds,6450.34
+2025,Jan-Dec,EGY,Egypt,gum_arabic,Gum arabic,2306.06
+2025,Jan-Dec,EGY,Egypt,other,Other,1098.39
+2025,Jan-Dec,EGY,Egypt,groundnuts,Groundnuts,828.95
+2025,Jan-Dec,EGY,Egypt,manufactured_goods,Manufactured goods,231.94
+2025,Jan-Dec,EGY,Egypt,chickpea,Chickpea,198.82
+2025,Jan-Dec,EGY,Egypt,fodder,Fodder,21.0
+2025,Jan-Dec,EGY,Egypt,hides_skins,Hides and skins,4.95
+2025,Jan-Dec,SAU,Saudi Arabia,livestock,Livestock,366250.75
+2025,Jan-Dec,SAU,Saudi Arabia,sesame,Sesame,28370.16
+2025,Jan-Dec,SAU,Saudi Arabia,fodder,Fodder,5536.0
+2025,Jan-Dec,SAU,Saudi Arabia,melon_seeds,Melon seeds,5125.08
+2025,Jan-Dec,SAU,Saudi Arabia,other_agricultural,Other agricultural,1852.03
+2025,Jan-Dec,SAU,Saudi Arabia,manufactured_goods,Manufactured goods,1762.24
+2025,Jan-Dec,SAU,Saudi Arabia,gum_arabic,Gum arabic,613.45
+2025,Jan-Dec,SAU,Saudi Arabia,other,Other,149.16
+2025,Jan-Dec,SAU,Saudi Arabia,chickpea,Chickpea,11.19
+2025,Jan-Dec,SAU,Saudi Arabia,groundnuts,Groundnuts,4.05
+2025,Jan-Dec,OMN,Oman,gold,Gold,76933.41
+2025,Jan-Dec,OMN,Oman,sesame,Sesame,2949.08
+2025,Jan-Dec,OMN,Oman,fodder,Fodder,1611.69
+2025,Jan-Dec,OMN,Oman,melon_seeds,Melon seeds,317.04
+2025,Jan-Dec,OMN,Oman,other_agricultural,Other agricultural,64.48
+2025,Jan-Dec,OMN,Oman,manufactured_goods,Manufactured goods,1.87
+2025,Jan-Dec,OMN,Oman,other,Other,1.43
+2025,Jan-Dec,OMN,Oman,gum_arabic,Gum arabic,0.31
+2025,Jan-Dec,FRA,France,gum_arabic,Gum arabic,42099.43
+2025,Jan-Dec,FRA,France,other_agricultural,Other agricultural,126.68
+2025,Jan-Dec,FRA,France,sesame,Sesame,7.14
+2025,Jan-Dec,FRA,France,manufactured_goods,Manufactured goods,5.14
+2025,Jan-Dec,FRA,France,other,Other,0.38
+2025,Jan-Dec,CHN,People's Republic of China,sesame,Sesame,41450.42
+2025,Jan-Dec,CHN,People's Republic of China,cotton,Cotton,9170.98
+2025,Jan-Dec,CHN,People's Republic of China,groundnuts,Groundnuts,1121.19
+2025,Jan-Dec,CHN,People's Republic of China,fodder,Fodder,850.34
+2025,Jan-Dec,CHN,People's Republic of China,gum_arabic,Gum arabic,668.03
+2025,Jan-Dec,CHN,People's Republic of China,hides_skins,Hides and skins,259.05
+2025,Jan-Dec,CHN,People's Republic of China,minerals,Other minerals,88.77
+2025,Jan-Dec,CHN,People's Republic of China,other_agricultural,Other agricultural,65.71
+2025,Jan-Dec,CHN,People's Republic of China,other,Other,49.23
+2025,Jan-Dec,QAT,Qatar,gold,Gold,40577.08
+2025,Jan-Dec,QAT,Qatar,livestock,Livestock,29996.79
+2025,Jan-Dec,QAT,Qatar,fodder,Fodder,3561.39
+2025,Jan-Dec,QAT,Qatar,sesame,Sesame,732.12
+2025,Jan-Dec,QAT,Qatar,other_agricultural,Other agricultural,574.38
+2025,Jan-Dec,QAT,Qatar,other,Other,409.08
+2025,Jan-Dec,QAT,Qatar,manufactured_goods,Manufactured goods,156.04
+2025,Jan-Dec,QAT,Qatar,gum_arabic,Gum arabic,135.12
+2025,Jan-Dec,QAT,Qatar,melon_seeds,Melon seeds,41.41
+2025,Jan-Dec,QAT,Qatar,meat,Meat,15.71
+2025,Jan-Dec,QAT,Qatar,groundnuts,Groundnuts,5.65
+2025,Jan-Dec,QAT,Qatar,chickpea,Chickpea,0.43
+2025,Jan-Dec,TUR,Türkiye,sesame,Sesame,30812.5
+2025,Jan-Dec,TUR,Türkiye,cotton,Cotton,3216.98
+2025,Jan-Dec,TUR,Türkiye,gum_arabic,Gum arabic,1760.73
+2025,Jan-Dec,TUR,Türkiye,melon_seeds,Melon seeds,1482.15
+2025,Jan-Dec,TUR,Türkiye,hides_skins,Hides and skins,574.3
+2025,Jan-Dec,TUR,Türkiye,other,Other,74.29
+2025,Jan-Dec,PAK,Pakistan,cotton,Cotton,30638.19
+2025,Jan-Dec,ETH,Ethiopia,gold,Gold,30520.68
+2025,Jan-Dec,ETH,Ethiopia,other,Other,846.54
+2025,Jan-Dec,ETH,Ethiopia,other_agricultural,Other agricultural,436.09
+2025,Jan-Dec,ETH,Ethiopia,gum_arabic,Gum arabic,156.71
+2025,Jan-Dec,IND,India,sesame,Sesame,21012.56
+2025,Jan-Dec,IND,India,melon_seeds,Melon seeds,16040.84
+2025,Jan-Dec,IND,India,other_agricultural,Other agricultural,14374.17
+2025,Jan-Dec,IND,India,minerals,Other minerals,10217.7
+2025,Jan-Dec,IND,India,gum_arabic,Gum arabic,6079.31
+2025,Jan-Dec,IND,India,cotton,Cotton,2431.47
+2025,Jan-Dec,IND,India,other,Other,160.76
+2025,Jan-Dec,LBN,Lebanon,sesame,Sesame,20461.26
+2025,Jan-Dec,LBN,Lebanon,melon_seeds,Melon seeds,1022.39
+2025,Jan-Dec,LBN,Lebanon,gum_arabic,Gum arabic,89.01
+2025,Jan-Dec,LBN,Lebanon,manufactured_goods,Manufactured goods,0.08
+2025,Jan-Dec,SSD,South Sudan,sesame,Sesame,18275.06
+2025,Jan-Dec,SSD,South Sudan,melon_seeds,Melon seeds,7244.05
+2025,Jan-Dec,SSD,South Sudan,livestock,Livestock,2776.83
+2025,Jan-Dec,SSD,South Sudan,cotton,Cotton,1943.44
+2025,Jan-Dec,SSD,South Sudan,other_agricultural,Other agricultural,173.47
+2025,Jan-Dec,SSD,South Sudan,manufactured_goods,Manufactured goods,122.03
+2025,Jan-Dec,SSD,South Sudan,fodder,Fodder,71.43
+2025,Jan-Dec,SSD,South Sudan,other,Other,9.97
+2025,Jan-Dec,JOR,Jordan,sesame,Sesame,16431.75
+2025,Jan-Dec,JOR,Jordan,gold,Gold,6451.91
+2025,Jan-Dec,JOR,Jordan,melon_seeds,Melon seeds,755.04
+2025,Jan-Dec,JOR,Jordan,gum_arabic,Gum arabic,209.53
+2025,Jan-Dec,JOR,Jordan,groundnuts,Groundnuts,78.83
+2025,Jan-Dec,JOR,Jordan,other_agricultural,Other agricultural,7.54
+2025,Jan-Dec,SYR,Syrian Arab Republic,sesame,Sesame,13716.55
+2025,Jan-Dec,SYR,Syrian Arab Republic,melon_seeds,Melon seeds,3462.43
+2025,Jan-Dec,DZA,Algeria,sesame,Sesame,7470.33
+2025,Jan-Dec,DZA,Algeria,gum_arabic,Gum arabic,88.59
+2025,Jan-Dec,DZA,Algeria,melon_seeds,Melon seeds,66.86
+2025,Jan-Dec,TUN,Tunisia,sesame,Sesame,6969.89
+2025,Jan-Dec,TUN,Tunisia,gum_arabic,Gum arabic,99.05
+2025,Jan-Dec,TUN,Tunisia,melon_seeds,Melon seeds,10.52
+2025,Jan-Dec,USA,United States of America,gum_arabic,Gum arabic,6654.32
+2025,Jan-Dec,USA,United States of America,other_agricultural,Other agricultural,50.58
+2025,Jan-Dec,USA,United States of America,manufactured_goods,Manufactured goods,1.12
+2025,Jan-Dec,GRC,Greece,sesame,Sesame,6462.91
+2025,Jan-Dec,GRC,Greece,gum_arabic,Gum arabic,69.13
+2025,Jan-Dec,GRC,Greece,other_agricultural,Other agricultural,28.97
+2025,Jan-Dec,ITA,Italy,other,Other,6432.17
+2025,Jan-Dec,ITA,Italy,manufactured_goods,Manufactured goods,3933.34
+2025,Jan-Dec,ITA,Italy,gum_arabic,Gum arabic,1781.66
+2025,Jan-Dec,ITA,Italy,hides_skins,Hides and skins,46.39
+2025,Jan-Dec,DEU,Germany,gum_arabic,Gum arabic,5161.61
+2025,Jan-Dec,DEU,Germany,other_agricultural,Other agricultural,307.54
+2025,Jan-Dec,DEU,Germany,manufactured_goods,Manufactured goods,18.01
+2025,Jan-Dec,DEU,Germany,other,Other,1.06
+2025,Jan-Dec,DEU,Germany,sesame,Sesame,0.53
+2025,Jan-Dec,NGA,Nigeria,hides_skins,Hides and skins,3788.06
+2025,Jan-Dec,NGA,Nigeria,other_agricultural,Other agricultural,54.84
+2025,Jan-Dec,GBR,United Kingdom,gum_arabic,Gum arabic,3328.14
+2025,Jan-Dec,GBR,United Kingdom,other_agricultural,Other agricultural,61.41
+2025,Jan-Dec,GBR,United Kingdom,manufactured_goods,Manufactured goods,3.38
+2025,Jan-Dec,GBR,United Kingdom,melon_seeds,Melon seeds,0.15
+2025,Jan-Dec,GBR,United Kingdom,other,Other,0.15
+2025,Jan-Dec,JPN,Japan,gum_arabic,Gum arabic,1624.97
+2025,Jan-Dec,JPN,Japan,other_agricultural,Other agricultural,660.43
+2025,Jan-Dec,YEM,Yemen,melon_seeds,Melon seeds,1004.58
+2025,Jan-Dec,YEM,Yemen,sesame,Sesame,954.65
+2025,Jan-Dec,YEM,Yemen,gum_arabic,Gum arabic,56.58
+2025,Jan-Dec,UGA,Uganda,sesame,Sesame,807.14
+2025,Jan-Dec,UGA,Uganda,cotton,Cotton,270.0
+2025,Jan-Dec,THA,Thailand,gum_arabic,Gum arabic,633.59
+2025,Jan-Dec,THA,Thailand,livestock,Livestock,7.86
+2025,Jan-Dec,KWT,Kuwait,sesame,Sesame,588.02
+2025,Jan-Dec,KWT,Kuwait,other_agricultural,Other agricultural,62.95
+2025,Jan-Dec,KWT,Kuwait,melon_seeds,Melon seeds,16.14
+2025,Jan-Dec,KWT,Kuwait,other,Other,15.17
+2025,Jan-Dec,KWT,Kuwait,livestock,Livestock,4.24
+2025,Jan-Dec,KWT,Kuwait,fodder,Fodder,3.2
+2025,Jan-Dec,KWT,Kuwait,gum_arabic,Gum arabic,0.19
+2025,Jan-Dec,CZE,Czech Republic,gum_arabic,Gum arabic,544.66
+2025,Jan-Dec,NLD,Netherlands,gum_arabic,Gum arabic,446.1
+2026,Jan-Jun 2026,EGY,Egypt,gold,Gold,901090.76
+2026,Jan-Jun 2026,EGY,Egypt,livestock,Livestock,37137.66
+2026,Jan-Jun 2026,EGY,Egypt,sesame,Sesame,34850.32
+2026,Jan-Jun 2026,EGY,Egypt,melon_seeds,Melon seeds,13697.31
+2026,Jan-Jun 2026,EGY,Egypt,cotton,Cotton,7981.27
+2026,Jan-Jun 2026,EGY,Egypt,other_agricultural,Other agricultural,5065.85
+2026,Jan-Jun 2026,EGY,Egypt,chickpea,Chickpea,1728.07
+2026,Jan-Jun 2026,EGY,Egypt,gum_arabic,Gum arabic,1178.77
+2026,Jan-Jun 2026,EGY,Egypt,groundnuts,Groundnuts,374.18
+2026,Jan-Jun 2026,EGY,Egypt,other,Other,328.22
+2026,Jan-Jun 2026,EGY,Egypt,manufactured_goods,Manufactured goods,66.41
+2026,Jan-Jun 2026,SAU,Saudi Arabia,livestock,Livestock,241806.82
+2026,Jan-Jun 2026,SAU,Saudi Arabia,gold,Gold,10920.65
+2026,Jan-Jun 2026,SAU,Saudi Arabia,sesame,Sesame,8672.4
+2026,Jan-Jun 2026,SAU,Saudi Arabia,melon_seeds,Melon seeds,6873.93
+2026,Jan-Jun 2026,SAU,Saudi Arabia,fodder,Fodder,5994.16
+2026,Jan-Jun 2026,SAU,Saudi Arabia,other_agricultural,Other agricultural,2352.05
+2026,Jan-Jun 2026,SAU,Saudi Arabia,manufactured_goods,Manufactured goods,1163.99
+2026,Jan-Jun 2026,SAU,Saudi Arabia,gum_arabic,Gum arabic,261.89
+2026,Jan-Jun 2026,SAU,Saudi Arabia,other,Other,82.73
+2026,Jan-Jun 2026,SAU,Saudi Arabia,groundnuts,Groundnuts,47.88
+2026,Jan-Jun 2026,SAU,Saudi Arabia,meat,Meat,43.76
+2026,Jan-Jun 2026,SAU,Saudi Arabia,chickpea,Chickpea,1.72
+2026,Jan-Jun 2026,OMN,Oman,gold,Gold,168165.88
+2026,Jan-Jun 2026,OMN,Oman,sesame,Sesame,2650.53
+2026,Jan-Jun 2026,OMN,Oman,fodder,Fodder,911.76
+2026,Jan-Jun 2026,OMN,Oman,other_agricultural,Other agricultural,81.91
+2026,Jan-Jun 2026,OMN,Oman,melon_seeds,Melon seeds,67.57
+2026,Jan-Jun 2026,OMN,Oman,other,Other,35.85
+2026,Jan-Jun 2026,IND,India,other_agricultural,Other agricultural,49018.91
+2026,Jan-Jun 2026,IND,India,melon_seeds,Melon seeds,19868.83
+2026,Jan-Jun 2026,IND,India,cotton,Cotton,16412.32
+2026,Jan-Jun 2026,IND,India,sesame,Sesame,8248.34
+2026,Jan-Jun 2026,IND,India,minerals,Other minerals,4727.38
+2026,Jan-Jun 2026,IND,India,gum_arabic,Gum arabic,3201.05
+2026,Jan-Jun 2026,IND,India,other,Other,0.05
+2026,Jan-Jun 2026,ETH,Ethiopia,gold,Gold,34168.94
+2026,Jan-Jun 2026,ETH,Ethiopia,other,Other,1731.8
+2026,Jan-Jun 2026,ETH,Ethiopia,hides_skins,Hides and skins,335.24
+2026,Jan-Jun 2026,ETH,Ethiopia,other_agricultural,Other agricultural,46.97
+2026,Jan-Jun 2026,QAT,Qatar,gold,Gold,20848.48
+2026,Jan-Jun 2026,QAT,Qatar,livestock,Livestock,7915.25
+2026,Jan-Jun 2026,QAT,Qatar,fodder,Fodder,1115.37
+2026,Jan-Jun 2026,QAT,Qatar,other_agricultural,Other agricultural,389.61
+2026,Jan-Jun 2026,QAT,Qatar,sesame,Sesame,61.31
+2026,Jan-Jun 2026,QAT,Qatar,manufactured_goods,Manufactured goods,58.87
+2026,Jan-Jun 2026,QAT,Qatar,gum_arabic,Gum arabic,27.63
+2026,Jan-Jun 2026,QAT,Qatar,melon_seeds,Melon seeds,5.71
+2026,Jan-Jun 2026,QAT,Qatar,groundnuts,Groundnuts,4.07
+2026,Jan-Jun 2026,QAT,Qatar,other,Other,3.64
+2026,Jan-Jun 2026,QAT,Qatar,chickpea,Chickpea,1.71
+2026,Jan-Jun 2026,PAK,Pakistan,cotton,Cotton,19160.29
+2026,Jan-Jun 2026,PAK,Pakistan,hides_skins,Hides and skins,13.47
+2026,Jan-Jun 2026,FRA,France,gum_arabic,Gum arabic,18279.76
+2026,Jan-Jun 2026,FRA,France,other_agricultural,Other agricultural,43.75
+2026,Jan-Jun 2026,FRA,France,other,Other,0.65
+2026,Jan-Jun 2026,JOR,Jordan,sesame,Sesame,14469.93
+2026,Jan-Jun 2026,JOR,Jordan,melon_seeds,Melon seeds,1317.41
+2026,Jan-Jun 2026,JOR,Jordan,other_agricultural,Other agricultural,14.29
+2026,Jan-Jun 2026,JOR,Jordan,other,Other,0.76
+2026,Jan-Jun 2026,TUR,Türkiye,sesame,Sesame,13094.83
+2026,Jan-Jun 2026,TUR,Türkiye,cotton,Cotton,4194.68
+2026,Jan-Jun 2026,TUR,Türkiye,melon_seeds,Melon seeds,1821.08
+2026,Jan-Jun 2026,TUR,Türkiye,gum_arabic,Gum arabic,1550.37
+2026,Jan-Jun 2026,TUR,Türkiye,hides_skins,Hides and skins,128.65
+2026,Jan-Jun 2026,TUR,Türkiye,other_agricultural,Other agricultural,23.34
+2026,Jan-Jun 2026,CHN,People's Republic of China,sesame,Sesame,9330.16
+2026,Jan-Jun 2026,CHN,People's Republic of China,cotton,Cotton,4435.76
+2026,Jan-Jun 2026,CHN,People's Republic of China,gum_arabic,Gum arabic,457.72
+2026,Jan-Jun 2026,CHN,People's Republic of China,other,Other,1.97
+2026,Jan-Jun 2026,CHN,People's Republic of China,minerals,Other minerals,0.21
+2026,Jan-Jun 2026,SYR,Syrian Arab Republic,sesame,Sesame,8697.92
+2026,Jan-Jun 2026,SYR,Syrian Arab Republic,melon_seeds,Melon seeds,3448.45
+2026,Jan-Jun 2026,ARE,United Arab Emirates,fodder,Fodder,7900.61
+2026,Jan-Jun 2026,ARE,United Arab Emirates,melon_seeds,Melon seeds,2610.85
+2026,Jan-Jun 2026,ARE,United Arab Emirates,sesame,Sesame,2177.89
+2026,Jan-Jun 2026,ARE,United Arab Emirates,other_agricultural,Other agricultural,2104.16
+2026,Jan-Jun 2026,ARE,United Arab Emirates,cotton,Cotton,1091.51
+2026,Jan-Jun 2026,ARE,United Arab Emirates,gum_arabic,Gum arabic,754.75
+2026,Jan-Jun 2026,ARE,United Arab Emirates,meat,Meat,507.16
+2026,Jan-Jun 2026,ARE,United Arab Emirates,manufactured_goods,Manufactured goods,124.92
+2026,Jan-Jun 2026,ARE,United Arab Emirates,other,Other,11.0
+2026,Jan-Jun 2026,ARE,United Arab Emirates,groundnuts,Groundnuts,1.21
+2026,Jan-Jun 2026,LBN,Lebanon,sesame,Sesame,6620.43
+2026,Jan-Jun 2026,LBN,Lebanon,melon_seeds,Melon seeds,634.09
+2026,Jan-Jun 2026,GBR,United Kingdom,gum_arabic,Gum arabic,2776.53
+2026,Jan-Jun 2026,GBR,United Kingdom,other_agricultural,Other agricultural,129.79
+2026,Jan-Jun 2026,GBR,United Kingdom,livestock,Livestock,10.21
+2026,Jan-Jun 2026,GBR,United Kingdom,manufactured_goods,Manufactured goods,5.06
+2026,Jan-Jun 2026,GBR,United Kingdom,other,Other,3.67
+2026,Jan-Jun 2026,GBR,United Kingdom,groundnuts,Groundnuts,1.04
+2026,Jan-Jun 2026,TUN,Tunisia,sesame,Sesame,2673.1
+2026,Jan-Jun 2026,USA,United States of America,gum_arabic,Gum arabic,2593.85
+2026,Jan-Jun 2026,USA,United States of America,manufactured_goods,Manufactured goods,1.08
+2026,Jan-Jun 2026,YEM,Yemen,melon_seeds,Melon seeds,2254.06
+2026,Jan-Jun 2026,YEM,Yemen,sesame,Sesame,619.27
+2026,Jan-Jun 2026,ITA,Italy,other,Other,2160.1
+2026,Jan-Jun 2026,ITA,Italy,gum_arabic,Gum arabic,689.59
+2026,Jan-Jun 2026,ITA,Italy,cotton,Cotton,243.56
+2026,Jan-Jun 2026,ITA,Italy,hides_skins,Hides and skins,42.79
+2026,Jan-Jun 2026,DEU,Germany,gum_arabic,Gum arabic,1342.05
+2026,Jan-Jun 2026,DEU,Germany,other_agricultural,Other agricultural,263.03
+2026,Jan-Jun 2026,NGA,Nigeria,hides_skins,Hides and skins,1255.6
+2026,Jan-Jun 2026,NGA,Nigeria,other_agricultural,Other agricultural,19.05
+2026,Jan-Jun 2026,THA,Thailand,gum_arabic,Gum arabic,975.75
+2026,Jan-Jun 2026,DZA,Algeria,sesame,Sesame,954.99
+2026,Jan-Jun 2026,DZA,Algeria,melon_seeds,Melon seeds,139.07
+2026,Jan-Jun 2026,DZA,Algeria,gum_arabic,Gum arabic,62.86
+2026,Jan-Jun 2026,GRC,Greece,sesame,Sesame,856.88
+2026,Jan-Jun 2026,GRC,Greece,gum_arabic,Gum arabic,12.38
+2026,Jan-Jun 2026,JPN,Japan,gum_arabic,Gum arabic,637.21
+2026,Jan-Jun 2026,JPN,Japan,other_agricultural,Other agricultural,153.34
+2026,Jan-Jun 2026,BDI,Burundi,minerals,Other minerals,486.27
+2026,Jan-Jun 2026,IRQ,Iraq,sesame,Sesame,461.95
+2026,Jan-Jun 2026,IRQ,Iraq,other_agricultural,Other agricultural,106.89
+2026,Jan-Jun 2026,KWT,Kuwait,sesame,Sesame,360.04
+2026,Jan-Jun 2026,KWT,Kuwait,fodder,Fodder,33.58
+2026,Jan-Jun 2026,KWT,Kuwait,other_agricultural,Other agricultural,7.71
+2026,Jan-Jun 2026,BRA,Brazil,gum_arabic,Gum arabic,275.75
+2026,Jan-Jun 2026,NLD,Netherlands,gum_arabic,Gum arabic,161.9
+2026,Jan-Jun 2026,SYC,Seychelles,sesame,Sesame,123.81
+2026,Jan-Jun 2026,MYS,Malaysia,gum_arabic,Gum arabic,118.9
+2026,Jan-Jun 2026,MYS,Malaysia,melon_seeds,Melon seeds,48.12
+2026,Jan-Jun 2026,TWN,"Taiwan, Province of China",sesame,Sesame,115.21
+2026,Jan-Jun 2026,TWN,"Taiwan, Province of China",gum_arabic,Gum arabic,13.71
+2026,Jan-Jun 2026,KOR,South Korea,minerals,Other minerals,114.29
+2026,Jan-Jun 2026,KOR,South Korea,gum_arabic,Gum arabic,60.95
+2026,Jan-Jun 2026,BHR,Bahrain,fodder,Fodder,109.52
+2026,Jan-Jun 2026,IDN,Indonesia,gum_arabic,Gum arabic,67.31
+2026,Jan-Jun 2026,SGP,Singapore,sesame,Sesame,57.0
+2026,Jan-Jun 2026,SGP,Singapore,other,Other,0.19
+2026,Jan-Jun 2026,CAN,Canada,other_agricultural,Other agricultural,20.27
+2026,Jan-Jun 2026,CAN,Canada,manufactured_goods,Manufactured goods,0.33
+2026,Jan-Jun 2026,LBY,Libya,other_agricultural,Other agricultural,18.67
+2026,Jan-Jun 2026,POL,Poland,other_agricultural,Other agricultural,12.63
+2026,Jan-Jun 2026,AUS,Australia,manufactured_goods,Manufactured goods,6.82
+2026,Jan-Jun 2026,AUS,Australia,other_agricultural,Other agricultural,5.09
+2026,Jan-Jun 2026,AUS,Australia,melon_seeds,Melon seeds,4.76
+2026,Jan-Jun 2026,AUS,Australia,gum_arabic,Gum arabic,0.95
+2026,Jan-Jun 2026,BGD,Bangladesh,other,Other,0.68

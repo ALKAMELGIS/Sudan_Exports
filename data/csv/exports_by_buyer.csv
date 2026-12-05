@@ -1,0 +1,1358 @@
+year,period,buyer_iso3,buyer,value_usd_thousand,source_pdf
+2003,Jan-Dec,CHN,People's Republic of China,1761865.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,JPN,Japan,167711.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,SAU,Saudi Arabia,114811.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,ARE,United Arab Emirates,83044.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,GBR,United Kingdom,66419.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,EGY,Egypt,48249.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,IND,India,33166.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,LBN,Lebanon,23593.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,DEU,Germany,18739.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,KOR,South Korea,18340.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,BGD,Bangladesh,17340.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,SGP,Singapore,16681.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,THA,Thailand,16365.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,CHE,Switzerland,15734.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,SYR,Syrian Arab Republic,12072.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,FRA,France,12024.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,IDN,Indonesia,11989.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,ITA,Italy,11300.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,PAK,Pakistan,11145.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,MEX,Mexico,7916.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,JOR,Jordan,7631.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,BEL,Belgium,6015.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,TUR,Türkiye,5598.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,FIN,Finland,4893.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,NLD,Netherlands,4730.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,MLT,Malta,4558.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,ERI,Eritrea,4473.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,TUN,Tunisia,3971.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,YEM,Yemen,3723.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,LBY,Libya,3571.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,USA,United States of America,2673.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,KEN,Kenya,1906.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,SWE,Sweden,1882.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,QAT,Qatar,1313.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,GRC,Greece,1146.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,ETH,Ethiopia,1081.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,POL,Poland,1031.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,ESP,Spain,923.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,HKG,Hong Kong,892.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,TWN,"Taiwan, Province of China",888.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,KWT,Kuwait,868.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,PRT,Portugal,539.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,DZA,Algeria,399.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,OMN,Oman,247.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,UKR,Ukraine,143.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,RUS,Russian Federation,133.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,DNK,Denmark,118.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,BGR,Bulgaria,118.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,CYP,Cyprus,110.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,CAN,Canada,61.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,IRQ,Iraq,60.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,NGA,Nigeria,28.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,MDG,Madagascar,25.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,AUT,Austria,24.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2003,Jan-Dec,ROU,Romania,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_03.pdf
+2004,Jan-Dec,CHN,People's Republic of China,2527029.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,JPN,Japan,402238.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,SAU,Saudi Arabia,164198.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,EGY,Egypt,108503.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,ARE,United Arab Emirates,90157.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,GBR,United Kingdom,56061.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,IDN,Indonesia,50638.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,SGP,Singapore,49690.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,DEU,Germany,34321.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,IND,India,27904.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,LBN,Lebanon,24980.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,FRA,France,23847.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,KOR,South Korea,23535.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,SYR,Syrian Arab Republic,15841.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,MEX,Mexico,15319.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,BGD,Bangladesh,14408.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,ITA,Italy,14261.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,CAN,Canada,12795.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,NGA,Nigeria,12068.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,TUR,Türkiye,10543.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,THA,Thailand,10128.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,JOR,Jordan,9558.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,BEL,Belgium,8916.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,GRC,Greece,8492.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,TUN,Tunisia,7592.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,NLD,Netherlands,7317.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,PAK,Pakistan,7301.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,YEM,Yemen,3452.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,LBY,Libya,3186.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,USA,United States of America,2852.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,SWE,Sweden,2480.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,KEN,Kenya,2173.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,ESP,Spain,2135.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,ERI,Eritrea,2031.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,POL,Poland,1828.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,ETH,Ethiopia,1575.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,BGR,Bulgaria,1406.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,DZA,Algeria,1159.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,TWN,"Taiwan, Province of China",975.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,HKG,Hong Kong,920.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,PRT,Portugal,893.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,KWT,Kuwait,735.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,FIN,Finland,602.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,QAT,Qatar,602.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,ROU,Romania,564.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,DNK,Denmark,315.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,CYP,Cyprus,189.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,RUS,Russian Federation,125.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,MYS,Malaysia,104.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,SWZ,Eswatini,31.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,MDG,Madagascar,21.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,AUS,Australia,20.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,UKR,Ukraine,18.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,OMN,Oman,18.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2004,Jan-Dec,BHR,Bahrain,1.0,https://cbos.gov.sd/sites/default/files/Digest_q4_04_0.pdf
+2005,Jan-Dec,CHN,People's Republic of China,3427102.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,JPN,Japan,577528.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,SAU,Saudi Arabia,136425.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,ARE,United Arab Emirates,90037.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,EGY,Egypt,78692.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,CAN,Canada,63030.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,ETH,Ethiopia,55128.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,LBN,Lebanon,42534.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,IDN,Indonesia,40077.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,IND,India,30771.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,DEU,Germany,27282.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,FRA,France,26097.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,GBR,United Kingdom,21786.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,BGD,Bangladesh,19686.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,ITA,Italy,19129.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,PAK,Pakistan,18078.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,MEX,Mexico,13113.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,SYR,Syrian Arab Republic,12690.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,USA,United States of America,12354.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,PRT,Portugal,11724.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,YEM,Yemen,10846.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,TUR,Türkiye,8049.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,KOR,South Korea,7926.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,TUN,Tunisia,6021.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,SGP,Singapore,5833.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,SWE,Sweden,5817.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,THA,Thailand,5673.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,NLD,Netherlands,5484.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,BEL,Belgium,5163.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,JOR,Jordan,3115.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,ERI,Eritrea,2502.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,KEN,Kenya,2215.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,POL,Poland,2077.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,IRL,Ireland,1914.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,TWN,"Taiwan, Province of China",1748.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,GRC,Greece,1686.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,LBY,Libya,1616.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,KWT,Kuwait,1556.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,HKG,Hong Kong,1423.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,ESP,Spain,1384.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,FIN,Finland,1123.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,DZA,Algeria,732.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,ROU,Romania,640.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,RUS,Russian Federation,624.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,QAT,Qatar,398.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,DNK,Denmark,244.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,BGR,Bulgaria,69.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,MAR,Morocco,57.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,CHE,Switzerland,23.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,MDG,Madagascar,11.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,NGA,Nigeria,11.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,CYP,Cyprus,8.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2005,Jan-Dec,HUN,Hungary,7.0,https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf
+2006,Jan-Dec,CHN,People's Republic of China,4243978.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,JPN,Japan,522577.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,ARE,United Arab Emirates,227430.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,SAU,Saudi Arabia,126376.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,EGY,Egypt,96819.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,CAN,Canada,63173.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,ETH,Ethiopia,50307.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,YEM,Yemen,44213.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,IND,India,22495.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,GBR,United Kingdom,18990.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,SYR,Syrian Arab Republic,18012.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,LBN,Lebanon,17276.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,CHE,Switzerland,16521.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,SGP,Singapore,15955.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,NLD,Netherlands,13992.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,BGD,Bangladesh,13671.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,DEU,Germany,13230.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,MEX,Mexico,10605.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,ITA,Italy,9846.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,PAK,Pakistan,8805.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,TUN,Tunisia,7615.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,FRA,France,7141.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,KOR,South Korea,6194.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,GRC,Greece,5930.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,LBY,Libya,5384.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,TUR,Türkiye,4939.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,USA,United States of America,4903.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,SWE,Sweden,3998.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,JOR,Jordan,3401.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,BEL,Belgium,2705.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,IDN,Indonesia,2386.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,ERI,Eritrea,1928.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,THA,Thailand,1921.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,KWT,Kuwait,1833.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,FIN,Finland,1556.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,TWN,"Taiwan, Province of China",1360.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,POL,Poland,1098.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,KEN,Kenya,1049.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,DZA,Algeria,876.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,DNK,Denmark,655.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,ESP,Spain,477.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,RUS,Russian Federation,368.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,QAT,Qatar,261.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,BGR,Bulgaria,244.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,HKG,Hong Kong,240.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,IRL,Ireland,237.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,PRT,Portugal,178.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,MAR,Morocco,51.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,CYP,Cyprus,29.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,MDG,Madagascar,24.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,AUT,Austria,13.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,IRQ,Iraq,7.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,UKR,Ukraine,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,OMN,Oman,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,CZE,Czech Republic,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,SWZ,Eswatini,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2006,Jan-Dec,MYS,Malaysia,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_06_0.pdf
+2007,Jan-Dec,CHN,People's Republic of China,7276884.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,JPN,Japan,756415.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,ARE,United Arab Emirates,224949.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,SAU,Saudi Arabia,98061.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,NLD,Netherlands,96108.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,CAN,Canada,60268.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,EGY,Egypt,54440.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,KOR,South Korea,49563.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,PAK,Pakistan,42314.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,GBR,United Kingdom,29398.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,ETH,Ethiopia,28508.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,ITA,Italy,22366.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,LBN,Lebanon,17217.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,IND,India,16437.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,BGD,Bangladesh,13064.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,FRA,France,12702.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,DEU,Germany,11461.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,SYR,Syrian Arab Republic,10655.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,USA,United States of America,9401.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,MEX,Mexico,8510.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,TUN,Tunisia,7475.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,SWE,Sweden,3516.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,JOR,Jordan,3394.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,LBY,Libya,2924.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,TUR,Türkiye,2778.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,BEL,Belgium,2701.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,YEM,Yemen,1953.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,IDN,Indonesia,1583.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,GRC,Greece,1294.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,TWN,"Taiwan, Province of China",1219.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,POL,Poland,1190.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,RUS,Russian Federation,1064.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,KWT,Kuwait,1005.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,ERI,Eritrea,895.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,FIN,Finland,862.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,ESP,Spain,703.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,IRL,Ireland,592.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,MAR,Morocco,532.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,DZA,Algeria,396.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,THA,Thailand,379.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,DNK,Denmark,348.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,PRT,Portugal,265.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,CYP,Cyprus,195.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,HKG,Hong Kong,149.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,QAT,Qatar,133.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,BGR,Bulgaria,111.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,UKR,Ukraine,108.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,CHE,Switzerland,101.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,CZE,Czech Republic,41.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,SGP,Singapore,30.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,OMN,Oman,30.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,MDG,Madagascar,28.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2007,Jan-Dec,KEN,Kenya,1.0,https://cbos.gov.sd/sites/default/files/Digest_q4_07_0.pdf
+2008,Jan-Dec,CHN,People's Republic of China,8755239.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,JPN,Japan,1126639.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,ARE,United Arab Emirates,476357.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,IDN,Indonesia,215208.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,IND,India,182978.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,MYS,Malaysia,106304.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,SAU,Saudi Arabia,104391.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,DEU,Germany,100276.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,KOR,South Korea,91737.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,CAN,Canada,79692.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,YEM,Yemen,66104.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,NLD,Netherlands,61695.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,EGY,Egypt,60236.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,SGP,Singapore,28711.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,FRA,France,19653.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,CHE,Switzerland,19318.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,SYR,Syrian Arab Republic,15422.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,LBN,Lebanon,15188.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,PRT,Portugal,14027.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,ITA,Italy,13320.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,BGD,Bangladesh,12048.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,TUN,Tunisia,11576.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,MEX,Mexico,10184.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,PAK,Pakistan,9320.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,GRC,Greece,7890.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,GBR,United Kingdom,7815.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,JOR,Jordan,4864.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,TUR,Türkiye,3511.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,RUS,Russian Federation,3107.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,BEL,Belgium,2284.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,KEN,Kenya,2151.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,USA,United States of America,2042.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,KWT,Kuwait,1932.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,ESP,Spain,1670.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,TWN,"Taiwan, Province of China",1468.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,SWE,Sweden,1425.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,ERI,Eritrea,1298.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,ETH,Ethiopia,1142.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,THA,Thailand,1130.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,DNK,Denmark,849.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,FIN,Finland,837.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,LBY,Libya,519.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,POL,Poland,419.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,QAT,Qatar,382.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,MAR,Morocco,237.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,HKG,Hong Kong,153.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,OMN,Oman,146.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,IRQ,Iraq,131.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,ROU,Romania,82.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,MDG,Madagascar,28.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,BHR,Bahrain,28.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,AUS,Australia,23.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,IRL,Ireland,11.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,NOR,Norway,8.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,BGR,Bulgaria,7.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,BRA,Brazil,7.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,UKR,Ukraine,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,MWI,Malawi,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2008,Jan-Dec,SOM,Somalia,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_08_0.pdf
+2009,Jan-Dec,CHN,People's Republic of China,5935694.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,ARE,United Arab Emirates,477874.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,JPN,Japan,213845.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,SAU,Saudi Arabia,198022.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,IND,India,194784.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,IDN,Indonesia,144420.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,SGP,Singapore,95375.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,CAN,Canada,85746.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,ETH,Ethiopia,68126.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,EGY,Egypt,54795.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,IRQ,Iraq,48833.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,MYS,Malaysia,40610.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,FRA,France,29762.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,GBR,United Kingdom,24365.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,YEM,Yemen,22771.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,ERI,Eritrea,22386.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,SYR,Syrian Arab Republic,17942.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,JOR,Jordan,14957.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,LBN,Lebanon,12318.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,KOR,South Korea,10430.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,TUN,Tunisia,9953.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,BRA,Brazil,9025.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,USA,United States of America,8061.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,PAK,Pakistan,6234.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,TUR,Türkiye,5694.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,BGD,Bangladesh,5153.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,ITA,Italy,4291.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,GRC,Greece,3761.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,DJI,Djibouti,3725.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,NLD,Netherlands,3418.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,MEX,Mexico,3314.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,LBY,Libya,1987.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,KEN,Kenya,1671.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,SWE,Sweden,1377.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,THA,Thailand,1375.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,KWT,Kuwait,1130.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,ESP,Spain,1041.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,BEL,Belgium,906.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,DZA,Algeria,809.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,QAT,Qatar,681.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,POL,Poland,560.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,FIN,Finland,376.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,NGA,Nigeria,237.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,PRT,Portugal,225.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,TWN,"Taiwan, Province of China",212.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,OMN,Oman,182.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,HKG,Hong Kong,153.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,AUT,Austria,136.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,MAR,Morocco,60.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,SWZ,Eswatini,54.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,DNK,Denmark,47.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,MDG,Madagascar,40.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,UKR,Ukraine,34.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,NOR,Norway,33.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,BGR,Bulgaria,32.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,AUS,Australia,15.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,UGA,Uganda,15.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,BHR,Bahrain,7.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2009,Jan-Dec,AGO,Angola,1.0,https://cbos.gov.sd/sites/default/files/Digest_q4_09_2.pdf
+2010,Jan-Dec,CHN,People's Republic of China,8303671.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,ARE,United Arab Emirates,1319804.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,JPN,Japan,493680.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,SGP,Singapore,191074.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,SAU,Saudi Arabia,160884.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,ETH,Ethiopia,158375.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,IND,India,141450.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,MYS,Malaysia,101288.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,ERI,Eritrea,77555.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,CAN,Canada,59994.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,JOR,Jordan,52440.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,IDN,Indonesia,43569.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,EGY,Egypt,43265.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,FRA,France,33525.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,GBR,United Kingdom,32030.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,NLD,Netherlands,25954.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,LBN,Lebanon,15306.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,SYR,Syrian Arab Republic,13855.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,BGD,Bangladesh,11813.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,DEU,Germany,11135.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,TUN,Tunisia,10752.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,PAK,Pakistan,6131.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,GRC,Greece,5245.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,USA,United States of America,4927.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,TUR,Türkiye,4297.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,MEX,Mexico,3789.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,LBY,Libya,2847.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,SWE,Sweden,2286.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,ITA,Italy,2191.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,KOR,South Korea,1998.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,THA,Thailand,1049.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,KWT,Kuwait,984.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,BEL,Belgium,743.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,ESP,Spain,731.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,DNK,Denmark,477.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,FIN,Finland,443.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,QAT,Qatar,416.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,IRQ,Iraq,389.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,POL,Poland,375.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,DZA,Algeria,349.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,HKG,Hong Kong,199.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,NGA,Nigeria,163.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,OMN,Oman,163.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,TWN,"Taiwan, Province of China",153.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,KEN,Kenya,116.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,PRT,Portugal,65.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,SWZ,Eswatini,65.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,BRA,Brazil,24.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,YEM,Yemen,14.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,BHR,Bahrain,8.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,UGA,Uganda,7.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,NOR,Norway,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2010,Jan-Dec,UKR,Ukraine,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_10.pdf
+2011,Jan-Dec,CHN,People's Republic of China,6320141.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,ARE,United Arab Emirates,1499022.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,JPN,Japan,314701.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,ETH,Ethiopia,281277.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,SAU,Saudi Arabia,240031.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,ITA,Italy,155843.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,SGP,Singapore,91297.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,IDN,Indonesia,56889.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,EGY,Egypt,54132.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,FRA,France,32537.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,IND,India,30837.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,CAN,Canada,28566.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,JOR,Jordan,23644.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,ERI,Eritrea,19887.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,SYR,Syrian Arab Republic,19640.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,DEU,Germany,13521.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,LBN,Lebanon,9452.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,MEX,Mexico,8254.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,TUN,Tunisia,8170.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,TUR,Türkiye,7112.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,GBR,United Kingdom,6729.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,GRC,Greece,5971.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,USA,United States of America,5262.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,KEN,Kenya,3253.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,BEL,Belgium,1836.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,QAT,Qatar,1771.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,PAK,Pakistan,1712.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,KWT,Kuwait,1634.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,DZA,Algeria,1009.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,KOR,South Korea,995.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,LBY,Libya,924.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,BGD,Bangladesh,871.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,SWE,Sweden,858.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,ROU,Romania,756.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,UGA,Uganda,651.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,NOR,Norway,535.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,THA,Thailand,356.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,ESP,Spain,354.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,FIN,Finland,349.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,OMN,Oman,288.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,BHR,Bahrain,256.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,TWN,"Taiwan, Province of China",236.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,NGA,Nigeria,234.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,IRQ,Iraq,176.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,POL,Poland,106.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,HKG,Hong Kong,88.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,NLD,Netherlands,69.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,SWZ,Eswatini,48.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,PRT,Portugal,45.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,UKR,Ukraine,39.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,YEM,Yemen,33.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,BRA,Brazil,16.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,AUS,Australia,12.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,MDG,Madagascar,10.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,MYS,Malaysia,9.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2011,Jan-Dec,IRL,Ireland,3.0,https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf
+2012,Jan-Dec,ARE,United Arab Emirates,2127191.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,SAU,Saudi Arabia,308996.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,ETH,Ethiopia,178580.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,EGY,Egypt,133216.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,CAN,Canada,93790.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,ERI,Eritrea,57845.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,CHN,People's Republic of China,53761.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,FRA,France,30228.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,LBN,Lebanon,29006.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,JOR,Jordan,24214.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,IND,India,23960.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,POL,Poland,18661.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,SYR,Syrian Arab Republic,16052.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,GBR,United Kingdom,15208.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,KEN,Kenya,9761.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,DEU,Germany,7175.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,GRC,Greece,6696.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,ITA,Italy,6648.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,ESP,Spain,6089.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,TUR,Türkiye,5108.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,USA,United States of America,4819.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,JPN,Japan,4587.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,QAT,Qatar,4499.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,SGP,Singapore,3818.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,KWT,Kuwait,3141.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,BGD,Bangladesh,2602.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,MEX,Mexico,2327.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,SWE,Sweden,1678.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,PAK,Pakistan,1607.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,YEM,Yemen,1561.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,CHE,Switzerland,1186.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,TWN,"Taiwan, Province of China",1166.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,NLD,Netherlands,1024.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,TUN,Tunisia,1005.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,OMN,Oman,778.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,BHR,Bahrain,745.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,BEL,Belgium,552.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,NGA,Nigeria,496.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,SWZ,Eswatini,414.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,UGA,Uganda,398.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,LBY,Libya,378.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,PRT,Portugal,308.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,SSD,South Sudan,284.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,THA,Thailand,161.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,IDN,Indonesia,156.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,MYS,Malaysia,141.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,RUS,Russian Federation,88.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,NAM,Namibia,86.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,AUS,Australia,76.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,HKG,Hong Kong,64.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,IRQ,Iraq,57.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,UKR,Ukraine,55.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,KOR,South Korea,12.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,BRA,Brazil,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,DNK,Denmark,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,AUT,Austria,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2012,Jan-Dec,DJI,Djibouti,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_2012_0.pdf
+2013,Jan-Dec,CHN,People's Republic of China,4018039.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,ARE,United Arab Emirates,1100305.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,SAU,Saudi Arabia,443912.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,CAN,Canada,122804.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,EGY,Egypt,96366.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,FRA,France,53486.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,ETH,Ethiopia,51323.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,IND,India,49810.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,ERI,Eritrea,46902.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,YEM,Yemen,29982.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,JOR,Jordan,29193.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,LBN,Lebanon,27309.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,KEN,Kenya,20383.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,NLD,Netherlands,19993.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,TUR,Türkiye,18360.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,GBR,United Kingdom,17796.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,POL,Poland,13298.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,PRT,Portugal,11594.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,FIN,Finland,11355.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,ITA,Italy,11302.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,DEU,Germany,11282.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,TUN,Tunisia,11254.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,SYR,Syrian Arab Republic,8450.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,USA,United States of America,8270.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,ESP,Spain,7846.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,KOR,South Korea,6395.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,JPN,Japan,6293.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,GRC,Greece,6230.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,SGP,Singapore,5401.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,QAT,Qatar,5275.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,MEX,Mexico,4685.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,PAK,Pakistan,4400.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,BGD,Bangladesh,4083.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,TWN,"Taiwan, Province of China",2703.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,NGA,Nigeria,1926.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,IDN,Indonesia,1877.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,KWT,Kuwait,1831.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,BEL,Belgium,1542.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,UGA,Uganda,1305.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,OMN,Oman,1298.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,DZA,Algeria,1235.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,SWE,Sweden,990.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,LBY,Libya,971.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,MYS,Malaysia,608.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,THA,Thailand,503.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,BHR,Bahrain,430.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,DJI,Djibouti,428.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,IRL,Ireland,341.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,SSD,South Sudan,327.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,IRQ,Iraq,122.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,DNK,Denmark,94.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,BGR,Bulgaria,88.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,BRA,Brazil,71.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,CYP,Cyprus,31.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,HKG,Hong Kong,26.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,MDG,Madagascar,12.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,MWI,Malawi,8.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,AUS,Australia,5.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,CHE,Switzerland,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,AUT,Austria,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,MAR,Morocco,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2013,Jan-Dec,SYC,Seychelles,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_2013_0_0.pdf
+2014,Jan-Dec,CHN,People's Republic of China,1314774.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,ARE,United Arab Emirates,1312024.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SAU,Saudi Arabia,635259.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,EGY,Egypt,212494.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,ETH,Ethiopia,115774.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,CAN,Canada,63115.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SYR,Syrian Arab Republic,60264.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,IND,India,44330.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,FRA,France,39931.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,JOR,Jordan,32127.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,LBN,Lebanon,29325.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,TUR,Türkiye,21211.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,ERI,Eritrea,19261.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,GRC,Greece,17033.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,TUN,Tunisia,16852.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,KWT,Kuwait,16639.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,DEU,Germany,13255.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,GBR,United Kingdom,11239.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,USA,United States of America,11127.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,ITA,Italy,10631.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,QAT,Qatar,10311.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,ROU,Romania,9470.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,BEL,Belgium,9382.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,POL,Poland,9109.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,YEM,Yemen,9097.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SWZ,Eswatini,8817.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,NLD,Netherlands,5600.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,LBY,Libya,5067.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,MEX,Mexico,4677.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,JPN,Japan,3995.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,NGA,Nigeria,3705.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,UGA,Uganda,3024.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SGP,Singapore,2771.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,OMN,Oman,2576.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,DZA,Algeria,1853.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,BGD,Bangladesh,1831.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,PAK,Pakistan,1777.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,ESP,Spain,1611.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,AUS,Australia,1170.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,BHR,Bahrain,1161.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,KEN,Kenya,989.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,PRT,Portugal,838.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SWE,Sweden,554.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,CHE,Switzerland,477.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,THA,Thailand,457.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SSD,South Sudan,452.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,IDN,Indonesia,438.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,TWN,"Taiwan, Province of China",406.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,IRL,Ireland,347.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,IRQ,Iraq,289.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,FIN,Finland,204.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,BRA,Brazil,155.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,MYS,Malaysia,80.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,KOR,South Korea,64.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,SYC,Seychelles,61.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,MWI,Malawi,59.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,RWA,Rwanda,47.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,MUS,Mauritius,45.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,HUN,Hungary,10.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,MDG,Madagascar,10.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,HKG,Hong Kong,9.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,MAR,Morocco,5.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2014,Jan-Dec,DJI,Djibouti,2.0,https://cbos.gov.sd/sites/default/files/digest_q4_14_0.pdf
+2015,Jan-Dec,ARE,United Arab Emirates,740292.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,CHN,People's Republic of China,739519.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SAU,Saudi Arabia,657620.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,EGY,Egypt,304366.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,ETH,Ethiopia,86711.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,FRA,France,45664.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,IND,India,37355.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,LBN,Lebanon,36877.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,TUR,Türkiye,35037.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,JOR,Jordan,29003.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,CAN,Canada,28132.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,QAT,Qatar,21870.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,ERI,Eritrea,21426.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,GRC,Greece,15783.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,TUN,Tunisia,12977.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,DEU,Germany,11217.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SYR,Syrian Arab Republic,10821.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,NLD,Netherlands,8349.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,PRT,Portugal,8243.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,ROU,Romania,7542.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,GBR,United Kingdom,7463.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,KWT,Kuwait,6703.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,ITA,Italy,5761.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,MAR,Morocco,5091.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,IDN,Indonesia,4894.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,DZA,Algeria,3504.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,MEX,Mexico,3477.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,YEM,Yemen,2934.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,USA,United States of America,2799.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,JPN,Japan,2330.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,NGA,Nigeria,2256.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,HKG,Hong Kong,1875.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,POL,Poland,1715.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,KOR,South Korea,1468.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SGP,Singapore,1401.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,BEL,Belgium,1312.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,KEN,Kenya,1185.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,THA,Thailand,1064.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SSD,South Sudan,656.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,AUS,Australia,577.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,PAK,Pakistan,568.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,BHR,Bahrain,523.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,LBY,Libya,471.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,BDI,Burundi,423.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,OMN,Oman,413.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,BRA,Brazil,399.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,CHE,Switzerland,383.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,ESP,Spain,349.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,TWN,"Taiwan, Province of China",345.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SWZ,Eswatini,329.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,MYS,Malaysia,256.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,IRL,Ireland,189.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,UKR,Ukraine,168.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,IRQ,Iraq,164.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,RWA,Rwanda,156.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,UGA,Uganda,142.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,RUS,Russian Federation,132.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,DJI,Djibouti,102.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,BGR,Bulgaria,75.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SOM,Somalia,50.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,SWE,Sweden,26.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,NAM,Namibia,15.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,NOR,Norway,4.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2015,Jan-Dec,FIN,Finland,1.0,https://cbos.gov.sd/sites/default/files/digest_q4_2015_0.pdf
+2016,Jan-Dec,ARE,United Arab Emirates,1115686.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SAU,Saudi Arabia,506469.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,CHN,People's Republic of China,459390.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,EGY,Egypt,411855.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,IND,India,88404.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,ETH,Ethiopia,71771.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,FRA,France,46155.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,TUR,Türkiye,46133.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,JOR,Jordan,29716.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,LBN,Lebanon,24315.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,ERI,Eritrea,20773.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,NLD,Netherlands,17802.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,ITA,Italy,16859.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,POL,Poland,16613.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,QAT,Qatar,15273.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,DEU,Germany,14149.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SYR,Syrian Arab Republic,13097.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,PAK,Pakistan,11902.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,GBR,United Kingdom,10911.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,YEM,Yemen,10211.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,GRC,Greece,10166.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,USA,United States of America,9803.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,TUN,Tunisia,8680.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,DNK,Denmark,7159.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SGP,Singapore,6543.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,MAR,Morocco,5360.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,KWT,Kuwait,5151.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,ROU,Romania,4742.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,MEX,Mexico,4514.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,IDN,Indonesia,3850.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,JPN,Japan,3391.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,MYS,Malaysia,3234.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,AUS,Australia,2516.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,OMN,Oman,2255.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,BEL,Belgium,2203.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,TWN,"Taiwan, Province of China",2139.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,DZA,Algeria,2107.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,IRQ,Iraq,1768.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,NGA,Nigeria,1537.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SWZ,Eswatini,1481.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,BHR,Bahrain,1239.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,LBY,Libya,582.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SOM,Somalia,515.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SSD,South Sudan,440.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,BRA,Brazil,413.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,THA,Thailand,377.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,CHE,Switzerland,280.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,UKR,Ukraine,267.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,DJI,Djibouti,235.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,KOR,South Korea,220.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,BGD,Bangladesh,191.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,KEN,Kenya,189.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,ESP,Spain,174.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,RUS,Russian Federation,128.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,CAN,Canada,120.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,UGA,Uganda,76.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,HKG,Hong Kong,71.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,BGR,Bulgaria,22.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,NOR,Norway,15.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,MDG,Madagascar,10.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,MWI,Malawi,7.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,SWE,Sweden,5.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2016,Jan-Dec,ZWE,Zimbabwe,3.0,https://cbos.gov.sd/sites/default/files/digest_q4_16.pdf
+2017,Jan-Dec,ARE,United Arab Emirates,1610684.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,CHN,People's Republic of China,614202.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SAU,Saudi Arabia,612224.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,EGY,Egypt,450269.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,ETH,Ethiopia,122979.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,IND,India,90573.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,TUR,Türkiye,66706.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,FRA,France,59135.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,PAK,Pakistan,48699.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,JOR,Jordan,24966.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,IDN,Indonesia,23779.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,KEN,Kenya,21803.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,DEU,Germany,19692.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,GBR,United Kingdom,19591.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,QAT,Qatar,19239.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,ERI,Eritrea,19071.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,ROU,Romania,18986.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,ITA,Italy,17460.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,USA,United States of America,16334.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SYR,Syrian Arab Republic,16181.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,DJI,Djibouti,14821.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,LBN,Lebanon,13998.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,ESP,Spain,13442.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,MYS,Malaysia,12605.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,YEM,Yemen,9771.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,GRC,Greece,9292.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,TUN,Tunisia,7635.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,KWT,Kuwait,5327.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SOM,Somalia,5277.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,NLD,Netherlands,3867.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,JPN,Japan,3458.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,NGA,Nigeria,3161.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,BEL,Belgium,2807.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,BHR,Bahrain,2711.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,KOR,South Korea,2497.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,THA,Thailand,2182.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,DZA,Algeria,2042.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SGP,Singapore,1753.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,MEX,Mexico,1224.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,DNK,Denmark,1029.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,IRQ,Iraq,1018.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,TWN,"Taiwan, Province of China",995.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SSD,South Sudan,777.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,LBY,Libya,714.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,POL,Poland,666.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,FIN,Finland,638.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,CHE,Switzerland,563.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,OMN,Oman,512.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,AUS,Australia,481.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,BGD,Bangladesh,295.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,UKR,Ukraine,255.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,BRA,Brazil,129.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SWZ,Eswatini,114.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SWE,Sweden,79.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,SYC,Seychelles,65.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,HUN,Hungary,64.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,BGR,Bulgaria,54.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,UGA,Uganda,53.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,MAR,Morocco,46.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,HKG,Hong Kong,33.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,RUS,Russian Federation,30.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2017,Jan-Dec,PRT,Portugal,6.0,https://cbos.gov.sd/sites/default/files/Digest%20Q4%20-%202017_0.pdf
+2018,Jan-Dec,ARE,United Arab Emirates,944641.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,CHN,People's Republic of China,750532.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SAU,Saudi Arabia,549338.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,EGY,Egypt,469134.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,IND,India,154551.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,ETH,Ethiopia,86682.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,TUR,Türkiye,76303.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,PAK,Pakistan,61804.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,FRA,France,52796.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,QAT,Qatar,35741.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,IDN,Indonesia,32884.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,LBN,Lebanon,30284.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,JOR,Jordan,23019.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SYR,Syrian Arab Republic,22078.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,USA,United States of America,15216.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,YEM,Yemen,14371.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,ROU,Romania,13042.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,DEU,Germany,12931.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,TUN,Tunisia,12584.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,KEN,Kenya,11546.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,ITA,Italy,11360.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,NLD,Netherlands,11069.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,GBR,United Kingdom,8701.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,GRC,Greece,8685.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,KWT,Kuwait,7746.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,BHR,Bahrain,6941.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,DZA,Algeria,5583.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,ESP,Spain,4534.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,KOR,South Korea,3812.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,BGD,Bangladesh,3413.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,OMN,Oman,3144.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,NGA,Nigeria,2854.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SSD,South Sudan,2321.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,JPN,Japan,2291.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,DJI,Djibouti,2149.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,MYS,Malaysia,1926.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,ERI,Eritrea,1914.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,BEL,Belgium,1577.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SOM,Somalia,1386.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,IRQ,Iraq,1092.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SWZ,Eswatini,571.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,HKG,Hong Kong,461.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,POL,Poland,458.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,LBY,Libya,450.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,CYP,Cyprus,326.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,THA,Thailand,239.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SWE,Sweden,224.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,BGR,Bulgaria,114.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,UKR,Ukraine,112.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,MEX,Mexico,110.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,TWN,"Taiwan, Province of China",102.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,UGA,Uganda,77.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,MAR,Morocco,61.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,CAN,Canada,60.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,SYC,Seychelles,41.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,MDG,Madagascar,30.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,RUS,Russian Federation,29.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,FIN,Finland,12.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,NOR,Norway,10.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,AUS,Australia,9.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,IRL,Ireland,7.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2018,Jan-Dec,COM,Comoros,2.0,https://cbos.gov.sd/sites/default/files/digest-q4-2018.pdf
+2019,Jan-Dec,ARE,United Arab Emirates,1298732.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,CHN,People's Republic of China,747653.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SAU,Saudi Arabia,510148.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,EGY,Egypt,366212.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,CHE,Switzerland,176751.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,IND,India,152157.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,TUR,Türkiye,95070.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,JOR,Jordan,91220.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,IDN,Indonesia,77055.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,FRA,France,56736.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,ETH,Ethiopia,53083.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,ITA,Italy,45922.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,PAK,Pakistan,34476.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SYR,Syrian Arab Republic,32947.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,ROU,Romania,28375.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,LBN,Lebanon,26173.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,QAT,Qatar,24980.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,GRC,Greece,12995.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,DEU,Germany,12645.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,KWT,Kuwait,9054.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,KEN,Kenya,8794.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,YEM,Yemen,8549.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,GBR,United Kingdom,7622.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,TUN,Tunisia,7519.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,USA,United States of America,6905.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,OMN,Oman,5110.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,JPN,Japan,4969.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,KOR,South Korea,4356.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SOM,Somalia,4201.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,BHR,Bahrain,3620.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,DZA,Algeria,3413.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,BGD,Bangladesh,2804.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SSD,South Sudan,2259.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,BEL,Belgium,1958.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,NLD,Netherlands,1955.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,DJI,Djibouti,1583.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SGP,Singapore,1456.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,UKR,Ukraine,1060.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,MYS,Malaysia,1021.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,LBY,Libya,759.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,CAN,Canada,723.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SYC,Seychelles,679.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,NGA,Nigeria,553.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,BRA,Brazil,522.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,IRQ,Iraq,501.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,BGR,Bulgaria,478.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,TWN,"Taiwan, Province of China",363.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,CYP,Cyprus,336.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,MEX,Mexico,274.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,THA,Thailand,164.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,UGA,Uganda,137.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,MAR,Morocco,90.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,SWE,Sweden,74.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,HKG,Hong Kong,69.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,RUS,Russian Federation,40.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,FIN,Finland,33.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,BDI,Burundi,13.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,ERI,Eritrea,10.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2019,Jan-Dec,AUS,Australia,2.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202019.pdf
+2020,Jan-Dec,ARE,United Arab Emirates,1637529.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,CHN,People's Republic of China,752346.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,EGY,Egypt,363816.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SAU,Saudi Arabia,284894.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,IND,India,158690.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,TUR,Türkiye,93561.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,ITA,Italy,87677.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,FRA,France,52696.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,PAK,Pakistan,49221.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,ETH,Ethiopia,36221.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,LBN,Lebanon,30090.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,IDN,Indonesia,29614.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,QAT,Qatar,24299.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,JOR,Jordan,24145.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SYR,Syrian Arab Republic,22729.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,OMN,Oman,18127.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,DEU,Germany,13340.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,YEM,Yemen,12542.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,KWT,Kuwait,12367.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,GRC,Greece,9709.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,USA,United States of America,8582.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,TUN,Tunisia,8191.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,GBR,United Kingdom,7876.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,KOR,South Korea,5613.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SSD,South Sudan,5195.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,BGD,Bangladesh,5148.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,DZA,Algeria,4007.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,JPN,Japan,2774.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,BEL,Belgium,1668.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,NGA,Nigeria,1623.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,TWN,"Taiwan, Province of China",1360.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,MYS,Malaysia,1247.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,NLD,Netherlands,1153.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,BHR,Bahrain,1055.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SWZ,Eswatini,974.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,THA,Thailand,895.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,CAN,Canada,874.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,IRQ,Iraq,837.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,BRA,Brazil,704.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,DJI,Djibouti,415.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,UKR,Ukraine,353.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,KEN,Kenya,342.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,LBY,Libya,308.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,POL,Poland,250.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,MEX,Mexico,158.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,BGR,Bulgaria,88.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,RUS,Russian Federation,43.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,AUS,Australia,37.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,UGA,Uganda,25.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,CZE,Czech Republic,23.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,ESP,Spain,18.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,ERI,Eritrea,17.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,NOR,Norway,7.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SOM,Somalia,7.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SWE,Sweden,5.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,RWA,Rwanda,2.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,SGP,Singapore,2.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2020,Jan-Dec,HKG,Hong Kong,1.0,https://cbos.gov.sd/sites/default/files/2020~1.PDF
+2021,Jan-Dec,ARE,United Arab Emirates,2203058.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,CHN,People's Republic of China,614491.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,EGY,Egypt,496358.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,SAU,Saudi Arabia,365334.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,IND,India,86978.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,TUR,Türkiye,86743.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,FRA,France,47185.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,ETH,Ethiopia,43799.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,PAK,Pakistan,39536.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,LBN,Lebanon,24873.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,IDN,Indonesia,24383.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,JOR,Jordan,23935.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,KWT,Kuwait,21864.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,QAT,Qatar,19021.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,DEU,Germany,16866.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,SYR,Syrian Arab Republic,16713.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,ITA,Italy,15335.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,OMN,Oman,14559.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,KOR,South Korea,11468.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,SSD,South Sudan,10983.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,USA,United States of America,9804.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,GBR,United Kingdom,8772.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,BGD,Bangladesh,5641.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,YEM,Yemen,5158.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,JPN,Japan,4605.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,GRC,Greece,4407.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,BHR,Bahrain,4266.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,TUN,Tunisia,4178.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,DZA,Algeria,3875.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,THA,Thailand,2567.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,BEL,Belgium,2314.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,NGA,Nigeria,2141.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,NLD,Netherlands,1552.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,IRQ,Iraq,571.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,SWZ,Eswatini,556.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,CHE,Switzerland,538.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,LBY,Libya,481.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,TWN,"Taiwan, Province of China",456.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,UKR,Ukraine,406.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,KEN,Kenya,393.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,MYS,Malaysia,391.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,ZMB,Zambia,228.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,UGA,Uganda,195.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,NAM,Namibia,190.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,POL,Poland,187.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,BGR,Bulgaria,154.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,CYP,Cyprus,90.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,MAR,Morocco,70.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,CAN,Canada,66.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,AUS,Australia,49.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,PRT,Portugal,40.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,SGP,Singapore,26.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,SOM,Somalia,16.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,HKG,Hong Kong,16.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,BRA,Brazil,13.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,MDG,Madagascar,10.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,ERI,Eritrea,6.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,FIN,Finland,4.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,ESP,Spain,3.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,RUS,Russian Federation,2.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2021,Jan-Dec,HUN,Hungary,1.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D8%A4%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D9%87%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%202021.pdf
+2022,Jan-Dec,ARE,United Arab Emirates,2076187.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,EGY,Egypt,635409.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,CHN,People's Republic of China,576108.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,SAU,Saudi Arabia,317302.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,TUR,Türkiye,187228.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,IND,India,94944.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,PAK,Pakistan,88112.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,FRA,France,57558.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,JOR,Jordan,36966.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,IDN,Indonesia,22382.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,USA,United States of America,19708.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,QAT,Qatar,18610.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,LBN,Lebanon,18270.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,ETH,Ethiopia,18071.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,SYR,Syrian Arab Republic,15954.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,DEU,Germany,15375.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,OMN,Oman,15319.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,KWT,Kuwait,13805.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,KOR,South Korea,13425.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,GBR,United Kingdom,11910.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,BGD,Bangladesh,10351.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,ITA,Italy,10317.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,SSD,South Sudan,8161.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,KEN,Kenya,6095.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,YEM,Yemen,5267.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,JPN,Japan,4666.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,GRC,Greece,2851.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,DZA,Algeria,2701.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,THA,Thailand,2228.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,TUN,Tunisia,2201.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,NLD,Netherlands,1486.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,BEL,Belgium,889.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,LBY,Libya,442.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,UKR,Ukraine,372.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,DJI,Djibouti,351.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,MYS,Malaysia,281.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,BHR,Bahrain,278.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,CAN,Canada,163.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,CZE,Czech Republic,117.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,NAM,Namibia,111.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,MAR,Morocco,100.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,UGA,Uganda,83.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,IRQ,Iraq,70.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,AUS,Australia,50.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,AUT,Austria,41.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,NGA,Nigeria,29.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,RUS,Russian Federation,25.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,BRA,Brazil,16.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,FIN,Finland,11.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,SGP,Singapore,7.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,ESP,Spain,4.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,POL,Poland,1.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2022,Jan-Dec,COD,Democratic Republic of the Congo,1.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%202022.pdf
+2023,Jan-Mar,ARE,United Arab Emirates,567631.16,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,CHN,People's Republic of China,389066.0,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,EGY,Egypt,230285.74,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,SAU,Saudi Arabia,183172.17,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,TUR,Türkiye,64896.54,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,IND,India,40710.31,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,PAK,Pakistan,31436.11,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,FRA,France,18487.3,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,JOR,Jordan,11091.23,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,SYR,Syrian Arab Republic,6805.9,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,TUN,Tunisia,5999.5,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,LBN,Lebanon,5502.41,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,DEU,Germany,5142.45,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,KWT,Kuwait,4948.48,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,USA,United States of America,4763.43,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,IDN,Indonesia,3660.74,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,GRC,Greece,3265.31,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,ETH,Ethiopia,3163.97,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,GBR,United Kingdom,2848.38,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,KEN,Kenya,2077.71,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,DZA,Algeria,1660.04,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,QAT,Qatar,1515.56,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,YEM,Yemen,1236.47,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,OMN,Oman,1213.93,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,NLD,Netherlands,1136.38,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,KOR,South Korea,917.16,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,IRQ,Iraq,866.14,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,ITA,Italy,755.96,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,JPN,Japan,610.28,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,BEL,Belgium,574.96,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,ERI,Eritrea,379.48,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,CHE,Switzerland,346.81,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,NAM,Namibia,218.57,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,BHR,Bahrain,207.76,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,SSD,South Sudan,137.56,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,LBY,Libya,67.05,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,MAR,Morocco,66.3,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,DJI,Djibouti,55.71,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,IRL,Ireland,31.98,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,MEX,Mexico,30.48,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,AUS,Australia,24.36,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,THA,Thailand,20.95,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,CAN,Canada,14.64,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,UGA,Uganda,14.34,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,MDG,Madagascar,10.0,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,SOM,Somalia,4.37,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,NGA,Nigeria,2.13,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,SGP,Singapore,1.26,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,MYS,Malaysia,0.4,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,HKG,Hong Kong,0.06,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2023,Jan-Mar,ESP,Spain,0.01,https://cbos.gov.sd/sites/default/files/foreign_trade_stat_digest_Q1_2023.pdf
+2024,Jan-Dec,ARE,United Arab Emirates,1664758.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,SAU,Saudi Arabia,437419.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,CHN,People's Republic of China,287162.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,EGY,Egypt,276977.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,IND,India,140322.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,SSD,South Sudan,47012.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,PAK,Pakistan,41184.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,FRA,France,35097.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,TUR,Türkiye,34125.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,OMN,Oman,32731.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,JOR,Jordan,23120.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,LBN,Lebanon,16800.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,SYR,Syrian Arab Republic,15099.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,ITA,Italy,13352.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,QAT,Qatar,11977.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,USA,United States of America,8704.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,DEU,Germany,6875.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,TUN,Tunisia,5825.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,ETH,Ethiopia,5704.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,HKG,Hong Kong,5617.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,GBR,United Kingdom,4908.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,GRC,Greece,4200.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,DZA,Algeria,2190.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,BGD,Bangladesh,2026.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,YEM,Yemen,1965.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,NGA,Nigeria,1852.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,JPN,Japan,1662.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,THA,Thailand,1470.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,IDN,Indonesia,713.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,CHE,Switzerland,405.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,SYC,Seychelles,388.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,BHR,Bahrain,337.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,UGA,Uganda,328.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,KWT,Kuwait,228.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,LBY,Libya,209.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,TWN,"Taiwan, Province of China",152.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,NLD,Netherlands,147.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,KOR,South Korea,145.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,UKR,Ukraine,142.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,MAR,Morocco,87.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,BEL,Belgium,60.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,BRA,Brazil,56.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,AUS,Australia,38.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,IRQ,Iraq,32.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,RWA,Rwanda,24.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,CAN,Canada,18.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,CZE,Czech Republic,18.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2024,Jan-Dec,SGP,Singapore,1.0,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%A0%D9%A2%D9%A4.pdf
+2025,Jan-Dec,ARE,United Arab Emirates,926232.36,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,EGY,Egypt,718874.58,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,SAU,Saudi Arabia,409674.11,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,OMN,Oman,81879.31,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,QAT,Qatar,76205.2,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,IND,India,70316.81,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,CHN,People's Republic of China,53723.72,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,FRA,France,42238.77,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,TUR,Türkiye,37920.95,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,ETH,Ethiopia,31960.02,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,PAK,Pakistan,30638.19,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,SSD,South Sudan,30616.28,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,JOR,Jordan,23934.6,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,LBN,Lebanon,21572.74,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,SYR,Syrian Arab Republic,17178.98,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,ITA,Italy,12193.56,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,DZA,Algeria,7625.78,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,TUN,Tunisia,7079.46,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,USA,United States of America,6706.02,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,GRC,Greece,6561.01,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,DEU,Germany,5488.75,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,NGA,Nigeria,3842.9,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,GBR,United Kingdom,3393.23,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,JPN,Japan,2285.4,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,YEM,Yemen,2015.81,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,UGA,Uganda,1077.14,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,KWT,Kuwait,689.91,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,THA,Thailand,641.45,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,CZE,Czech Republic,544.66,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,BGD,Bangladesh,454.15,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,NLD,Netherlands,446.1,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,NAM,Namibia,334.29,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,IDN,Indonesia,235.66,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,LBY,Libya,223.13,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,BHR,Bahrain,216.31,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,BEL,Belgium,188.7,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,MYS,Malaysia,128.28,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,DJI,Djibouti,117.72,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,FIN,Finland,87.62,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,KOR,South Korea,85.3,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,BDI,Burundi,76.19,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,ROU,Romania,69.93,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,TWN,"Taiwan, Province of China",65.53,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,BRA,Brazil,64.76,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,IRQ,Iraq,32.7,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,AUS,Australia,26.05,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,CAN,Canada,23.01,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,MAR,Morocco,20.0,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,AUT,Austria,16.31,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,POL,Poland,12.69,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,DNK,Denmark,1.14,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2025,Jan-Dec,RWA,Rwanda,0.15,https://cbos.gov.sd/sites/default/files/Sta_digest_q4_2025.pdf
+2026,Jan-Jun 2026,EGY,Egypt,1003498.82,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,SAU,Saudi Arabia,278221.98,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,OMN,Oman,171913.5,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,IND,India,101476.88,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,ETH,Ethiopia,36282.95,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,QAT,Qatar,30431.65,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,TUR,Türkiye,20812.95,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,PAK,Pakistan,19173.76,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,FRA,France,18324.16,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,ARE,United Arab Emirates,17284.06,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,JOR,Jordan,15802.39,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,CHN,People's Republic of China,14225.82,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,SYR,Syrian Arab Republic,12146.37,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,LBN,Lebanon,7254.52,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,ITA,Italy,3136.04,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,GBR,United Kingdom,2926.3,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,YEM,Yemen,2873.34,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,TUN,Tunisia,2673.1,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,USA,United States of America,2594.93,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,DEU,Germany,1605.08,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,NGA,Nigeria,1274.65,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,DZA,Algeria,1156.92,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,THA,Thailand,975.75,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,GRC,Greece,869.26,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,JPN,Japan,790.55,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,IRQ,Iraq,568.84,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,BDI,Burundi,486.27,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,KWT,Kuwait,401.33,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,BRA,Brazil,275.75,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,KOR,South Korea,175.24,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,MYS,Malaysia,167.02,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,NLD,Netherlands,161.9,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,TWN,"Taiwan, Province of China",128.92,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,SYC,Seychelles,123.81,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,BHR,Bahrain,109.52,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,IDN,Indonesia,67.31,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,SGP,Singapore,57.19,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,CAN,Canada,20.6,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,LBY,Libya,18.67,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,AUS,Australia,17.62,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,POL,Poland,12.63,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf
+2026,Jan-Jun 2026,BGD,Bangladesh,0.68,https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf

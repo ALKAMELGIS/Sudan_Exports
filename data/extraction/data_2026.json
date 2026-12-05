@@ -1,0 +1,2050 @@
+{
+ "year": 2026,
+ "report": "Jan-Sep 2026",
+ "period": "Jan-Sep",
+ "source_page": "https://cbos.gov.sd/ar/content/يناير-سبتمبر-2026",
+ "source_page_en": "https://cbos.gov.sd/en/content/jan-sep-2026",
+ "pdf_url": "https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026.pdf",
+ "unit": "USD thousand",
+ "data_status": "preliminary (**)",
+ "total": 3805655.18,
+ "petroleum": 511661.86,
+ "non_petroleum": 3293993.32,
+ "by_commodity": [
+  {
+   "key": "gold",
+   "name_ar": "ذهب",
+   "name_en": "Gold",
+   "value": 2353154.95,
+   "quantity": 17469.08,
+   "qty_unit": "kg"
+  },
+  {
+   "key": "crude_oil",
+   "name_ar": "خام البترول",
+   "name_en": "Crude oil",
+   "value": 511661.86,
+   "quantity": 5443.37,
+   "qty_unit": "thousand barrels (printed \"Barrels\"; read as thousands since raw barrels would imply ~US$94,000/bbl)",
+   "implied_price_usd_per_bbl": 94.0
+  },
+  {
+   "key": "livestock",
+   "name_ar": "حيوانات حية",
+   "name_en": "Livestock (live animals)",
+   "value": 403735.53,
+   "quantity": null,
+   "qty_unit": null,
+   "note": "sub-items: sheep 353,506.28 (2,197,171 head), camels 47,192.16 (42,717 head), cattle 1,564.00 (2,587 head), goats 1,290.97 (19,785 head), other livestock 182.12"
+  },
+  {
+   "key": "sesame",
+   "name_ar": "سمسم",
+   "name_en": "Sesame",
+   "value": 160412.75,
+   "quantity": 141422.05,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "melon_seeds",
+   "name_ar": "حب بطيخ",
+   "name_en": "Melon seeds",
+   "value": 134245.03,
+   "quantity": 99466.05,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "other_agricultural",
+   "name_ar": "منتجات زراعية أخرى",
+   "name_en": "Other agricultural products",
+   "value": 82300.57,
+   "quantity": 119105.49,
+   "qty_unit": "metric ton (as printed)"
+  },
+  {
+   "key": "cotton",
+   "name_ar": "قطن",
+   "name_en": "Cotton",
+   "value": 61785.74,
+   "quantity": 51161.09,
+   "qty_unit": "bale"
+  },
+  {
+   "key": "gum_arabic",
+   "name_ar": "صمغ عربي",
+   "name_en": "Gum Arabic",
+   "value": 55058.3,
+   "quantity": 48881.95,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "fodder",
+   "name_ar": "أعلاف",
+   "name_en": "Fodders",
+   "value": 23298.12,
+   "quantity": 114024.9,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "minerals",
+   "name_ar": "معادن",
+   "name_en": "Minerals (excl. gold)",
+   "value": 7260.99,
+   "quantity": null,
+   "qty_unit": null
+  },
+  {
+   "key": "other",
+   "name_ar": "صادرات أخرى",
+   "name_en": "Other exports",
+   "value": 4438.39,
+   "quantity": null,
+   "qty_unit": null
+  },
+  {
+   "key": "chickpea",
+   "name_ar": "كبكبي",
+   "name_en": "Chickpea",
+   "value": 2727.11,
+   "quantity": 5886.0,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "hides_skins",
+   "name_ar": "جلود",
+   "name_en": "Hides and skins",
+   "value": 2671.26,
+   "quantity": null,
+   "qty_unit": null
+  },
+  {
+   "key": "manufactured_goods",
+   "name_ar": "سلع مصنعة",
+   "name_en": "Manufactured goods",
+   "value": 1882.59,
+   "quantity": null,
+   "qty_unit": null
+  },
+  {
+   "key": "meat",
+   "name_ar": "لحوم",
+   "name_en": "Meats",
+   "value": 592.8,
+   "quantity": null,
+   "qty_unit": null
+  },
+  {
+   "key": "groundnuts",
+   "name_ar": "فول سوداني",
+   "name_en": "Groundnuts",
+   "value": 429.19,
+   "quantity": 517.76,
+   "qty_unit": "metric ton"
+  }
+ ],
+ "by_country_period": "Jan-Jun 2026",
+ "by_country_note": "The Jan-Sep 2026 digest has NO individual-country table (only 8 economic/geographical groups). by_country, country_commodity and quarterly by_country therefore come from the H1 2026 digest (total 1,816,066.38, which excludes crude oil later added by revision). Do not compare them directly with the Jan-Sep total.",
+ "by_country_source_pdf": "https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%84%D9%86%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%202026.pdf",
+ "by_country_source_page": "https://cbos.gov.sd/ar/content/النصف-الاول-للعام-2026",
+ "by_country": [
+  {
+   "iso3": "EGY",
+   "name_ar": "مصر",
+   "name_en": "Egypt",
+   "value": 1003498.82
+  },
+  {
+   "iso3": "SAU",
+   "name_ar": "السعودية",
+   "name_en": "Saudi Arabia",
+   "value": 278221.98
+  },
+  {
+   "iso3": "OMN",
+   "name_ar": "عمان",
+   "name_en": "Oman",
+   "value": 171913.5
+  },
+  {
+   "iso3": "IND",
+   "name_ar": "الهند",
+   "name_en": "India",
+   "value": 101476.88
+  },
+  {
+   "iso3": "ETH",
+   "name_ar": "إثيوبيا",
+   "name_en": "Ethiopia",
+   "value": 36282.95
+  },
+  {
+   "iso3": "QAT",
+   "name_ar": "قطر",
+   "name_en": "Qatar",
+   "value": 30431.65
+  },
+  {
+   "iso3": "TUR",
+   "name_ar": "تركيا",
+   "name_en": "Turkey",
+   "value": 20812.95
+  },
+  {
+   "iso3": "PAK",
+   "name_ar": "باكستان",
+   "name_en": "Pakistan",
+   "value": 19173.76
+  },
+  {
+   "iso3": "FRA",
+   "name_ar": "فرنسا",
+   "name_en": "France",
+   "value": 18324.16
+  },
+  {
+   "iso3": "ARE",
+   "name_ar": "الإمارات",
+   "name_en": "United Arab Emirates",
+   "value": 17284.06
+  },
+  {
+   "iso3": "JOR",
+   "name_ar": "الأردن",
+   "name_en": "Jordan",
+   "value": 15802.39
+  },
+  {
+   "iso3": "CHN",
+   "name_ar": "الصين",
+   "name_en": "China",
+   "value": 14225.82
+  },
+  {
+   "iso3": "SYR",
+   "name_ar": "سوريا",
+   "name_en": "Syria",
+   "value": 12146.37
+  },
+  {
+   "iso3": "LBN",
+   "name_ar": "لبنان",
+   "name_en": "Lebanon",
+   "value": 7254.52
+  },
+  {
+   "iso3": "ITA",
+   "name_ar": "إيطاليا",
+   "name_en": "Italy",
+   "value": 3136.04
+  },
+  {
+   "iso3": "GBR",
+   "name_ar": "المملكة المتحدة",
+   "name_en": "United Kingdom",
+   "value": 2926.3
+  },
+  {
+   "iso3": "YEM",
+   "name_ar": "اليمن",
+   "name_en": "Yemen",
+   "value": 2873.34
+  },
+  {
+   "iso3": "TUN",
+   "name_ar": "تونس",
+   "name_en": "Tunisia",
+   "value": 2673.1
+  },
+  {
+   "iso3": "USA",
+   "name_ar": "الولايات المتحدة",
+   "name_en": "United States",
+   "value": 2594.93
+  },
+  {
+   "iso3": "DEU",
+   "name_ar": "ألمانيا",
+   "name_en": "Germany",
+   "value": 1605.08
+  },
+  {
+   "iso3": "NGA",
+   "name_ar": "نيجيريا",
+   "name_en": "Nigeria",
+   "value": 1274.65
+  },
+  {
+   "iso3": "DZA",
+   "name_ar": "الجزائر",
+   "name_en": "Algeria",
+   "value": 1156.92
+  },
+  {
+   "iso3": "THA",
+   "name_ar": "تايلاند",
+   "name_en": "Thailand",
+   "value": 975.75
+  },
+  {
+   "iso3": "GRC",
+   "name_ar": "اليونان",
+   "name_en": "Greece",
+   "value": 869.26
+  },
+  {
+   "iso3": "JPN",
+   "name_ar": "اليابان",
+   "name_en": "Japan",
+   "value": 790.55
+  },
+  {
+   "iso3": "IRQ",
+   "name_ar": "العراق",
+   "name_en": "Iraq",
+   "value": 568.84
+  },
+  {
+   "iso3": "BDI",
+   "name_ar": "بوروندي",
+   "name_en": "Burundi",
+   "value": 486.27
+  },
+  {
+   "iso3": "KWT",
+   "name_ar": "الكويت",
+   "name_en": "Kuwait",
+   "value": 401.33
+  },
+  {
+   "iso3": "BRA",
+   "name_ar": "البرازيل",
+   "name_en": "Brazil",
+   "value": 275.75
+  },
+  {
+   "iso3": "KOR",
+   "name_ar": "كوريا الجنوبية",
+   "name_en": "South Korea",
+   "value": 175.24
+  },
+  {
+   "iso3": "MYS",
+   "name_ar": "ماليزيا",
+   "name_en": "Malaysia",
+   "value": 167.02
+  },
+  {
+   "iso3": "NLD",
+   "name_ar": "هولندا",
+   "name_en": "Netherlands",
+   "value": 161.9
+  },
+  {
+   "iso3": "TWN",
+   "name_ar": "تايوان",
+   "name_en": "Taiwan",
+   "value": 128.92
+  },
+  {
+   "iso3": "SYC",
+   "name_ar": "سيشل",
+   "name_en": "Seychelles",
+   "value": 123.81
+  },
+  {
+   "iso3": "BHR",
+   "name_ar": "البحرين",
+   "name_en": "Bahrain",
+   "value": 109.52
+  },
+  {
+   "iso3": "IDN",
+   "name_ar": "إندونيسيا",
+   "name_en": "Indonesia",
+   "value": 67.31
+  },
+  {
+   "iso3": "SGP",
+   "name_ar": "سنغافورة",
+   "name_en": "Singapore",
+   "value": 57.19
+  },
+  {
+   "iso3": "CAN",
+   "name_ar": "كندا",
+   "name_en": "Canada",
+   "value": 20.6
+  },
+  {
+   "iso3": "LBY",
+   "name_ar": "ليبيا",
+   "name_en": "Libya",
+   "value": 18.67
+  },
+  {
+   "iso3": "AUS",
+   "name_ar": "أستراليا",
+   "name_en": "Australia",
+   "value": 17.62
+  },
+  {
+   "iso3": "POL",
+   "name_ar": "بولندا",
+   "name_en": "Poland",
+   "value": 12.63
+  },
+  {
+   "iso3": "BGD",
+   "name_ar": "بنغلاديش",
+   "name_en": "Bangladesh",
+   "value": 0.68
+  }
+ ],
+ "regions": [
+  {
+   "name_en": "Industrial countries",
+   "name_ar": "الدول الصناعية",
+   "value": 221004.93,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Europe (other)",
+   "name_ar": "دول أوروبية أخرى",
+   "value": 25266.94,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Africa - COMESA countries",
+   "name_ar": "دول الكوميسا",
+   "value": 2258373.72,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Africa - other African countries",
+   "name_ar": "دول أفريقية أخرى",
+   "value": 60547.77,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Africa total (= COMESA + other African; derived)",
+   "name_ar": "جملة أفريقيا",
+   "value": 2318921.49,
+   "period": "Jan-Sep",
+   "aggregate": true,
+   "derived": true
+  },
+  {
+   "name_en": "Asia (non-Arab)",
+   "name_ar": "آسيا",
+   "value": 526897.4,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Arab (Asian) countries",
+   "name_ar": "الدول العربية الآسيوية",
+   "value": 707410.05,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Western Hemisphere",
+   "name_ar": "نصف الكرة الغربي",
+   "value": 703.67,
+   "period": "Jan-Sep"
+  },
+  {
+   "name_en": "Other countries",
+   "name_ar": "دول أخرى",
+   "value": 5450.7,
+   "period": "Jan-Sep"
+  }
+ ],
+ "other_countries_value": 4425.94,
+ "other_countries_value_period": "Jan-Jun (H1 report); Jan-Sep groups table gives 5,450.70",
+ "country_commodity": [
+  {
+   "iso3": "EGY",
+   "key": "gold",
+   "value": 901090.76
+  },
+  {
+   "iso3": "SAU",
+   "key": "livestock",
+   "value": 241806.82
+  },
+  {
+   "iso3": "OMN",
+   "key": "gold",
+   "value": 168165.88
+  },
+  {
+   "iso3": "IND",
+   "key": "other_agricultural",
+   "value": 49018.91
+  },
+  {
+   "iso3": "EGY",
+   "key": "livestock",
+   "value": 37137.66
+  },
+  {
+   "iso3": "EGY",
+   "key": "sesame",
+   "value": 34850.32
+  },
+  {
+   "iso3": "ETH",
+   "key": "gold",
+   "value": 34168.94
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "melon_seeds",
+   "value": 25257.21
+  },
+  {
+   "iso3": "QAT",
+   "key": "gold",
+   "value": 20848.48
+  },
+  {
+   "iso3": "IND",
+   "key": "melon_seeds",
+   "value": 19868.83
+  },
+  {
+   "iso3": "PAK",
+   "key": "cotton",
+   "value": 19160.29
+  },
+  {
+   "iso3": "FRA",
+   "key": "gum_arabic",
+   "value": 18279.76
+  },
+  {
+   "iso3": "IND",
+   "key": "cotton",
+   "value": 16412.32
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "sesame",
+   "value": 15004.52
+  },
+  {
+   "iso3": "JOR",
+   "key": "sesame",
+   "value": 14469.93
+  },
+  {
+   "iso3": "EGY",
+   "key": "melon_seeds",
+   "value": 13697.31
+  },
+  {
+   "iso3": "TUR",
+   "key": "sesame",
+   "value": 13094.83
+  },
+  {
+   "iso3": "SAU",
+   "key": "gold",
+   "value": 10920.65
+  },
+  {
+   "iso3": "CHN",
+   "key": "sesame",
+   "value": 9330.16
+  },
+  {
+   "iso3": "SYR",
+   "key": "sesame",
+   "value": 8697.92
+  },
+  {
+   "iso3": "SAU",
+   "key": "sesame",
+   "value": 8672.4
+  },
+  {
+   "iso3": "IND",
+   "key": "sesame",
+   "value": 8248.34
+  },
+  {
+   "iso3": "EGY",
+   "key": "cotton",
+   "value": 7981.27
+  },
+  {
+   "iso3": "QAT",
+   "key": "livestock",
+   "value": 7915.25
+  },
+  {
+   "iso3": "ARE",
+   "key": "fodder",
+   "value": 7900.61
+  },
+  {
+   "iso3": "SAU",
+   "key": "melon_seeds",
+   "value": 6873.93
+  },
+  {
+   "iso3": "LBN",
+   "key": "sesame",
+   "value": 6620.43
+  },
+  {
+   "iso3": "SAU",
+   "key": "fodder",
+   "value": 5994.16
+  },
+  {
+   "iso3": "EGY",
+   "key": "other_agricultural",
+   "value": 5065.85
+  },
+  {
+   "iso3": "IND",
+   "key": "minerals",
+   "value": 4727.38
+  },
+  {
+   "iso3": "CHN",
+   "key": "cotton",
+   "value": 4435.76
+  },
+  {
+   "iso3": null,
+   "group": "Other countries",
+   "key": "melon_seeds",
+   "value": 4425.94
+  },
+  {
+   "iso3": "TUR",
+   "key": "cotton",
+   "value": 4194.68
+  },
+  {
+   "iso3": "SYR",
+   "key": "melon_seeds",
+   "value": 3448.45
+  },
+  {
+   "iso3": "IND",
+   "key": "gum_arabic",
+   "value": 3201.05
+  },
+  {
+   "iso3": "GBR",
+   "key": "gum_arabic",
+   "value": 2776.53
+  },
+  {
+   "iso3": "TUN",
+   "key": "sesame",
+   "value": 2673.1
+  },
+  {
+   "iso3": "OMN",
+   "key": "sesame",
+   "value": 2650.53
+  },
+  {
+   "iso3": "ARE",
+   "key": "melon_seeds",
+   "value": 2610.85
+  },
+  {
+   "iso3": "USA",
+   "key": "gum_arabic",
+   "value": 2593.85
+  },
+  {
+   "iso3": "SAU",
+   "key": "other_agricultural",
+   "value": 2352.05
+  },
+  {
+   "iso3": "YEM",
+   "key": "melon_seeds",
+   "value": 2254.06
+  },
+  {
+   "iso3": "ARE",
+   "key": "sesame",
+   "value": 2177.89
+  },
+  {
+   "iso3": "ITA",
+   "key": "other",
+   "value": 2160.1
+  },
+  {
+   "iso3": "ARE",
+   "key": "other_agricultural",
+   "value": 2104.16
+  },
+  {
+   "iso3": "TUR",
+   "key": "melon_seeds",
+   "value": 1821.08
+  },
+  {
+   "iso3": "ETH",
+   "key": "other",
+   "value": 1731.8
+  },
+  {
+   "iso3": "EGY",
+   "key": "chickpea",
+   "value": 1728.07
+  },
+  {
+   "iso3": "TUR",
+   "key": "gum_arabic",
+   "value": 1550.37
+  },
+  {
+   "iso3": "DEU",
+   "key": "gum_arabic",
+   "value": 1342.05
+  },
+  {
+   "iso3": "JOR",
+   "key": "melon_seeds",
+   "value": 1317.41
+  },
+  {
+   "iso3": "NGA",
+   "key": "hides_skins",
+   "value": 1255.6
+  },
+  {
+   "iso3": "EGY",
+   "key": "gum_arabic",
+   "value": 1178.77
+  },
+  {
+   "iso3": "SAU",
+   "key": "manufactured_goods",
+   "value": 1163.99
+  },
+  {
+   "iso3": "QAT",
+   "key": "fodder",
+   "value": 1115.37
+  },
+  {
+   "iso3": "ARE",
+   "key": "cotton",
+   "value": 1091.51
+  },
+  {
+   "iso3": "THA",
+   "key": "gum_arabic",
+   "value": 975.75
+  },
+  {
+   "iso3": "DZA",
+   "key": "sesame",
+   "value": 954.99
+  },
+  {
+   "iso3": "OMN",
+   "key": "fodder",
+   "value": 911.76
+  },
+  {
+   "iso3": "GRC",
+   "key": "sesame",
+   "value": 856.88
+  },
+  {
+   "iso3": "ARE",
+   "key": "gum_arabic",
+   "value": 754.75
+  },
+  {
+   "iso3": "ITA",
+   "key": "gum_arabic",
+   "value": 689.59
+  },
+  {
+   "iso3": "JPN",
+   "key": "gum_arabic",
+   "value": 637.21
+  },
+  {
+   "iso3": "LBN",
+   "key": "melon_seeds",
+   "value": 634.09
+  },
+  {
+   "iso3": "YEM",
+   "key": "sesame",
+   "value": 619.27
+  },
+  {
+   "iso3": "ARE",
+   "key": "meat",
+   "value": 507.16
+  },
+  {
+   "iso3": "BDI",
+   "key": "minerals",
+   "value": 486.27
+  },
+  {
+   "iso3": "IRQ",
+   "key": "sesame",
+   "value": 461.95
+  },
+  {
+   "iso3": "CHN",
+   "key": "gum_arabic",
+   "value": 457.72
+  },
+  {
+   "iso3": "QAT",
+   "key": "other_agricultural",
+   "value": 389.61
+  },
+  {
+   "iso3": "EGY",
+   "key": "groundnuts",
+   "value": 374.18
+  },
+  {
+   "iso3": "KWT",
+   "key": "sesame",
+   "value": 360.04
+  },
+  {
+   "iso3": "ETH",
+   "key": "hides_skins",
+   "value": 335.24
+  },
+  {
+   "iso3": "EGY",
+   "key": "other",
+   "value": 328.22
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "livestock",
+   "value": 312.0
+  },
+  {
+   "iso3": "BRA",
+   "key": "gum_arabic",
+   "value": 275.75
+  },
+  {
+   "iso3": "DEU",
+   "key": "other_agricultural",
+   "value": 263.03
+  },
+  {
+   "iso3": "SAU",
+   "key": "gum_arabic",
+   "value": 261.89
+  },
+  {
+   "iso3": "ITA",
+   "key": "cotton",
+   "value": 243.56
+  },
+  {
+   "iso3": null,
+   "group": "Western Hemisphere - unspecified others",
+   "key": "melon_seeds",
+   "value": 198.98
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "cotton",
+   "value": 175.66
+  },
+  {
+   "iso3": "NLD",
+   "key": "gum_arabic",
+   "value": 161.9
+  },
+  {
+   "iso3": "JPN",
+   "key": "other_agricultural",
+   "value": 153.34
+  },
+  {
+   "iso3": "DZA",
+   "key": "melon_seeds",
+   "value": 139.07
+  },
+  {
+   "iso3": "GBR",
+   "key": "other_agricultural",
+   "value": 129.79
+  },
+  {
+   "iso3": "TUR",
+   "key": "hides_skins",
+   "value": 128.65
+  },
+  {
+   "iso3": "ARE",
+   "key": "manufactured_goods",
+   "value": 124.92
+  },
+  {
+   "iso3": "SYC",
+   "key": "sesame",
+   "value": 123.81
+  },
+  {
+   "iso3": "MYS",
+   "key": "gum_arabic",
+   "value": 118.9
+  },
+  {
+   "iso3": "TWN",
+   "key": "sesame",
+   "value": 115.21
+  },
+  {
+   "iso3": "KOR",
+   "key": "minerals",
+   "value": 114.29
+  },
+  {
+   "iso3": "BHR",
+   "key": "fodder",
+   "value": 109.52
+  },
+  {
+   "iso3": "IRQ",
+   "key": "other_agricultural",
+   "value": 106.89
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "other_agricultural",
+   "value": 90.96
+  },
+  {
+   "iso3": "SAU",
+   "key": "other",
+   "value": 82.73
+  },
+  {
+   "iso3": "OMN",
+   "key": "other_agricultural",
+   "value": 81.91
+  },
+  {
+   "iso3": "OMN",
+   "key": "melon_seeds",
+   "value": 67.57
+  },
+  {
+   "iso3": "IDN",
+   "key": "gum_arabic",
+   "value": 67.31
+  },
+  {
+   "iso3": "EGY",
+   "key": "manufactured_goods",
+   "value": 66.41
+  },
+  {
+   "iso3": "DZA",
+   "key": "gum_arabic",
+   "value": 62.86
+  },
+  {
+   "iso3": "QAT",
+   "key": "sesame",
+   "value": 61.31
+  },
+  {
+   "iso3": "KOR",
+   "key": "gum_arabic",
+   "value": 60.95
+  },
+  {
+   "iso3": "QAT",
+   "key": "manufactured_goods",
+   "value": 58.87
+  },
+  {
+   "iso3": "SGP",
+   "key": "sesame",
+   "value": 57.0
+  },
+  {
+   "iso3": "MYS",
+   "key": "melon_seeds",
+   "value": 48.12
+  },
+  {
+   "iso3": "SAU",
+   "key": "groundnuts",
+   "value": 47.88
+  },
+  {
+   "iso3": "ETH",
+   "key": "other_agricultural",
+   "value": 46.97
+  },
+  {
+   "iso3": "SAU",
+   "key": "meat",
+   "value": 43.76
+  },
+  {
+   "iso3": "FRA",
+   "key": "other_agricultural",
+   "value": 43.75
+  },
+  {
+   "iso3": "ITA",
+   "key": "hides_skins",
+   "value": 42.79
+  },
+  {
+   "iso3": "OMN",
+   "key": "other",
+   "value": 35.85
+  },
+  {
+   "iso3": "KWT",
+   "key": "fodder",
+   "value": 33.58
+  },
+  {
+   "iso3": "QAT",
+   "key": "gum_arabic",
+   "value": 27.63
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "other",
+   "value": 26.0
+  },
+  {
+   "iso3": "TUR",
+   "key": "other_agricultural",
+   "value": 23.34
+  },
+  {
+   "iso3": null,
+   "group": "Europe (other) - unspecified others",
+   "key": "other_agricultural",
+   "value": 21.21
+  },
+  {
+   "iso3": "CAN",
+   "key": "other_agricultural",
+   "value": 20.27
+  },
+  {
+   "iso3": "NGA",
+   "key": "other_agricultural",
+   "value": 19.05
+  },
+  {
+   "iso3": "LBY",
+   "key": "other_agricultural",
+   "value": 18.67
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "chickpea",
+   "value": 18.0
+  },
+  {
+   "iso3": "JOR",
+   "key": "other_agricultural",
+   "value": 14.29
+  },
+  {
+   "iso3": "TWN",
+   "key": "gum_arabic",
+   "value": 13.71
+  },
+  {
+   "iso3": "PAK",
+   "key": "hides_skins",
+   "value": 13.47
+  },
+  {
+   "iso3": "POL",
+   "key": "other_agricultural",
+   "value": 12.63
+  },
+  {
+   "iso3": "GRC",
+   "key": "gum_arabic",
+   "value": 12.38
+  },
+  {
+   "iso3": "ARE",
+   "key": "other",
+   "value": 11.0
+  },
+  {
+   "iso3": "GBR",
+   "key": "livestock",
+   "value": 10.21
+  },
+  {
+   "iso3": null,
+   "group": "Other African - unspecified others",
+   "key": "manufactured_goods",
+   "value": 9.72
+  },
+  {
+   "iso3": "KWT",
+   "key": "other_agricultural",
+   "value": 7.71
+  },
+  {
+   "iso3": null,
+   "group": "Western Hemisphere - unspecified others",
+   "key": "other_agricultural",
+   "value": 7.15
+  },
+  {
+   "iso3": "AUS",
+   "key": "manufactured_goods",
+   "value": 6.82
+  },
+  {
+   "iso3": "QAT",
+   "key": "melon_seeds",
+   "value": 5.71
+  },
+  {
+   "iso3": "AUS",
+   "key": "other_agricultural",
+   "value": 5.09
+  },
+  {
+   "iso3": "GBR",
+   "key": "manufactured_goods",
+   "value": 5.06
+  },
+  {
+   "iso3": "AUS",
+   "key": "melon_seeds",
+   "value": 4.76
+  },
+  {
+   "iso3": "QAT",
+   "key": "groundnuts",
+   "value": 4.07
+  },
+  {
+   "iso3": "GBR",
+   "key": "other",
+   "value": 3.67
+  },
+  {
+   "iso3": "QAT",
+   "key": "other",
+   "value": 3.64
+  },
+  {
+   "iso3": "CHN",
+   "key": "other",
+   "value": 1.97
+  },
+  {
+   "iso3": "SAU",
+   "key": "chickpea",
+   "value": 1.72
+  },
+  {
+   "iso3": "QAT",
+   "key": "chickpea",
+   "value": 1.71
+  },
+  {
+   "iso3": "ARE",
+   "key": "groundnuts",
+   "value": 1.21
+  },
+  {
+   "iso3": "USA",
+   "key": "manufactured_goods",
+   "value": 1.08
+  },
+  {
+   "iso3": "GBR",
+   "key": "groundnuts",
+   "value": 1.04
+  },
+  {
+   "iso3": "AUS",
+   "key": "gum_arabic",
+   "value": 0.95
+  },
+  {
+   "iso3": "JOR",
+   "key": "other",
+   "value": 0.76
+  },
+  {
+   "iso3": "BGD",
+   "key": "other",
+   "value": 0.68
+  },
+  {
+   "iso3": "FRA",
+   "key": "other",
+   "value": 0.65
+  },
+  {
+   "iso3": "CAN",
+   "key": "manufactured_goods",
+   "value": 0.33
+  },
+  {
+   "iso3": "CHN",
+   "key": "minerals",
+   "value": 0.21
+  },
+  {
+   "iso3": "SGP",
+   "key": "other",
+   "value": 0.19
+  },
+  {
+   "iso3": "IND",
+   "key": "other",
+   "value": 0.05
+  }
+ ],
+ "country_commodity_period": "Jan-Jun 2026",
+ "region_commodity": [
+  {
+   "region": "Industrial countries",
+   "key": "livestock",
+   "value": 10.21
+  },
+  {
+   "region": "Industrial countries",
+   "key": "sesame",
+   "value": 1083.07
+  },
+  {
+   "region": "Industrial countries",
+   "key": "groundnuts",
+   "value": 1.04
+  },
+  {
+   "region": "Industrial countries",
+   "key": "gum_arabic",
+   "value": 40909.48
+  },
+  {
+   "region": "Industrial countries",
+   "key": "cotton",
+   "value": 243.56
+  },
+  {
+   "region": "Industrial countries",
+   "key": "melon_seeds",
+   "value": 4.76
+  },
+  {
+   "region": "Industrial countries",
+   "key": "chickpea",
+   "value": 6.25
+  },
+  {
+   "region": "Industrial countries",
+   "key": "other_agricultural",
+   "value": 819.32
+  },
+  {
+   "region": "Industrial countries",
+   "key": "hides_skins",
+   "value": 73.43
+  },
+  {
+   "region": "Industrial countries",
+   "key": "crude_oil",
+   "value": 175672.11
+  },
+  {
+   "region": "Industrial countries",
+   "key": "manufactured_goods",
+   "value": 17.28
+  },
+  {
+   "region": "Industrial countries",
+   "key": "other",
+   "value": 2164.42
+  },
+  {
+   "region": "Europe (other)",
+   "key": "sesame",
+   "value": 15987.49
+  },
+  {
+   "region": "Europe (other)",
+   "key": "gum_arabic",
+   "value": 1880.09
+  },
+  {
+   "region": "Europe (other)",
+   "key": "cotton",
+   "value": 4793.07
+  },
+  {
+   "region": "Europe (other)",
+   "key": "melon_seeds",
+   "value": 2234.41
+  },
+  {
+   "region": "Europe (other)",
+   "key": "other_agricultural",
+   "value": 57.18
+  },
+  {
+   "region": "Europe (other)",
+   "key": "hides_skins",
+   "value": 314.7
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "gold",
+   "value": 2118419.13
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "livestock",
+   "value": 47866.2
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "sesame",
+   "value": 50573.62
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "groundnuts",
+   "value": 374.18
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "gum_arabic",
+   "value": 1729.57
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "cotton",
+   "value": 9971.41
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "melon_seeds",
+   "value": 17643.64
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "chickpea",
+   "value": 2443.57
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "other_agricultural",
+   "value": 6246.88
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "hides_skins",
+   "value": 335.24
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "minerals",
+   "value": 486.27
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "manufactured_goods",
+   "value": 223.99
+  },
+  {
+   "region": "Africa - COMESA countries",
+   "key": "other",
+   "value": 2060.02
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "livestock",
+   "value": 312.0
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "sesame",
+   "value": 16663.61
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "gum_arabic",
+   "value": 62.86
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "cotton",
+   "value": 742.54
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "melon_seeds",
+   "value": 40288.24
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "chickpea",
+   "value": 18.0
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "other_agricultural",
+   "value": 325.51
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "fodder",
+   "value": 164.87
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "hides_skins",
+   "value": 1934.42
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "manufactured_goods",
+   "value": 9.72
+  },
+  {
+   "region": "Africa - other African countries",
+   "key": "other",
+   "value": 26.0
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "sesame",
+   "value": 17886.42
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "gum_arabic",
+   "value": 8560.86
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "cotton",
+   "value": 44192.64
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "melon_seeds",
+   "value": 45849.27
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "chickpea",
+   "value": 255.86
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "other_agricultural",
+   "value": 67368.69
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "hides_skins",
+   "value": 13.47
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "minerals",
+   "value": 6774.72
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "crude_oil",
+   "value": 335989.75
+  },
+  {
+   "region": "Asia (non-Arab)",
+   "key": "other",
+   "value": 5.72
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "gold",
+   "value": 234735.82
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "livestock",
+   "value": 355547.12
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "sesame",
+   "value": 58218.54
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "groundnuts",
+   "value": 53.97
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "gum_arabic",
+   "value": 1417.89
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "cotton",
+   "value": 1842.52
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "melon_seeds",
+   "value": 22575.03
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "chickpea",
+   "value": 3.43
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "other_agricultural",
+   "value": 7475.85
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "fodder",
+   "value": 23133.25
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "meat",
+   "value": 592.8
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "manufactured_goods",
+   "value": 1631.6
+  },
+  {
+   "region": "Arab (Asian) countries",
+   "key": "other",
+   "value": 182.23
+  },
+  {
+   "region": "Western Hemisphere",
+   "key": "gum_arabic",
+   "value": 497.55
+  },
+  {
+   "region": "Western Hemisphere",
+   "key": "melon_seeds",
+   "value": 198.98
+  },
+  {
+   "region": "Western Hemisphere",
+   "key": "other_agricultural",
+   "value": 7.14
+  },
+  {
+   "region": "Other countries",
+   "key": "melon_seeds",
+   "value": 5450.7
+  }
+ ],
+ "region_commodity_period": "Jan-Sep 2026",
+ "quarters": [
+  {
+   "q": "Q1",
+   "total": 817144.28,
+   "other_countries_value": 535.23,
+   "unspecified_others_value": 18247.69,
+   "by_country": [
+    {
+     "iso3": "EGY",
+     "value": 281655.53
+    },
+    {
+     "iso3": "SAU",
+     "value": 136580.08
+    },
+    {
+     "iso3": "OMN",
+     "value": 103763.16
+    },
+    {
+     "iso3": "IND",
+     "value": 38319.61
+    },
+    {
+     "iso3": "ETH",
+     "value": 35906.55
+    },
+    {
+     "iso3": "QAT",
+     "value": 13568.15
+    },
+    {
+     "iso3": "TUR",
+     "value": 12589.57
+    },
+    {
+     "iso3": "CHN",
+     "value": 9257.6
+    },
+    {
+     "iso3": "JOR",
+     "value": 8451.3
+    },
+    {
+     "iso3": "ARE",
+     "value": 7661.71
+    },
+    {
+     "iso3": "FRA",
+     "value": 7153.0
+    },
+    {
+     "iso3": "SYR",
+     "value": 6164.95
+    },
+    {
+     "iso3": "PAK",
+     "value": 4557.6
+    },
+    {
+     "iso3": "LBN",
+     "value": 3999.66
+    },
+    {
+     "iso3": "GBR",
+     "value": 1439.45
+    },
+    {
+     "iso3": "TUN",
+     "value": 1087.4
+    },
+    {
+     "iso3": "GRC",
+     "value": 869.26
+    },
+    {
+     "iso3": "YEM",
+     "value": 822.45
+    },
+    {
+     "iso3": "NGA",
+     "value": 792.19
+    },
+    {
+     "iso3": "DZA",
+     "value": 717.63
+    },
+    {
+     "iso3": "USA",
+     "value": 564.32
+    },
+    {
+     "iso3": "DEU",
+     "value": 513.32
+    },
+    {
+     "iso3": "BDI",
+     "value": 486.27
+    },
+    {
+     "iso3": "IRQ",
+     "value": 461.95
+    },
+    {
+     "iso3": "ITA",
+     "value": 360.35
+    },
+    {
+     "iso3": "KWT",
+     "value": 360.04
+    },
+    {
+     "iso3": "THA",
+     "value": 290.04
+    },
+    {
+     "iso3": "JPN",
+     "value": 152.13
+    },
+    {
+     "iso3": "SYC",
+     "value": 123.81
+    },
+    {
+     "iso3": "TWN",
+     "value": 115.21
+    },
+    {
+     "iso3": "MYS",
+     "value": 97.33
+    },
+    {
+     "iso3": "BRA",
+     "value": 76.19
+    },
+    {
+     "iso3": "KOR",
+     "value": 60.95
+    },
+    {
+     "iso3": "SGP",
+     "value": 57.19
+    },
+    {
+     "iso3": "BHR",
+     "value": 45.71
+    },
+    {
+     "iso3": "CAN",
+     "value": 20.4
+    },
+    {
+     "iso3": "LBY",
+     "value": 18.67
+    },
+    {
+     "iso3": "BGD",
+     "value": 0.68
+    },
+    {
+     "iso3": "AUS",
+     "value": 0.15
+    }
+   ],
+   "total_h1_report": 697944.48,
+   "by_country_source": "H1 2026 digest (Table 5), pre-revision; excludes crude oil",
+   "by_region": [
+    {
+     "name_en": "Industrial countries",
+     "value": 11072.38
+    },
+    {
+     "name_en": "Europe (other)",
+     "value": 12603.64
+    },
+    {
+     "name_en": "Africa - COMESA countries",
+     "value": 319278.23
+    },
+    {
+     "name_en": "Africa - other African countries",
+     "value": 19743.44
+    },
+    {
+     "name_en": "Asia (non-Arab)",
+     "value": 171956.01
+    },
+    {
+     "name_en": "Arab (Asian) countries",
+     "value": 281879.16
+    },
+    {
+     "name_en": "Western Hemisphere",
+     "value": 76.19
+    },
+    {
+     "name_en": "Other countries",
+     "value": 535.23
+    }
+   ]
+  },
+  {
+   "q": "Q2",
+   "total": 1320395.0,
+   "other_countries_value": 3890.71,
+   "unspecified_others_value": 22873.71,
+   "by_country": [
+    {
+     "iso3": "EGY",
+     "value": 721843.29
+    },
+    {
+     "iso3": "SAU",
+     "value": 141641.9
+    },
+    {
+     "iso3": "OMN",
+     "value": 68150.34
+    },
+    {
+     "iso3": "IND",
+     "value": 63157.27
+    },
+    {
+     "iso3": "QAT",
+     "value": 16863.5
+    },
+    {
+     "iso3": "PAK",
+     "value": 14616.16
+    },
+    {
+     "iso3": "FRA",
+     "value": 11171.16
+    },
+    {
+     "iso3": "ARE",
+     "value": 9622.35
+    },
+    {
+     "iso3": "TUR",
+     "value": 8223.38
+    },
+    {
+     "iso3": "JOR",
+     "value": 7351.09
+    },
+    {
+     "iso3": "SYR",
+     "value": 5981.42
+    },
+    {
+     "iso3": "CHN",
+     "value": 4968.22
+    },
+    {
+     "iso3": "LBN",
+     "value": 3254.86
+    },
+    {
+     "iso3": "ITA",
+     "value": 2775.69
+    },
+    {
+     "iso3": "YEM",
+     "value": 2050.89
+    },
+    {
+     "iso3": "USA",
+     "value": 2030.61
+    },
+    {
+     "iso3": "TUN",
+     "value": 1585.7
+    },
+    {
+     "iso3": "GBR",
+     "value": 1486.85
+    },
+    {
+     "iso3": "DEU",
+     "value": 1091.76
+    },
+    {
+     "iso3": "THA",
+     "value": 685.71
+    },
+    {
+     "iso3": "JPN",
+     "value": 638.42
+    },
+    {
+     "iso3": "NGA",
+     "value": 482.46
+    },
+    {
+     "iso3": "DZA",
+     "value": 439.29
+    },
+    {
+     "iso3": "ETH",
+     "value": 376.4
+    },
+    {
+     "iso3": "BRA",
+     "value": 199.56
+    },
+    {
+     "iso3": "NLD",
+     "value": 161.9
+    },
+    {
+     "iso3": "KOR",
+     "value": 114.29
+    },
+    {
+     "iso3": "IRQ",
+     "value": 106.89
+    },
+    {
+     "iso3": "MYS",
+     "value": 69.69
+    },
+    {
+     "iso3": "IDN",
+     "value": 67.31
+    },
+    {
+     "iso3": "BHR",
+     "value": 63.81
+    },
+    {
+     "iso3": "KWT",
+     "value": 41.29
+    },
+    {
+     "iso3": "AUS",
+     "value": 17.47
+    },
+    {
+     "iso3": "TWN",
+     "value": 13.71
+    },
+    {
+     "iso3": "POL",
+     "value": 12.63
+    },
+    {
+     "iso3": "CAN",
+     "value": 0.2
+    }
+   ],
+   "total_h1_report": 1118121.89,
+   "by_country_source": "H1 2026 digest (Table 5), pre-revision; excludes crude oil",
+   "by_region": [
+    {
+     "name_en": "Industrial countries",
+     "value": 140343.41
+    },
+    {
+     "name_en": "Europe (other)",
+     "value": 8243.14
+    },
+    {
+     "name_en": "Africa - COMESA countries",
+     "value": 723805.39
+    },
+    {
+     "name_en": "Africa - other African countries",
+     "value": 23582.2
+    },
+    {
+     "name_en": "Asia (non-Arab)",
+     "value": 164996.14
+    },
+    {
+     "name_en": "Arab (Asian) countries",
+     "value": 255128.33
+    },
+    {
+     "name_en": "Western Hemisphere",
+     "value": 405.68
+    },
+    {
+     "name_en": "Other countries",
+     "value": 3890.71
+    }
+   ]
+  },
+  {
+   "q": "Q3",
+   "total": 1668115.9,
+   "by_country": null,
+   "by_country_note": "Jan-Sep 2026 digest publishes only economic/geographical groups, no individual countries",
+   "by_region": [
+    {
+     "name_en": "Industrial countries",
+     "value": 69589.14
+    },
+    {
+     "name_en": "Europe (other)",
+     "value": 4420.16
+    },
+    {
+     "name_en": "Africa - COMESA countries",
+     "value": 1215290.1
+    },
+    {
+     "name_en": "Africa - other African countries",
+     "value": 17222.13
+    },
+    {
+     "name_en": "Asia (non-Arab)",
+     "value": 189945.25
+    },
+    {
+     "name_en": "Arab (Asian) countries",
+     "value": 170402.56
+    },
+    {
+     "name_en": "Western Hemisphere",
+     "value": 221.8
+    },
+    {
+     "name_en": "Other countries",
+     "value": 1024.76
+    }
+   ]
+  }
+ ],
+ "monthly_totals": [
+  286474.28,
+  307363.44,
+  223306.56,
+  473265.76,
+  423496.16,
+  423633.08,
+  771605.31,
+  337526.95,
+  558983.64
+ ],
+ "monthly_totals_h1_report": [
+  286474.28,
+  258542.09,
+  152928.11,
+  391961.97,
+  355295.26,
+  370864.66
+ ],
+ "checks": {
+  "sum_commodities": 3805655.18,
+  "sum_countries": 1816066.37,
+  "notes": [
+   "sum of commodity values = 3,805,655.18 vs Jan-Sep total 3,805,655.18 (diff +0.00).",
+   "sum_countries (1,816,066.37) is for Jan-Jun 2026 (H1 report) and matches the H1 total 1,816,066.38 (diff -0.01); it is NOT comparable with the Jan-Sep total.",
+   "Region (group) monthly values in the Jan-Sep digest sum exactly to monthly grand totals; group x commodity table sums exactly to commodity totals (gold: COMESA 2,118,419.13 + Arab 234,735.82; crude oil: Asia 335,989.75 + Industrial 175,672.11).",
+   "Revision: Jan-Jun months in the Jan-Sep digest total 2,137,539.28 vs 1,816,066.38 in the H1 digest (+321,472.90), entirely in the Asia and Industrial groups -> consistent with crude oil being added (H1 digest shows no petroleum). Q1 total: 817,144.28 (Jan-Sep digest) vs 697,944.49 (Q1/H1 digests); Q2: 1,320,395.00 vs 1,118,121.89.",
+   "Crude oil quantity 5,443.37 printed with unit \"Barrels\"; implied ~US$94/bbl only if read as thousand barrels. Jan-Sep 2025 comparison: 450,630.68 for 6,690.68 (~US$67/bbl). Destination countries for crude oil are not published (groups only: Asia, Industrial countries).",
+   "Gold: 2,353,154.95 for 17,469.08 kg -> ~US$134.7k/kg (~US$4,190/oz). In H1 2026, gold went to Egypt 901,090.76, Oman 168,165.88, Ethiopia 34,168.94, Qatar 20,848.48, Saudi Arabia 10,920.65; UAE received none.",
+   "H1 2026 has no South Sudan row; \"Other African - unspecified others\" = 40,894.07 (mostly sesame 15,004.52 and melon seeds 25,257.21).",
+   "Q1 2026 digest summary table had value/quantity order that the extraction could not map reliably; its total 697,944.49 and country table match the H1 digest Jan-Mar columns exactly.",
+   "Saudi Arabia rows are printed in header order with total last in all tables; handled."
+  ]
+ }
+}

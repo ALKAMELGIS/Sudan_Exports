@@ -1,0 +1,2049 @@
+{
+ "year": 2005,
+ "report": "Q4 2005",
+ "period": "Jan-Dec",
+ "source_page": "https://cbos.gov.sd/ar/content/الربع-الرابع-2005",
+ "pdf_url": "https://cbos.gov.sd/sites/default/files/Digest_q4_05_0.pdf",
+ "unit": "USD thousand",
+ "total": 4824278,
+ "petroleum": 4187360,
+ "non_petroleum": 636918,
+ "by_commodity": [
+  {
+   "key": "crude_oil",
+   "name_ar": "خام البترول",
+   "name_en": "Crude oil",
+   "value": 3948318,
+   "quantity": 79243100,
+   "qty_unit": "barrel",
+   "group": "crude_oil"
+  },
+  {
+   "key": "benzine",
+   "name_ar": "بنزين",
+   "name_en": "Benzine (gasoline)",
+   "value": 220728,
+   "quantity": 480424,
+   "qty_unit": "metric ton",
+   "group": "petroleum_products"
+  },
+  {
+   "key": "lpg",
+   "name_ar": "غاز",
+   "name_en": "Light petroleum gas (LPG)",
+   "value": 9984,
+   "quantity": 30858,
+   "qty_unit": "metric ton",
+   "group": "petroleum_products"
+  },
+  {
+   "key": "naphtha",
+   "name_ar": "نافتا",
+   "name_en": "Naphtha",
+   "value": 8330,
+   "quantity": 21538,
+   "qty_unit": "metric ton",
+   "group": "petroleum_products"
+  },
+  {
+   "key": "cotton",
+   "name_ar": "قطن",
+   "name_en": "Cotton",
+   "value": 107286,
+   "quantity": 456614,
+   "qty_unit": "bale"
+  },
+  {
+   "key": "gum_arabic",
+   "name_ar": "صمغ عربي",
+   "name_en": "Gum arabic",
+   "value": 107556,
+   "quantity": 29213,
+   "qty_unit": "metric ton",
+   "note": "implied ~US$3,680/t (vs ~US$2,220/t in 2004); value confirmed by Table 6 column total and the non-petroleum sum"
+  },
+  {
+   "key": "sesame",
+   "name_ar": "سمسم",
+   "name_en": "Sesame",
+   "value": 118575,
+   "quantity": 154675,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "sugar",
+   "name_ar": "سكر",
+   "name_en": "Sugar",
+   "value": 13482,
+   "quantity": 24109,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "groundnuts",
+   "name_ar": "فول سوداني",
+   "name_en": "Groundnuts",
+   "value": 2014,
+   "quantity": 3214,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "sorghum",
+   "name_ar": "ذرة",
+   "name_en": "Sorghum (dura)",
+   "value": 492,
+   "quantity": 2336,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "livestock",
+   "name_ar": "حيوانات حية",
+   "name_en": "Livestock",
+   "value": 114875,
+   "quantity": 1466389,
+   "qty_unit": "head"
+  },
+  {
+   "key": "meat",
+   "name_ar": "لحوم",
+   "name_en": "Meat",
+   "value": 18158,
+   "quantity": 5647,
+   "qty_unit": "metric ton"
+  },
+  {
+   "key": "hides_skins",
+   "name_ar": "جلود",
+   "name_en": "Hides & skins",
+   "value": 21573,
+   "quantity": null,
+   "qty_unit": "value only"
+  },
+  {
+   "key": "gold",
+   "name_ar": "ذهب",
+   "name_en": "Gold",
+   "value": 63648,
+   "quantity": 8517.287,
+   "qty_unit": "kg",
+   "note": "printed as 8,517,287 (unit printed as grams-scale; Table 2 header says K.G.); read as grams -> 8,517 kg; implied ~US$7.5/g, far below 2005 world price - valuation basis unexplained"
+  },
+  {
+   "key": "other",
+   "name_ar": "اخرى",
+   "name_en": "Others",
+   "value": 69259,
+   "quantity": null,
+   "qty_unit": "value only"
+  }
+ ],
+ "by_country": [
+  {
+   "iso3": "CHN",
+   "name_ar": "الصين",
+   "name_en": "China",
+   "value": 3427102
+  },
+  {
+   "iso3": "JPN",
+   "name_ar": "اليابان",
+   "name_en": "Japan",
+   "value": 577528
+  },
+  {
+   "iso3": "SAU",
+   "name_ar": "السعودية",
+   "name_en": "Saudi Arabia",
+   "value": 136425
+  },
+  {
+   "iso3": "ARE",
+   "name_ar": "الامارات العربية المتحدة",
+   "name_en": "United Arab Emirates",
+   "value": 90037
+  },
+  {
+   "iso3": "EGY",
+   "name_ar": "مصر",
+   "name_en": "Egypt",
+   "value": 78692
+  },
+  {
+   "iso3": "CAN",
+   "name_ar": "كندا",
+   "name_en": "Canada",
+   "value": 63030
+  },
+  {
+   "iso3": "ETH",
+   "name_ar": "اثيوبيا",
+   "name_en": "Ethiopia",
+   "value": 55128
+  },
+  {
+   "iso3": "LBN",
+   "name_ar": "لبنان",
+   "name_en": "Lebanon",
+   "value": 42534
+  },
+  {
+   "iso3": "IDN",
+   "name_ar": "اندونيسيا",
+   "name_en": "Indonesia",
+   "value": 40077
+  },
+  {
+   "iso3": "IND",
+   "name_ar": "الهند",
+   "name_en": "India",
+   "value": 30771
+  },
+  {
+   "iso3": "DEU",
+   "name_ar": "المانيا",
+   "name_en": "Germany",
+   "value": 27282
+  },
+  {
+   "iso3": "FRA",
+   "name_ar": "فرنسا",
+   "name_en": "France",
+   "value": 26097
+  },
+  {
+   "iso3": "GBR",
+   "name_ar": "المملكة المتحدة",
+   "name_en": "United Kingdom",
+   "value": 21786
+  },
+  {
+   "iso3": "BGD",
+   "name_ar": "بنغلاديش",
+   "name_en": "Bangladesh",
+   "value": 19686
+  },
+  {
+   "iso3": "ITA",
+   "name_ar": "ايطاليا",
+   "name_en": "Italy",
+   "value": 19129
+  },
+  {
+   "iso3": "PAK",
+   "name_ar": "باكستان",
+   "name_en": "Pakistan",
+   "value": 18078
+  },
+  {
+   "iso3": "MEX",
+   "name_ar": "المكسيك",
+   "name_en": "Mexico",
+   "value": 13113
+  },
+  {
+   "iso3": "SYR",
+   "name_ar": "سوريا",
+   "name_en": "Syria",
+   "value": 12690
+  },
+  {
+   "iso3": "USA",
+   "name_ar": "الولايات المتحدة",
+   "name_en": "United States",
+   "value": 12354
+  },
+  {
+   "iso3": "PRT",
+   "name_ar": "البرتغال",
+   "name_en": "Portugal",
+   "value": 11724
+  },
+  {
+   "iso3": "YEM",
+   "name_ar": "اليمن",
+   "name_en": "Yemen",
+   "value": 10846
+  },
+  {
+   "iso3": "TUR",
+   "name_ar": "تركيا",
+   "name_en": "Turkey",
+   "value": 8049
+  },
+  {
+   "iso3": "KOR",
+   "name_ar": "كوريا الجنوبية",
+   "name_en": "South Korea",
+   "value": 7926
+  },
+  {
+   "iso3": "TUN",
+   "name_ar": "تونس",
+   "name_en": "Tunisia",
+   "value": 6021
+  },
+  {
+   "iso3": "SGP",
+   "name_ar": "سنغافورة",
+   "name_en": "Singapore",
+   "value": 5833
+  },
+  {
+   "iso3": "SWE",
+   "name_ar": "السويد",
+   "name_en": "Sweden",
+   "value": 5817
+  },
+  {
+   "iso3": "THA",
+   "name_ar": "تايلاند",
+   "name_en": "Thailand",
+   "value": 5673
+  },
+  {
+   "iso3": "NLD",
+   "name_ar": "هولندا",
+   "name_en": "Netherlands",
+   "value": 5484
+  },
+  {
+   "iso3": "BEL",
+   "name_ar": "بلجيكا",
+   "name_en": "Belgium",
+   "value": 5163
+  },
+  {
+   "iso3": "JOR",
+   "name_ar": "الاردن",
+   "name_en": "Jordan",
+   "value": 3115
+  },
+  {
+   "iso3": "ERI",
+   "name_ar": "اريتريا",
+   "name_en": "Eritrea",
+   "value": 2502
+  },
+  {
+   "iso3": "KEN",
+   "name_ar": "كينيا",
+   "name_en": "Kenya",
+   "value": 2215
+  },
+  {
+   "iso3": "POL",
+   "name_ar": "بولندا",
+   "name_en": "Poland",
+   "value": 2077
+  },
+  {
+   "iso3": "IRL",
+   "name_ar": "ايرلندا",
+   "name_en": "Ireland",
+   "value": 1914
+  },
+  {
+   "iso3": "TWN",
+   "name_ar": "تايوان",
+   "name_en": "Taiwan",
+   "value": 1748
+  },
+  {
+   "iso3": "GRC",
+   "name_ar": "اليونان",
+   "name_en": "Greece",
+   "value": 1686
+  },
+  {
+   "iso3": "LBY",
+   "name_ar": "ليبيا",
+   "name_en": "Libya",
+   "value": 1616
+  },
+  {
+   "iso3": "KWT",
+   "name_ar": "الكويت",
+   "name_en": "Kuwait",
+   "value": 1556
+  },
+  {
+   "iso3": "HKG",
+   "name_ar": "هونج كونج",
+   "name_en": "Hong Kong",
+   "value": 1423
+  },
+  {
+   "iso3": "ESP",
+   "name_ar": "اسبانيا",
+   "name_en": "Spain",
+   "value": 1384
+  },
+  {
+   "iso3": "FIN",
+   "name_ar": "فنلندا",
+   "name_en": "Finland",
+   "value": 1123
+  },
+  {
+   "iso3": "DZA",
+   "name_ar": "الجزائر",
+   "name_en": "Algeria",
+   "value": 732
+  },
+  {
+   "iso3": "ROU",
+   "name_ar": "رومانيا",
+   "name_en": "Romania",
+   "value": 640
+  },
+  {
+   "iso3": "RUS",
+   "name_ar": "روسيا",
+   "name_en": "Russia",
+   "value": 624
+  },
+  {
+   "iso3": "QAT",
+   "name_ar": "قطر",
+   "name_en": "Qatar",
+   "value": 398
+  },
+  {
+   "iso3": "DNK",
+   "name_ar": "الدنمارك",
+   "name_en": "Denmark",
+   "value": 244
+  },
+  {
+   "iso3": "BGR",
+   "name_ar": "بلغاريا",
+   "name_en": "Bulgaria",
+   "value": 69
+  },
+  {
+   "iso3": "MAR",
+   "name_ar": "المغرب",
+   "name_en": "Morocco",
+   "value": 57
+  },
+  {
+   "iso3": "CHE",
+   "name_ar": "سويسرا",
+   "name_en": "Switzerland",
+   "value": 23
+  },
+  {
+   "iso3": "MDG",
+   "name_ar": "مدغشقر",
+   "name_en": "Madagascar",
+   "value": 11
+  },
+  {
+   "iso3": "NGA",
+   "name_ar": "نيجيريا",
+   "name_en": "Nigeria",
+   "value": 11
+  },
+  {
+   "iso3": "CYP",
+   "name_ar": "قبرص",
+   "name_en": "Cyprus",
+   "value": 8
+  },
+  {
+   "iso3": "HUN",
+   "name_ar": "المجر",
+   "name_en": "Hungary",
+   "value": 7
+  }
+ ],
+ "other_countries_value": 15020,
+ "regions": [
+  {
+   "key": "industrial",
+   "name_en": "Industrial countries",
+   "name_ar": "الدول الصناعية",
+   "value": 781768
+  },
+  {
+   "key": "other_europe",
+   "name_en": "Other Europe (developing)",
+   "name_ar": "دول اوربية اخرى",
+   "value": 11499
+  },
+  {
+   "key": "comesa",
+   "name_en": "COMESA countries",
+   "name_ar": "دول الكوميسا",
+   "value": 138548
+  },
+  {
+   "key": "other_africa",
+   "name_en": "Other African countries",
+   "name_ar": "دول افريقية اخرى",
+   "value": 7007
+  },
+  {
+   "key": "africa",
+   "name_en": "Africa total (COMESA + other African)",
+   "name_ar": "افريقيا",
+   "value": 145555
+  },
+  {
+   "key": "asia",
+   "name_en": "Asia",
+   "name_ar": "آسيا",
+   "value": 3573038
+  },
+  {
+   "key": "middle_east",
+   "name_en": "Middle East (Arab countries)",
+   "name_ar": "الشرق الاوسط",
+   "value": 299217
+  },
+  {
+   "key": "wh",
+   "name_en": "Western Hemisphere",
+   "name_ar": "نصف الكرة الغربي",
+   "value": 13113
+  },
+  {
+   "key": "other_countries",
+   "name_en": "Other countries",
+   "name_ar": "اقطار اخرى",
+   "value": 88
+  }
+ ],
+ "country_commodity": [
+  {
+   "iso3": "BEL",
+   "key": "cotton",
+   "value": 25
+  },
+  {
+   "iso3": "BEL",
+   "key": "gum_arabic",
+   "value": 4278
+  },
+  {
+   "iso3": "BEL",
+   "key": "sesame",
+   "value": 399
+  },
+  {
+   "iso3": "BEL",
+   "key": "other",
+   "value": 461
+  },
+  {
+   "iso3": "CAN",
+   "key": "gold",
+   "value": 62978
+  },
+  {
+   "iso3": "CAN",
+   "key": "sesame",
+   "value": 52
+  },
+  {
+   "iso3": "DNK",
+   "key": "gum_arabic",
+   "value": 244
+  },
+  {
+   "iso3": "FIN",
+   "key": "gum_arabic",
+   "value": 834
+  },
+  {
+   "iso3": "FIN",
+   "key": "other",
+   "value": 289
+  },
+  {
+   "iso3": "FRA",
+   "key": "gum_arabic",
+   "value": 26013
+  },
+  {
+   "iso3": "FRA",
+   "key": "sesame",
+   "value": 45
+  },
+  {
+   "iso3": "FRA",
+   "key": "other",
+   "value": 39
+  },
+  {
+   "iso3": "DEU",
+   "key": "cotton",
+   "value": 7481
+  },
+  {
+   "iso3": "DEU",
+   "key": "gum_arabic",
+   "value": 13199
+  },
+  {
+   "iso3": "DEU",
+   "key": "sesame",
+   "value": 61
+  },
+  {
+   "iso3": "DEU",
+   "key": "hides_skins",
+   "value": 569
+  },
+  {
+   "iso3": "DEU",
+   "key": "other",
+   "value": 5972
+  },
+  {
+   "iso3": "GRC",
+   "key": "sesame",
+   "value": 1660
+  },
+  {
+   "iso3": "GRC",
+   "key": "other",
+   "value": 26
+  },
+  {
+   "iso3": "IRL",
+   "key": "cotton",
+   "value": 52
+  },
+  {
+   "iso3": "IRL",
+   "key": "other",
+   "value": 1862
+  },
+  {
+   "iso3": "ITA",
+   "key": "cotton",
+   "value": 1429
+  },
+  {
+   "iso3": "ITA",
+   "key": "gum_arabic",
+   "value": 11142
+  },
+  {
+   "iso3": "ITA",
+   "key": "sesame",
+   "value": 97
+  },
+  {
+   "iso3": "ITA",
+   "key": "hides_skins",
+   "value": 1076
+  },
+  {
+   "iso3": "ITA",
+   "key": "other",
+   "value": 5385
+  },
+  {
+   "iso3": "JPN",
+   "key": "petroleum",
+   "value": 566735
+  },
+  {
+   "iso3": "JPN",
+   "key": "cotton",
+   "value": 1160
+  },
+  {
+   "iso3": "JPN",
+   "key": "gum_arabic",
+   "value": 5923
+  },
+  {
+   "iso3": "JPN",
+   "key": "sesame",
+   "value": 3010
+  },
+  {
+   "iso3": "JPN",
+   "key": "other",
+   "value": 700
+  },
+  {
+   "iso3": "NLD",
+   "key": "petroleum",
+   "value": 2538
+  },
+  {
+   "iso3": "NLD",
+   "key": "sesame",
+   "value": 314
+  },
+  {
+   "iso3": "NLD",
+   "key": "groundnuts",
+   "value": 1850
+  },
+  {
+   "iso3": "NLD",
+   "key": "other",
+   "value": 782
+  },
+  {
+   "iso3": "PRT",
+   "key": "cotton",
+   "value": 408
+  },
+  {
+   "iso3": "PRT",
+   "key": "other",
+   "value": 11316
+  },
+  {
+   "iso3": "ESP",
+   "key": "cotton",
+   "value": 558
+  },
+  {
+   "iso3": "ESP",
+   "key": "hides_skins",
+   "value": 178
+  },
+  {
+   "iso3": "ESP",
+   "key": "other",
+   "value": 648
+  },
+  {
+   "iso3": "SWE",
+   "key": "gum_arabic",
+   "value": 5810
+  },
+  {
+   "iso3": "SWE",
+   "key": "other",
+   "value": 7
+  },
+  {
+   "iso3": "CHE",
+   "key": "gum_arabic",
+   "value": 23
+  },
+  {
+   "iso3": "GBR",
+   "key": "gum_arabic",
+   "value": 18176
+  },
+  {
+   "iso3": "GBR",
+   "key": "sesame",
+   "value": 416
+  },
+  {
+   "iso3": "GBR",
+   "key": "groundnuts",
+   "value": 40
+  },
+  {
+   "iso3": "GBR",
+   "key": "hides_skins",
+   "value": 6
+  },
+  {
+   "iso3": "GBR",
+   "key": "other",
+   "value": 3148
+  },
+  {
+   "iso3": "USA",
+   "key": "gum_arabic",
+   "value": 12354
+  },
+  {
+   "iso3": "BGR",
+   "key": "groundnuts",
+   "value": 49
+  },
+  {
+   "iso3": "BGR",
+   "key": "other",
+   "value": 20
+  },
+  {
+   "iso3": "CYP",
+   "key": "other",
+   "value": 8
+  },
+  {
+   "iso3": "HUN",
+   "key": "gum_arabic",
+   "value": 7
+  },
+  {
+   "iso3": "POL",
+   "key": "sesame",
+   "value": 1539
+  },
+  {
+   "iso3": "POL",
+   "key": "other",
+   "value": 538
+  },
+  {
+   "iso3": "ROU",
+   "key": "gum_arabic",
+   "value": 640
+  },
+  {
+   "iso3": "RUS",
+   "key": "other",
+   "value": 624
+  },
+  {
+   "iso3": "TUR",
+   "key": "cotton",
+   "value": 73
+  },
+  {
+   "iso3": "TUR",
+   "key": "gum_arabic",
+   "value": 473
+  },
+  {
+   "iso3": "TUR",
+   "key": "sesame",
+   "value": 4573
+  },
+  {
+   "iso3": "TUR",
+   "key": "hides_skins",
+   "value": 2016
+  },
+  {
+   "iso3": "TUR",
+   "key": "other",
+   "value": 914
+  },
+  {
+   "iso3": "OTHER_EUROPE",
+   "key": "other",
+   "value": 25,
+   "name_en": "Other Europe (unspecified, \"اخرى\")"
+  },
+  {
+   "iso3": "EGY",
+   "key": "cotton",
+   "value": 31626
+  },
+  {
+   "iso3": "EGY",
+   "key": "gum_arabic",
+   "value": 108
+  },
+  {
+   "iso3": "EGY",
+   "key": "sesame",
+   "value": 25305
+  },
+  {
+   "iso3": "EGY",
+   "key": "groundnuts",
+   "value": 67
+  },
+  {
+   "iso3": "EGY",
+   "key": "livestock",
+   "value": 10513
+  },
+  {
+   "iso3": "EGY",
+   "key": "meat",
+   "value": 1229
+  },
+  {
+   "iso3": "EGY",
+   "key": "hides_skins",
+   "value": 1663
+  },
+  {
+   "iso3": "EGY",
+   "key": "other",
+   "value": 8181
+  },
+  {
+   "iso3": "ERI",
+   "key": "livestock",
+   "value": 2135
+  },
+  {
+   "iso3": "ERI",
+   "key": "other",
+   "value": 368
+  },
+  {
+   "iso3": "ETH",
+   "key": "petroleum",
+   "value": 54572
+  },
+  {
+   "iso3": "ETH",
+   "key": "other",
+   "value": 556
+  },
+  {
+   "iso3": "KEN",
+   "key": "other",
+   "value": 2215
+  },
+  {
+   "iso3": "MDG",
+   "key": "other",
+   "value": 11
+  },
+  {
+   "iso3": "DZA",
+   "key": "sesame",
+   "value": 726
+  },
+  {
+   "iso3": "DZA",
+   "key": "other",
+   "value": 6
+  },
+  {
+   "iso3": "MAR",
+   "key": "cotton",
+   "value": 57
+  },
+  {
+   "iso3": "NGA",
+   "key": "other",
+   "value": 11
+  },
+  {
+   "iso3": "TUN",
+   "key": "sesame",
+   "value": 5945
+  },
+  {
+   "iso3": "TUN",
+   "key": "other",
+   "value": 76
+  },
+  {
+   "iso3": "OTHER_AFRICA",
+   "key": "hides_skins",
+   "value": 2,
+   "name_en": "Other African (unspecified, \"اخرى\")"
+  },
+  {
+   "iso3": "OTHER_AFRICA",
+   "key": "other",
+   "value": 184,
+   "name_en": "Other African (unspecified, \"اخرى\")"
+  },
+  {
+   "iso3": "BGD",
+   "key": "cotton",
+   "value": 19686
+  },
+  {
+   "iso3": "CHN",
+   "key": "petroleum",
+   "value": 3385817
+  },
+  {
+   "iso3": "CHN",
+   "key": "cotton",
+   "value": 11935
+  },
+  {
+   "iso3": "CHN",
+   "key": "gum_arabic",
+   "value": 301
+  },
+  {
+   "iso3": "CHN",
+   "key": "sesame",
+   "value": 24175
+  },
+  {
+   "iso3": "CHN",
+   "key": "hides_skins",
+   "value": 1888
+  },
+  {
+   "iso3": "CHN",
+   "key": "other",
+   "value": 2987
+  },
+  {
+   "iso3": "HKG",
+   "key": "cotton",
+   "value": 735
+  },
+  {
+   "iso3": "HKG",
+   "key": "hides_skins",
+   "value": 667
+  },
+  {
+   "iso3": "HKG",
+   "key": "other",
+   "value": 20
+  },
+  {
+   "iso3": "IND",
+   "key": "cotton",
+   "value": 12252
+  },
+  {
+   "iso3": "IND",
+   "key": "gum_arabic",
+   "value": 1511
+  },
+  {
+   "iso3": "IND",
+   "key": "sesame",
+   "value": 506
+  },
+  {
+   "iso3": "IND",
+   "key": "hides_skins",
+   "value": 1455
+  },
+  {
+   "iso3": "IND",
+   "key": "other",
+   "value": 15047
+  },
+  {
+   "iso3": "IDN",
+   "key": "petroleum",
+   "value": 38546
+  },
+  {
+   "iso3": "IDN",
+   "key": "cotton",
+   "value": 1531
+  },
+  {
+   "iso3": "PAK",
+   "key": "cotton",
+   "value": 11025
+  },
+  {
+   "iso3": "PAK",
+   "key": "hides_skins",
+   "value": 6975
+  },
+  {
+   "iso3": "PAK",
+   "key": "other",
+   "value": 78
+  },
+  {
+   "iso3": "SGP",
+   "key": "petroleum",
+   "value": 5791
+  },
+  {
+   "iso3": "SGP",
+   "key": "hides_skins",
+   "value": 5
+  },
+  {
+   "iso3": "SGP",
+   "key": "other",
+   "value": 37
+  },
+  {
+   "iso3": "KOR",
+   "key": "gum_arabic",
+   "value": 367
+  },
+  {
+   "iso3": "KOR",
+   "key": "sesame",
+   "value": 7559
+  },
+  {
+   "iso3": "TWN",
+   "key": "cotton",
+   "value": 1478
+  },
+  {
+   "iso3": "TWN",
+   "key": "gum_arabic",
+   "value": 268
+  },
+  {
+   "iso3": "TWN",
+   "key": "other",
+   "value": 2
+  },
+  {
+   "iso3": "THA",
+   "key": "cotton",
+   "value": 5673
+  },
+  {
+   "iso3": "OTHER_ASIA",
+   "key": "petroleum",
+   "value": 14115,
+   "name_en": "Other Asia (unspecified, \"اخرى\")"
+  },
+  {
+   "iso3": "OTHER_ASIA",
+   "key": "other",
+   "value": 606,
+   "name_en": "Other Asia (unspecified, \"اخرى\")"
+  },
+  {
+   "iso3": "JOR",
+   "key": "sesame",
+   "value": 2311
+  },
+  {
+   "iso3": "JOR",
+   "key": "groundnuts",
+   "value": 8
+  },
+  {
+   "iso3": "JOR",
+   "key": "meat",
+   "value": 366
+  },
+  {
+   "iso3": "JOR",
+   "key": "hides_skins",
+   "value": 25
+  },
+  {
+   "iso3": "JOR",
+   "key": "other",
+   "value": 405
+  },
+  {
+   "iso3": "KWT",
+   "key": "sesame",
+   "value": 1171
+  },
+  {
+   "iso3": "KWT",
+   "key": "livestock",
+   "value": 353
+  },
+  {
+   "iso3": "KWT",
+   "key": "other",
+   "value": 32
+  },
+  {
+   "iso3": "LBN",
+   "key": "petroleum",
+   "value": 28621
+  },
+  {
+   "iso3": "LBN",
+   "key": "sesame",
+   "value": 10976
+  },
+  {
+   "iso3": "LBN",
+   "key": "hides_skins",
+   "value": 2328
+  },
+  {
+   "iso3": "LBN",
+   "key": "other",
+   "value": 609
+  },
+  {
+   "iso3": "LBY",
+   "key": "sesame",
+   "value": 459
+  },
+  {
+   "iso3": "LBY",
+   "key": "hides_skins",
+   "value": 345
+  },
+  {
+   "iso3": "LBY",
+   "key": "other",
+   "value": 812
+  },
+  {
+   "iso3": "QAT",
+   "key": "sesame",
+   "value": 20
+  },
+  {
+   "iso3": "QAT",
+   "key": "livestock",
+   "value": 14
+  },
+  {
+   "iso3": "QAT",
+   "key": "meat",
+   "value": 324
+  },
+  {
+   "iso3": "QAT",
+   "key": "other",
+   "value": 40
+  },
+  {
+   "iso3": "SAU",
+   "key": "sesame",
+   "value": 16918
+  },
+  {
+   "iso3": "SAU",
+   "key": "livestock",
+   "value": 101645
+  },
+  {
+   "iso3": "SAU",
+   "key": "meat",
+   "value": 14329
+  },
+  {
+   "iso3": "SAU",
+   "key": "hides_skins",
+   "value": 1319
+  },
+  {
+   "iso3": "SAU",
+   "key": "other",
+   "value": 2214
+  },
+  {
+   "iso3": "SYR",
+   "key": "sesame",
+   "value": 9445
+  },
+  {
+   "iso3": "SYR",
+   "key": "livestock",
+   "value": 101
+  },
+  {
+   "iso3": "SYR",
+   "key": "hides_skins",
+   "value": 629
+  },
+  {
+   "iso3": "SYR",
+   "key": "other",
+   "value": 2515
+  },
+  {
+   "iso3": "ARE",
+   "key": "petroleum",
+   "value": 83282
+  },
+  {
+   "iso3": "ARE",
+   "key": "cotton",
+   "value": 102
+  },
+  {
+   "iso3": "ARE",
+   "key": "sesame",
+   "value": 626
+  },
+  {
+   "iso3": "ARE",
+   "key": "gold",
+   "value": 670
+  },
+  {
+   "iso3": "ARE",
+   "key": "livestock",
+   "value": 114
+  },
+  {
+   "iso3": "ARE",
+   "key": "meat",
+   "value": 1910
+  },
+  {
+   "iso3": "ARE",
+   "key": "hides_skins",
+   "value": 427
+  },
+  {
+   "iso3": "ARE",
+   "key": "other",
+   "value": 2906
+  },
+  {
+   "iso3": "YEM",
+   "key": "petroleum",
+   "value": 7343
+  },
+  {
+   "iso3": "YEM",
+   "key": "sesame",
+   "value": 267
+  },
+  {
+   "iso3": "YEM",
+   "key": "other",
+   "value": 3236
+  },
+  {
+   "iso3": "MEX",
+   "key": "gum_arabic",
+   "value": 5885
+  },
+  {
+   "iso3": "MEX",
+   "key": "other",
+   "value": 7228
+  },
+  {
+   "iso3": "OTHER_COUNTRIES",
+   "key": "other",
+   "value": 88,
+   "name_en": "Other countries (\"اقطار اخرى\")"
+  }
+ ],
+ "country_commodity_note": "From Table 6 (Exports by Country & Commodity, Jan-Dec 2005). Columns: petroleum (crude + products combined), cotton, gum_arabic, sesame, groundnuts, cake_meal (zero in 2005), gold, livestock, meat, hides_skins, other (Table 6 'other' 83,233 = A-1 others 69,259 + sugar 13,482 + sorghum 492). Pseudo iso3 OTHER_* = unspecified 'other' rows.",
+ "quarters": [
+  {
+   "q": "Q1",
+   "months": "Jan-Mar",
+   "total": 1037798,
+   "by_country": [
+    {
+     "iso3": "CHN",
+     "value": 850140
+    },
+    {
+     "iso3": "SAU",
+     "value": 38462
+    },
+    {
+     "iso3": "IDN",
+     "value": 34378
+    },
+    {
+     "iso3": "EGY",
+     "value": 23841
+    },
+    {
+     "iso3": "CAN",
+     "value": 14959
+    },
+    {
+     "iso3": "PRT",
+     "value": 11270
+    },
+    {
+     "iso3": "DEU",
+     "value": 9421
+    },
+    {
+     "iso3": "IND",
+     "value": 8494
+    },
+    {
+     "iso3": "LBN",
+     "value": 6563
+    },
+    {
+     "iso3": "ETH",
+     "value": 5788
+    },
+    {
+     "iso3": "FRA",
+     "value": 5289
+    },
+    {
+     "iso3": "BGD",
+     "value": 4610
+    },
+    {
+     "iso3": "GBR",
+     "value": 3168
+    },
+    {
+     "iso3": "TUR",
+     "value": 2975
+    },
+    {
+     "iso3": "PAK",
+     "value": 2821
+    },
+    {
+     "iso3": "SWE",
+     "value": 2428
+    },
+    {
+     "iso3": "JPN",
+     "value": 2297
+    },
+    {
+     "iso3": "SYR",
+     "value": 1961
+    },
+    {
+     "iso3": "KOR",
+     "value": 1919
+    },
+    {
+     "iso3": "ITA",
+     "value": 1682
+    },
+    {
+     "iso3": "MEX",
+     "value": 1437
+    },
+    {
+     "iso3": "THA",
+     "value": 1368
+    },
+    {
+     "iso3": "ERI",
+     "value": 1334
+    },
+    {
+     "iso3": "NLD",
+     "value": 1255
+    },
+    {
+     "iso3": "ARE",
+     "value": 1091
+    },
+    {
+     "iso3": "BEL",
+     "value": 1044
+    },
+    {
+     "iso3": "USA",
+     "value": 800
+    },
+    {
+     "iso3": "YEM",
+     "value": 782
+    },
+    {
+     "iso3": "JOR",
+     "value": 637
+    },
+    {
+     "iso3": "FIN",
+     "value": 517
+    },
+    {
+     "iso3": "TWN",
+     "value": 439
+    },
+    {
+     "iso3": "QAT",
+     "value": 291
+    },
+    {
+     "iso3": "HKG",
+     "value": 243
+    },
+    {
+     "iso3": "TUN",
+     "value": 226
+    },
+    {
+     "iso3": "DZA",
+     "value": 171
+    },
+    {
+     "iso3": "LBY",
+     "value": 138
+    },
+    {
+     "iso3": "POL",
+     "value": 119
+    },
+    {
+     "iso3": "KWT",
+     "value": 116
+    },
+    {
+     "iso3": "GRC",
+     "value": 104
+    },
+    {
+     "iso3": "BGR",
+     "value": 46
+    },
+    {
+     "iso3": "NGA",
+     "value": 11
+    }
+   ],
+   "sum_listed_countries": 1044635
+  },
+  {
+   "q": "Q2",
+   "months": "Apr-Jun",
+   "total": 1270018,
+   "by_country": [
+    {
+     "iso3": "CHN",
+     "value": 884449
+    },
+    {
+     "iso3": "JPN",
+     "value": 180708
+    },
+    {
+     "iso3": "SAU",
+     "value": 28140
+    },
+    {
+     "iso3": "LBN",
+     "value": 27155
+    },
+    {
+     "iso3": "EGY",
+     "value": 19229
+    },
+    {
+     "iso3": "CAN",
+     "value": 16417
+    },
+    {
+     "iso3": "ARE",
+     "value": 16114
+    },
+    {
+     "iso3": "ETH",
+     "value": 10969
+    },
+    {
+     "iso3": "YEM",
+     "value": 8981
+    },
+    {
+     "iso3": "IND",
+     "value": 7643
+    },
+    {
+     "iso3": "MEX",
+     "value": 7058
+    },
+    {
+     "iso3": "GBR",
+     "value": 6682
+    },
+    {
+     "iso3": "FRA",
+     "value": 6680
+    },
+    {
+     "iso3": "DEU",
+     "value": 6335
+    },
+    {
+     "iso3": "BGD",
+     "value": 4985
+    },
+    {
+     "iso3": "USA",
+     "value": 4976
+    },
+    {
+     "iso3": "SYR",
+     "value": 4891
+    },
+    {
+     "iso3": "IDN",
+     "value": 4168
+    },
+    {
+     "iso3": "ITA",
+     "value": 3725
+    },
+    {
+     "iso3": "PAK",
+     "value": 3630
+    },
+    {
+     "iso3": "NLD",
+     "value": 3256
+    },
+    {
+     "iso3": "TUN",
+     "value": 2634
+    },
+    {
+     "iso3": "SWE",
+     "value": 2091
+    },
+    {
+     "iso3": "BEL",
+     "value": 1846
+    },
+    {
+     "iso3": "KEN",
+     "value": 1289
+    },
+    {
+     "iso3": "THA",
+     "value": 1269
+    },
+    {
+     "iso3": "KWT",
+     "value": 897
+    },
+    {
+     "iso3": "POL",
+     "value": 844
+    },
+    {
+     "iso3": "TUR",
+     "value": 705
+    },
+    {
+     "iso3": "LBY",
+     "value": 663
+    },
+    {
+     "iso3": "FIN",
+     "value": 606
+    },
+    {
+     "iso3": "RUS",
+     "value": 560
+    },
+    {
+     "iso3": "JOR",
+     "value": 553
+    },
+    {
+     "iso3": "TWN",
+     "value": 514
+    },
+    {
+     "iso3": "ROU",
+     "value": 348
+    },
+    {
+     "iso3": "KOR",
+     "value": 227
+    },
+    {
+     "iso3": "PRT",
+     "value": 190
+    },
+    {
+     "iso3": "DZA",
+     "value": 183
+    },
+    {
+     "iso3": "ERI",
+     "value": 173
+    },
+    {
+     "iso3": "HKG",
+     "value": 165
+    },
+    {
+     "iso3": "GRC",
+     "value": 128
+    },
+    {
+     "iso3": "ESP",
+     "value": 98
+    },
+    {
+     "iso3": "QAT",
+     "value": 74
+    }
+   ],
+   "sum_listed_countries": 1272248
+  },
+  {
+   "q": "Q3",
+   "months": "Jul-Sep",
+   "total": 1321866,
+   "by_country": [
+    {
+     "iso3": "CHN",
+     "value": 917385
+    },
+    {
+     "iso3": "JPN",
+     "value": 213372
+    },
+    {
+     "iso3": "ARE",
+     "value": 29135
+    },
+    {
+     "iso3": "SAU",
+     "value": 27120
+    },
+    {
+     "iso3": "EGY",
+     "value": 20010
+    },
+    {
+     "iso3": "CAN",
+     "value": 17881
+    },
+    {
+     "iso3": "FRA",
+     "value": 10085
+    },
+    {
+     "iso3": "GBR",
+     "value": 9402
+    },
+    {
+     "iso3": "ETH",
+     "value": 8840
+    },
+    {
+     "iso3": "IND",
+     "value": 8304
+    },
+    {
+     "iso3": "ITA",
+     "value": 7529
+    },
+    {
+     "iso3": "DEU",
+     "value": 5908
+    },
+    {
+     "iso3": "BGD",
+     "value": 5112
+    },
+    {
+     "iso3": "KOR",
+     "value": 4842
+    },
+    {
+     "iso3": "LBN",
+     "value": 4174
+    },
+    {
+     "iso3": "USA",
+     "value": 3485
+    },
+    {
+     "iso3": "PAK",
+     "value": 2790
+    },
+    {
+     "iso3": "TUN",
+     "value": 2094
+    },
+    {
+     "iso3": "SYR",
+     "value": 2057
+    },
+    {
+     "iso3": "TUR",
+     "value": 1814
+    },
+    {
+     "iso3": "BEL",
+     "value": 1770
+    },
+    {
+     "iso3": "THA",
+     "value": 1372
+    },
+    {
+     "iso3": "MEX",
+     "value": 1351
+    },
+    {
+     "iso3": "JOR",
+     "value": 1105
+    },
+    {
+     "iso3": "KEN",
+     "value": 924
+    },
+    {
+     "iso3": "SWE",
+     "value": 872
+    },
+    {
+     "iso3": "POL",
+     "value": 762
+    },
+    {
+     "iso3": "YEM",
+     "value": 586
+    },
+    {
+     "iso3": "KWT",
+     "value": 543
+    },
+    {
+     "iso3": "IDN",
+     "value": 515
+    },
+    {
+     "iso3": "LBY",
+     "value": 345
+    },
+    {
+     "iso3": "DZA",
+     "value": 307
+    },
+    {
+     "iso3": "TWN",
+     "value": 300
+    },
+    {
+     "iso3": "ROU",
+     "value": 292
+    },
+    {
+     "iso3": "GRC",
+     "value": 276
+    },
+    {
+     "iso3": "HKG",
+     "value": 185
+    },
+    {
+     "iso3": "ESP",
+     "value": 157
+    },
+    {
+     "iso3": "NLD",
+     "value": 146
+    },
+    {
+     "iso3": "PRT",
+     "value": 118
+    },
+    {
+     "iso3": "MAR",
+     "value": 57
+    },
+    {
+     "iso3": "ERI",
+     "value": 55
+    },
+    {
+     "iso3": "RUS",
+     "value": 50
+    },
+    {
+     "iso3": "IRL",
+     "value": 26
+    },
+    {
+     "iso3": "MDG",
+     "value": 11
+    },
+    {
+     "iso3": "QAT",
+     "value": 11
+    }
+   ],
+   "sum_listed_countries": 1313475
+  },
+  {
+   "q": "Q4",
+   "months": "Oct-Dec",
+   "total": 1194596,
+   "by_country": [
+    {
+     "iso3": "CHN",
+     "value": 775128
+    },
+    {
+     "iso3": "JPN",
+     "value": 181151
+    },
+    {
+     "iso3": "ARE",
+     "value": 43697
+    },
+    {
+     "iso3": "SAU",
+     "value": 42703
+    },
+    {
+     "iso3": "ETH",
+     "value": 29531
+    },
+    {
+     "iso3": "EGY",
+     "value": 15612
+    },
+    {
+     "iso3": "CAN",
+     "value": 13773
+    },
+    {
+     "iso3": "PAK",
+     "value": 8837
+    },
+    {
+     "iso3": "IND",
+     "value": 6330
+    },
+    {
+     "iso3": "ITA",
+     "value": 6193
+    },
+    {
+     "iso3": "DEU",
+     "value": 5618
+    },
+    {
+     "iso3": "BGD",
+     "value": 4979
+    },
+    {
+     "iso3": "LBN",
+     "value": 4642
+    },
+    {
+     "iso3": "FRA",
+     "value": 4043
+    },
+    {
+     "iso3": "SYR",
+     "value": 3781
+    },
+    {
+     "iso3": "MEX",
+     "value": 3267
+    },
+    {
+     "iso3": "USA",
+     "value": 3093
+    },
+    {
+     "iso3": "TUR",
+     "value": 2555
+    },
+    {
+     "iso3": "GBR",
+     "value": 2534
+    },
+    {
+     "iso3": "IRL",
+     "value": 1888
+    },
+    {
+     "iso3": "THA",
+     "value": 1664
+    },
+    {
+     "iso3": "GRC",
+     "value": 1178
+    },
+    {
+     "iso3": "ESP",
+     "value": 1129
+    },
+    {
+     "iso3": "TUN",
+     "value": 1067
+    },
+    {
+     "iso3": "IDN",
+     "value": 1016
+    },
+    {
+     "iso3": "ERI",
+     "value": 940
+    },
+    {
+     "iso3": "KOR",
+     "value": 938
+    },
+    {
+     "iso3": "HKG",
+     "value": 830
+    },
+    {
+     "iso3": "NLD",
+     "value": 827
+    },
+    {
+     "iso3": "JOR",
+     "value": 820
+    },
+    {
+     "iso3": "BEL",
+     "value": 503
+    },
+    {
+     "iso3": "YEM",
+     "value": 497
+    },
+    {
+     "iso3": "TWN",
+     "value": 495
+    },
+    {
+     "iso3": "LBY",
+     "value": 470
+    },
+    {
+     "iso3": "SWE",
+     "value": 426
+    },
+    {
+     "iso3": "POL",
+     "value": 352
+    },
+    {
+     "iso3": "DNK",
+     "value": 244
+    },
+    {
+     "iso3": "PRT",
+     "value": 146
+    },
+    {
+     "iso3": "DZA",
+     "value": 71
+    },
+    {
+     "iso3": "BGR",
+     "value": 23
+    },
+    {
+     "iso3": "QAT",
+     "value": 22
+    },
+    {
+     "iso3": "RUS",
+     "value": 14
+    },
+    {
+     "iso3": "KEN",
+     "value": 2
+    }
+   ],
+   "sum_listed_countries": 1173029
+  }
+ ],
+ "quarters_note": "Quarter totals = sums of monthly totals in the front table (Jan and Mar marked 'adjusted'). Per-country quarters are PROVISIONAL: computed by WebFetch's model from the Table 5 monthly columns (which extract in reverse month order; quarters re-ordered so they reconcile with the grand-total quarters); each country's four quarters add to its annual total, but group-subtotal quarters did not always equal the sum of their rows (COMESA Q4, Asia Q3/Q4, Middle East Q3 in calendar terms), so individual quarter splits may be shifted between months. Singapore, Switzerland, Cyprus, Hungary and 'other' rows omitted (unreadable).",
+ "checks": {
+  "sum_commodities": 4824278,
+  "sum_countries": 4824278,
+  "notes": [
+   "Commodity rows sum to 4,824,278 vs total 4,824,278 (diff 0). Petroleum rows = 4,187,360 = printed petroleum 4,187,360; non-petroleum rows = 636,918 = printed 636,918. Crude implied US$49.8/bbl.",
+   "Country rows + unspecified 'other' rows (15,020) = 4,824,278 vs 4,824,278 (diff 0).",
+   "Table 6 country x commodity cells sum to 4,824,279 (1 above total). Every commodity column reconciles exactly with the printed Table 6 grand-total row except 'other' (+1). Rounding differences of 1 between Table 5 and Table 6 rows: China 3,427,102 vs 3,427,103; Hong Kong 1,423 vs 1,422; Eritrea 2,502 vs 2,503; COMESA 138,548 vs 138,549; Middle East 299,217 vs 299,216.",
+   "Text extraction misaligned several Table 6 rows (e.g., Taiwan, Mexico, Thailand); cells were assigned so that each block subtotal and each commodity column reconciles: Taiwan = cotton 1,478 + gum 268 + other 2; Mexico = gum arabic 5,885 + other 7,228.",
+   "Quarter per-country sums (listed countries): Q1 1,044,635 of 1,037,798, Q2 1,272,248 of 1,270,018, Q3 1,313,475 of 1,321,866, Q4 1,173,029 of 1,194,596."
+  ]
+ }
+}

@@ -1,0 +1,894 @@
+{
+ "year": 2011,
+ "report": "Q4 2011",
+ "period": "Jan-Dec",
+ "source_page": "https://cbos.gov.sd/ar/content/الربع-الرابع-2011",
+ "pdf_url": "https://cbos.gov.sd/sites/default/files/digest_q4_11_0.pdf",
+ "unit": "USD thousand",
+ "total": 9688841,
+ "petroleum": 7304362,
+ "non_petroleum": 2384479,
+ "by_commodity": [
+  {
+   "key": "crude_oil",
+   "name_ar": "نفط خام",
+   "name_en": "Crude oil",
+   "value": 7003502,
+   "quantity": 71532694,
+   "qty_unit": "barrel",
+   "note": "Columns printed swapped in extraction (qty 7,003,502 / value 71,532,694); corrected - implied ~$97.9/bbl; chart p.9 plots 7,003.5 (US$ m)."
+  },
+  {
+   "key": "petroleum_products",
+   "name_ar": "مشتقات بترولية",
+   "name_en": "Petroleum products",
+   "value": 300860,
+   "quantity": null,
+   "qty_unit": null,
+   "note": "benzine 272,831 (247,083 t), gas light 9,428 (7,308 t), F/O & HCGO 18,070 (37,163 t), other 531. Crude + products = 7,304,362 = petroleum total exactly."
+  },
+  {
+   "key": "gold",
+   "name_ar": "ذهب",
+   "name_en": "Gold",
+   "value": 1441680,
+   "quantity": 23739,
+   "qty_unit": "kg",
+   "note": "Swapped columns corrected; implied ~$60.7k/kg (~$1,889/oz)."
+  },
+  {
+   "key": "livestock",
+   "name_ar": "ماشية حية",
+   "name_en": "Livestock",
+   "value": 294402,
+   "quantity": null,
+   "qty_unit": null,
+   "note": "Unit printed as 'Value'; no head count."
+  },
+  {
+   "key": "sesame",
+   "name_ar": "سمسم",
+   "name_en": "Sesame",
+   "value": 223270,
+   "quantity": 211826,
+   "qty_unit": "t",
+   "note": "implied ~$1,054/t"
+  },
+  {
+   "key": "gum_arabic",
+   "name_ar": "صمغ عربي",
+   "name_en": "Gum arabic",
+   "value": 81780,
+   "quantity": 45633,
+   "qty_unit": "t",
+   "note": "implied ~$1,792/t"
+  },
+  {
+   "key": "cotton",
+   "name_ar": "قطن",
+   "name_en": "Cotton",
+   "value": 27030,
+   "quantity": 6243,
+   "qty_unit": "bale",
+   "note": "Value/quantity orientation chosen by exact reconciliation of non-petroleum total; implied $4,330/bale is implausibly high - orientation of this row uncertain."
+  },
+  {
+   "key": "ethanol",
+   "name_ar": "إيثانول",
+   "name_en": "Ethanol",
+   "value": 15390,
+   "quantity": 306451,
+   "qty_unit": "t (as printed)",
+   "note": "Quantity 306,451 'T.M' implies ~$50/t, implausible for ethanol - unit or orientation likely wrong; value chosen by exact reconciliation."
+  },
+  {
+   "key": "sugar",
+   "name_ar": "سكر",
+   "name_en": "Sugar",
+   "value": 2870,
+   "quantity": 7586,
+   "qty_unit": "t",
+   "note": "Orientation by reconciliation; implied ~$378/t (low)."
+  },
+  {
+   "key": "sorghum",
+   "name_ar": "ذرة",
+   "name_en": "Sorghum (dura)",
+   "value": 18480,
+   "quantity": 72575,
+   "qty_unit": "t",
+   "note": "implied ~$255/t"
+  },
+  {
+   "key": "cake_meal",
+   "name_ar": "أمباز",
+   "name_en": "Cake & meal",
+   "value": 4010,
+   "quantity": 20335,
+   "qty_unit": "t",
+   "note": "implied ~$197/t"
+  },
+  {
+   "key": "groundnuts",
+   "name_ar": "فول سوداني",
+   "name_en": "Groundnuts",
+   "value": 990,
+   "quantity": 1385,
+   "qty_unit": "t"
+  },
+  {
+   "key": "meat",
+   "name_ar": "لحوم",
+   "name_en": "Meat",
+   "value": 7010,
+   "quantity": 1885,
+   "qty_unit": "t",
+   "note": "implied ~$3,700/t"
+  },
+  {
+   "key": "hides_skins",
+   "name_ar": "جلود",
+   "name_en": "Hides & skins",
+   "value": 39670,
+   "quantity": null,
+   "qty_unit": null
+  },
+  {
+   "key": "other",
+   "name_ar": "أخرى",
+   "name_en": "Others",
+   "value": 227897,
+   "quantity": null,
+   "qty_unit": null
+  }
+ ],
+ "by_country": [
+  {
+   "iso3": "CHN",
+   "name_ar": "الصين",
+   "name_en": "China",
+   "value": 6320141,
+   "region": "Asia"
+  },
+  {
+   "iso3": "ARE",
+   "name_ar": "الإمارات",
+   "name_en": "United Arab Emirates",
+   "value": 1499022,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "JPN",
+   "name_ar": "اليابان",
+   "name_en": "Japan",
+   "value": 314701,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "ETH",
+   "name_ar": "إثيوبيا",
+   "name_en": "Ethiopia",
+   "value": 281277,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "SAU",
+   "name_ar": "السعودية",
+   "name_en": "Saudi Arabia",
+   "value": 240031,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "ITA",
+   "name_ar": "إيطاليا",
+   "name_en": "Italy",
+   "value": 155843,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "SGP",
+   "name_ar": "سنغافورة",
+   "name_en": "Singapore",
+   "value": 91297,
+   "region": "Asia"
+  },
+  {
+   "iso3": "IDN",
+   "name_ar": "إندونيسيا",
+   "name_en": "Indonesia",
+   "value": 56889,
+   "region": "Asia"
+  },
+  {
+   "iso3": "EGY",
+   "name_ar": "مصر",
+   "name_en": "Egypt",
+   "value": 54132,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "FRA",
+   "name_ar": "فرنسا",
+   "name_en": "France",
+   "value": 32537,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "IND",
+   "name_ar": "الهند",
+   "name_en": "India",
+   "value": 30837,
+   "region": "Asia"
+  },
+  {
+   "iso3": "CAN",
+   "name_ar": "كندا",
+   "name_en": "Canada",
+   "value": 28566,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "JOR",
+   "name_ar": "الأردن",
+   "name_en": "Jordan",
+   "value": 23644,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "ERI",
+   "name_ar": "إريتريا",
+   "name_en": "Eritrea",
+   "value": 19887,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "SYR",
+   "name_ar": "سوريا",
+   "name_en": "Syria",
+   "value": 19640,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "DEU",
+   "name_ar": "ألمانيا",
+   "name_en": "Germany",
+   "value": 13521,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "LBN",
+   "name_ar": "لبنان",
+   "name_en": "Lebanon",
+   "value": 9452,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "MEX",
+   "name_ar": "المكسيك",
+   "name_en": "Mexico",
+   "value": 8254,
+   "region": "Western Hemisphere"
+  },
+  {
+   "iso3": "TUN",
+   "name_ar": "تونس",
+   "name_en": "Tunisia",
+   "value": 8170,
+   "region": "Africa - other"
+  },
+  {
+   "iso3": "TUR",
+   "name_ar": "تركيا",
+   "name_en": "Turkey",
+   "value": 7112,
+   "region": "Other Europe"
+  },
+  {
+   "iso3": "GBR",
+   "name_ar": "المملكة المتحدة",
+   "name_en": "United Kingdom",
+   "value": 6729,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "GRC",
+   "name_ar": "اليونان",
+   "name_en": "Greece",
+   "value": 5971,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "USA",
+   "name_ar": "الولايات المتحدة",
+   "name_en": "United States",
+   "value": 5262,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "KEN",
+   "name_ar": "كينيا",
+   "name_en": "Kenya",
+   "value": 3253,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "BEL",
+   "name_ar": "بلجيكا",
+   "name_en": "Belgium",
+   "value": 1836,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "QAT",
+   "name_ar": "قطر",
+   "name_en": "Qatar",
+   "value": 1771,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "PAK",
+   "name_ar": "باكستان",
+   "name_en": "Pakistan",
+   "value": 1712,
+   "region": "Asia"
+  },
+  {
+   "iso3": "KWT",
+   "name_ar": "الكويت",
+   "name_en": "Kuwait",
+   "value": 1634,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "DZA",
+   "name_ar": "الجزائر",
+   "name_en": "Algeria",
+   "value": 1009,
+   "region": "Africa - other"
+  },
+  {
+   "iso3": "KOR",
+   "name_ar": "كوريا الجنوبية",
+   "name_en": "South Korea",
+   "value": 995,
+   "region": "Asia"
+  },
+  {
+   "iso3": "LBY",
+   "name_ar": "ليبيا",
+   "name_en": "Libya",
+   "value": 924,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "BGD",
+   "name_ar": "بنغلاديش",
+   "name_en": "Bangladesh",
+   "value": 871,
+   "region": "Asia"
+  },
+  {
+   "iso3": "SWE",
+   "name_ar": "السويد",
+   "name_en": "Sweden",
+   "value": 858,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "ROU",
+   "name_ar": "رومانيا",
+   "name_en": "Romania",
+   "value": 756,
+   "region": "Other Europe"
+  },
+  {
+   "iso3": "UGA",
+   "name_ar": "أوغندا",
+   "name_en": "Uganda",
+   "value": 651,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "NOR",
+   "name_ar": "النرويج",
+   "name_en": "Norway",
+   "value": 535,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "THA",
+   "name_ar": "تايلاند",
+   "name_en": "Thailand",
+   "value": 356,
+   "region": "Asia"
+  },
+  {
+   "iso3": "ESP",
+   "name_ar": "إسبانيا",
+   "name_en": "Spain",
+   "value": 354,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "FIN",
+   "name_ar": "فنلندا",
+   "name_en": "Finland",
+   "value": 349,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "OMN",
+   "name_ar": "عُمان",
+   "name_en": "Oman",
+   "value": 288,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "BHR",
+   "name_ar": "البحرين",
+   "name_en": "Bahrain",
+   "value": 256,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "TWN",
+   "name_ar": "تايوان",
+   "name_en": "Taiwan",
+   "value": 236,
+   "region": "Asia"
+  },
+  {
+   "iso3": "NGA",
+   "name_ar": "نيجيريا",
+   "name_en": "Nigeria",
+   "value": 234,
+   "region": "Africa - other"
+  },
+  {
+   "iso3": "IRQ",
+   "name_ar": "العراق",
+   "name_en": "Iraq",
+   "value": 176,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "POL",
+   "name_ar": "بولندا",
+   "name_en": "Poland",
+   "value": 106,
+   "region": "Other Europe"
+  },
+  {
+   "iso3": "HKG",
+   "name_ar": "هونغ كونغ",
+   "name_en": "Hong Kong",
+   "value": 88,
+   "region": "Asia"
+  },
+  {
+   "iso3": "NLD",
+   "name_ar": "هولندا",
+   "name_en": "Netherlands",
+   "value": 69,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "SWZ",
+   "name_ar": "سوازيلاند",
+   "name_en": "Swaziland",
+   "value": 48,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "PRT",
+   "name_ar": "البرتغال",
+   "name_en": "Portugal",
+   "value": 45,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "UKR",
+   "name_ar": "أوكرانيا",
+   "name_en": "Ukraine",
+   "value": 39,
+   "region": "Other Europe"
+  },
+  {
+   "iso3": "YEM",
+   "name_ar": "اليمن",
+   "name_en": "Yemen",
+   "value": 33,
+   "region": "Arab countries"
+  },
+  {
+   "iso3": "BRA",
+   "name_ar": "البرازيل",
+   "name_en": "Brazil",
+   "value": 16,
+   "region": "Western Hemisphere"
+  },
+  {
+   "iso3": "AUS",
+   "name_ar": "أستراليا",
+   "name_en": "Australia",
+   "value": 12,
+   "region": "Industrial countries"
+  },
+  {
+   "iso3": "MDG",
+   "name_ar": "مدغشقر",
+   "name_en": "Madagascar",
+   "value": 10,
+   "region": "Africa - COMESA"
+  },
+  {
+   "iso3": "MYS",
+   "name_ar": "ماليزيا",
+   "name_en": "Malaysia",
+   "value": 9,
+   "region": "Asia"
+  },
+  {
+   "iso3": "IRL",
+   "name_ar": "أيرلندا",
+   "name_en": "Ireland",
+   "value": 3,
+   "region": "Industrial countries"
+  }
+ ],
+ "regions": [
+  {
+   "name_en": "Industrial countries",
+   "name_ar": "الدول الصناعية",
+   "value": 567191,
+   "sum_of_rows": 567191,
+   "others_row": 0
+  },
+  {
+   "name_en": "Other Europe",
+   "name_ar": "دول أوروبية أخرى",
+   "value": 8013,
+   "sum_of_rows": 8013,
+   "others_row": 0
+  },
+  {
+   "name_en": "Africa - COMESA",
+   "name_ar": "أفريقيا - الكوميسا",
+   "value": 360182,
+   "sum_of_rows": 360182
+  },
+  {
+   "name_en": "Africa - other",
+   "name_ar": "دول أفريقية أخرى",
+   "value": 9413,
+   "sum_of_rows": 9413,
+   "others_row": 0
+  },
+  {
+   "name_en": "Asia",
+   "name_ar": "آسيا",
+   "value": 6574583,
+   "sum_of_rows": 6574583,
+   "others_row": 71152
+  },
+  {
+   "name_en": "Arab countries",
+   "name_ar": "الدول العربية",
+   "value": 1796672,
+   "sum_of_rows": 1796672,
+   "others_row": 725
+  },
+  {
+   "name_en": "Western Hemisphere",
+   "name_ar": "نصف الكرة الغربي",
+   "value": 9090,
+   "sum_of_rows": 9090,
+   "others_row": 820
+  }
+ ],
+ "other_countries_value": 363697,
+ "regional_others_value": 72697,
+ "country_commodity": [],
+ "quarters": [
+  {
+   "q": "Q1",
+   "total": 3618084,
+   "months": [
+    1079470,
+    1227947,
+    1310667
+   ],
+   "by_country": [
+    {
+     "iso3": "CAN",
+     "value": 9593
+    },
+    {
+     "iso3": "FRA",
+     "value": 13443
+    },
+    {
+     "iso3": "DEU",
+     "value": 5851
+    },
+    {
+     "iso3": "ITA",
+     "value": 109419
+    },
+    {
+     "iso3": "JPN",
+     "value": 244505
+    },
+    {
+     "iso3": "EGY",
+     "value": 20511
+    },
+    {
+     "iso3": "ERI",
+     "value": 18842
+    },
+    {
+     "iso3": "ETH",
+     "value": 40790
+    },
+    {
+     "iso3": "CHN",
+     "value": 2717269
+    },
+    {
+     "iso3": "IND",
+     "value": 6120
+    },
+    {
+     "iso3": "SGP",
+     "value": 89785
+    },
+    {
+     "iso3": "JOR",
+     "value": 6985
+    },
+    {
+     "iso3": "SAU",
+     "value": 87821
+    },
+    {
+     "iso3": "SYR",
+     "value": 11782
+    },
+    {
+     "iso3": "ARE",
+     "value": 248348
+    }
+   ]
+  },
+  {
+   "q": "Q2",
+   "total": 3968795,
+   "months": [
+    1371332,
+    1263652,
+    1333811
+   ],
+   "by_country": [
+    {
+     "iso3": "CAN",
+     "value": 5163
+    },
+    {
+     "iso3": "FRA",
+     "value": 7335
+    },
+    {
+     "iso3": "DEU",
+     "value": 5758
+    },
+    {
+     "iso3": "ITA",
+     "value": 6696
+    },
+    {
+     "iso3": "JPN",
+     "value": 68320
+    },
+    {
+     "iso3": "EGY",
+     "value": 16700
+    },
+    {
+     "iso3": "ERI",
+     "value": 0
+    },
+    {
+     "iso3": "ETH",
+     "value": 57506
+    },
+    {
+     "iso3": "CHN",
+     "value": 3146980
+    },
+    {
+     "iso3": "IND",
+     "value": 10878
+    },
+    {
+     "iso3": "SGP",
+     "value": 7
+    },
+    {
+     "iso3": "JOR",
+     "value": 7861
+    },
+    {
+     "iso3": "SAU",
+     "value": 39408
+    },
+    {
+     "iso3": "SYR",
+     "value": 2733
+    },
+    {
+     "iso3": "ARE",
+     "value": 344230
+    }
+   ]
+  },
+  {
+   "q": "Q3",
+   "total": 1281510,
+   "months": [
+    776063,
+    197019,
+    308428
+   ],
+   "by_country": [
+    {
+     "iso3": "CAN",
+     "value": 33
+    },
+    {
+     "iso3": "FRA",
+     "value": 3790
+    },
+    {
+     "iso3": "DEU",
+     "value": 1067
+    },
+    {
+     "iso3": "ITA",
+     "value": 39249
+    },
+    {
+     "iso3": "JPN",
+     "value": 548
+    },
+    {
+     "iso3": "EGY",
+     "value": 3948
+    },
+    {
+     "iso3": "ERI",
+     "value": 0
+    },
+    {
+     "iso3": "ETH",
+     "value": 105530
+    },
+    {
+     "iso3": "CHN",
+     "value": 450832
+    },
+    {
+     "iso3": "IND",
+     "value": 8750
+    },
+    {
+     "iso3": "SGP",
+     "value": 375
+    },
+    {
+     "iso3": "JOR",
+     "value": 7477
+    },
+    {
+     "iso3": "SAU",
+     "value": 68020
+    },
+    {
+     "iso3": "SYR",
+     "value": 1802
+    },
+    {
+     "iso3": "ARE",
+     "value": 450784
+    }
+   ]
+  },
+  {
+   "q": "Q4",
+   "total": 820452,
+   "months": [
+    332619,
+    247938,
+    239895
+   ],
+   "by_country": [
+    {
+     "iso3": "CAN",
+     "value": 13777
+    },
+    {
+     "iso3": "FRA",
+     "value": 7969
+    },
+    {
+     "iso3": "DEU",
+     "value": 845
+    },
+    {
+     "iso3": "ITA",
+     "value": 479
+    },
+    {
+     "iso3": "JPN",
+     "value": 1328
+    },
+    {
+     "iso3": "EGY",
+     "value": 12973
+    },
+    {
+     "iso3": "ERI",
+     "value": 1045
+    },
+    {
+     "iso3": "ETH",
+     "value": 77451
+    },
+    {
+     "iso3": "CHN",
+     "value": 5060
+    },
+    {
+     "iso3": "IND",
+     "value": 5089
+    },
+    {
+     "iso3": "SGP",
+     "value": 1130
+    },
+    {
+     "iso3": "JOR",
+     "value": 1321
+    },
+    {
+     "iso3": "SAU",
+     "value": 44782
+    },
+    {
+     "iso3": "SYR",
+     "value": 3323
+    },
+    {
+     "iso3": "ARE",
+     "value": 455660
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "sum_commodities": 9688841,
+  "sum_countries": 9688841,
+  "notes": [
+   "2011 figures are marked provisional (بيانات اولية) in the digest.",
+   "Table 1 (p.8) extracted with value/quantity columns inconsistently swapped. Petroleum rows reconcile exactly to 7,304,362; non-petroleum rows were oriented so that they sum exactly to 2,384,479 (p.5 trade-balance table). Rows flagged in their own 'note' remain uncertain.",
+   "South Sudan secession (9 July 2011): the digest contains no footnote on the secession or on treatment of southern oil, and has no South Sudan row in the country table. The data themselves show the break: monthly total exports fall from 1,333,811 (Jun) to 776,063 (Jul) and 197,019 (Aug); China (the crude-oil buyer) falls from 1,137,344 (Jun) and 448,895 (Jul) to 657 (Aug) and ~1-2k/month thereafter. I.e. post-July crude exports from southern fields are no longer counted as Sudan's exports; no transit/processing-fee lines appear.",
+   "Per-country quarterly values are given for 15 countries whose monthly rows were readable and summed to their annual totals; Indonesia (56,889) monthly placement unreadable; other countries not extracted.",
+   "'Other countries' row is unusually large in 2011 (363,697) and Asia 'Others' 71,152 - destinations not specified in the digest (possibly including South Sudan after July, but the report does not say so).",
+   "Sum of individual country values = 9252447; 'Others' rows inside regional groupings = 72697; 'Other countries' row = 363697; total incl. these = 9688841 vs report total 9688841 (diff 0).",
+   "Sum of commodity values (non-null) = 9688841 vs total 9688841 (diff 0).",
+   "Petroleum + non-petroleum = 9688841 vs total 9688841 (diff 0).",
+   "Sum of 12 monthly totals = 9688841 vs total 9688841 (diff 0). Quarterly totals are sums of the report's monthly total exports row.",
+   "country_commodity is empty: the 'Exports by commodity and country' table could not be extracted reliably via WebFetch (reversed Arabic labels and misaligned columns in the PDF text layer); the extractor itself declared every country-level cell UNREADABLE. Not estimated."
+  ]
+ }
+}

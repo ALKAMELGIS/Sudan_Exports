@@ -1,0 +1,353 @@
+year,period,good_key,good,value_usd_thousand
+2003,Jan-Dec,crude_oil,Crude oil,1934020.0
+2003,Jan-Dec,petroleum_products,Petroleum products,113685.0
+2003,Jan-Dec,cotton,Cotton,107761.0
+2003,Jan-Dec,livestock,Livestock,97678.0
+2003,Jan-Dec,other,Other,75698.0
+2003,Jan-Dec,sesame,Sesame,74371.0
+2003,Jan-Dec,gold,Gold,58588.0
+2003,Jan-Dec,gum_arabic,Gum arabic,35416.0
+2003,Jan-Dec,meat,Meat,21578.0
+2003,Jan-Dec,hides_skins,Hides and skins,18649.0
+2003,Jan-Dec,cake_meal,Cake and meal,2424.0
+2003,Jan-Dec,sorghum,Sorghum,2083.0
+2003,Jan-Dec,groundnuts,Groundnuts,225.0
+2004,Jan-Dec,crude_oil,Crude oil,2957243.0
+2004,Jan-Dec,sesame,Sesame,178642.0
+2004,Jan-Dec,petroleum_products,Petroleum products,143243.0
+2004,Jan-Dec,livestock,Livestock,137973.0
+2004,Jan-Dec,cotton,Cotton,93752.0
+2004,Jan-Dec,other,Other,92048.0
+2004,Jan-Dec,gum_arabic,Gum arabic,60598.0
+2004,Jan-Dec,gold,Gold,50420.0
+2004,Jan-Dec,hides_skins,Hides and skins,26026.0
+2004,Jan-Dec,meat,Meat,17935.0
+2004,Jan-Dec,sugar,Sugar,12846.0
+2004,Jan-Dec,sorghum,Sorghum,3068.0
+2004,Jan-Dec,groundnuts,Groundnuts,2381.0
+2004,Jan-Dec,cake_meal,Cake and meal,1589.0
+2005,Jan-Dec,crude_oil,Crude oil,3948318.0
+2005,Jan-Dec,petroleum_products,Petroleum products,239042.0
+2005,Jan-Dec,sesame,Sesame,118575.0
+2005,Jan-Dec,livestock,Livestock,114875.0
+2005,Jan-Dec,gum_arabic,Gum arabic,107556.0
+2005,Jan-Dec,cotton,Cotton,107286.0
+2005,Jan-Dec,other,Other,69259.0
+2005,Jan-Dec,gold,Gold,63648.0
+2005,Jan-Dec,hides_skins,Hides and skins,21573.0
+2005,Jan-Dec,meat,Meat,18158.0
+2005,Jan-Dec,sugar,Sugar,13482.0
+2005,Jan-Dec,groundnuts,Groundnuts,2014.0
+2005,Jan-Dec,sorghum,Sorghum,492.0
+2006,Jan-Dec,crude_oil,Crude oil,4704025.0
+2006,Jan-Dec,petroleum_products,Petroleum products,383186.0
+2006,Jan-Dec,sesame,Sesame,167039.0
+2006,Jan-Dec,livestock,Livestock,121731.0
+2006,Jan-Dec,cotton,Cotton,82256.0
+2006,Jan-Dec,gold,Gold,64284.0
+2006,Jan-Dec,other,Other,62658.0
+2006,Jan-Dec,gum_arabic,Gum arabic,50174.0
+2006,Jan-Dec,sugar,Sugar,10116.0
+2006,Jan-Dec,hides_skins,Hides and skins,4925.0
+2006,Jan-Dec,meat,Meat,4899.0
+2006,Jan-Dec,sorghum,Sorghum,1028.0
+2006,Jan-Dec,groundnuts,Groundnuts,343.0
+2007,Jan-Dec,crude_oil,Crude oil,8052734.0
+2007,Jan-Dec,petroleum_products,Petroleum products,365794.0
+2007,Jan-Dec,sesame,Sesame,92787.0
+2007,Jan-Dec,livestock,Livestock,80627.0
+2007,Jan-Dec,cotton,Cotton,68498.0
+2007,Jan-Dec,gold,Gold,63201.0
+2007,Jan-Dec,gum_arabic,Gum arabic,51873.0
+2007,Jan-Dec,other,Other,49272.0
+2007,Jan-Dec,sorghum,Sorghum,27658.0
+2007,Jan-Dec,sugar,Sugar,19182.0
+2007,Jan-Dec,meat,Meat,3351.0
+2007,Jan-Dec,hides_skins,Hides and skins,2814.0
+2007,Jan-Dec,groundnuts,Groundnuts,793.0
+2007,Jan-Dec,cake_meal,Cake and meal,666.0
+2008,Jan-Dec,crude_oil,Crude oil,10845592.0
+2008,Jan-Dec,petroleum_products,Petroleum products,248519.0
+2008,Jan-Dec,sesame,Sesame,141846.0
+2008,Jan-Dec,gold,Gold,112125.0
+2008,Jan-Dec,other,Other,87510.0
+2008,Jan-Dec,cotton,Cotton,61823.0
+2008,Jan-Dec,gum_arabic,Gum arabic,60909.0
+2008,Jan-Dec,livestock,Livestock,46044.0
+2008,Jan-Dec,sorghum,Sorghum,45861.0
+2008,Jan-Dec,sugar,Sugar,15124.0
+2008,Jan-Dec,hides_skins,Hides and skins,3209.0
+2008,Jan-Dec,cake_meal,Cake and meal,991.0
+2008,Jan-Dec,groundnuts,Groundnuts,503.0
+2008,Jan-Dec,meat,Meat,449.0
+2009,Jan-Dec,crude_oil,Crude oil,6902808.0
+2009,Jan-Dec,petroleum_products,Petroleum products,228447.0
+2009,Jan-Dec,livestock,Livestock,179460.0
+2009,Jan-Dec,sesame,Sesame,143352.0
+2009,Jan-Dec,gold,Gold,85533.0
+2009,Jan-Dec,gum_arabic,Gum arabic,33071.0
+2009,Jan-Dec,sugar,Sugar,18492.0
+2009,Jan-Dec,hides_skins,Hides and skins,16584.0
+2009,Jan-Dec,meat,Meat,10713.0
+2009,Jan-Dec,cotton,Cotton,9824.0
+2009,Jan-Dec,melon_seeds,Melon seeds,6605.0
+2009,Jan-Dec,sorghum,Sorghum,6.0
+2010,Jan-Dec,crude_oil,Crude oil,9444377.0
+2010,Jan-Dec,gold,Gold,1018030.0
+2010,Jan-Dec,petroleum_products,Petroleum products,289159.0
+2010,Jan-Dec,other,Other,269881.0
+2010,Jan-Dec,sesame,Sesame,167264.0
+2010,Jan-Dec,livestock,Livestock,135884.0
+2010,Jan-Dec,meat,Meat,43521.0
+2010,Jan-Dec,cotton,Cotton,33999.0
+2010,Jan-Dec,gum_arabic,Gum arabic,23782.0
+2010,Jan-Dec,hides_skins,Hides and skins,13974.0
+2010,Jan-Dec,cake_meal,Cake and meal,2332.0
+2010,Jan-Dec,sorghum,Sorghum,216.0
+2010,Jan-Dec,groundnuts,Groundnuts,203.0
+2011,Jan-Dec,crude_oil,Crude oil,7003502.0
+2011,Jan-Dec,gold,Gold,1441680.0
+2011,Jan-Dec,petroleum_products,Petroleum products,300860.0
+2011,Jan-Dec,livestock,Livestock,294402.0
+2011,Jan-Dec,other,Other,227897.0
+2011,Jan-Dec,sesame,Sesame,223270.0
+2011,Jan-Dec,gum_arabic,Gum arabic,81780.0
+2011,Jan-Dec,hides_skins,Hides and skins,39670.0
+2011,Jan-Dec,cotton,Cotton,27030.0
+2011,Jan-Dec,sorghum,Sorghum,18480.0
+2011,Jan-Dec,ethanol,Ethanol,15390.0
+2011,Jan-Dec,meat,Meat,7010.0
+2011,Jan-Dec,cake_meal,Cake and meal,4010.0
+2011,Jan-Dec,sugar,Sugar,2870.0
+2011,Jan-Dec,groundnuts,Groundnuts,990.0
+2012,Jan-Dec,gold,Gold,2157999.0
+2012,Jan-Dec,livestock,Livestock,371493.0
+2012,Jan-Dec,petroleum_products,Petroleum products,256558.0
+2012,Jan-Dec,sesame,Sesame,223540.0
+2012,Jan-Dec,other,Other,169186.0
+2012,Jan-Dec,gum_arabic,Gum arabic,67102.0
+2012,Jan-Dec,meat,Meat,38106.0
+2012,Jan-Dec,hides_skins,Hides and skins,37029.0
+2012,Jan-Dec,sorghum,Sorghum,13970.0
+2012,Jan-Dec,ethanol,Ethanol,13835.0
+2012,Jan-Dec,cotton,Cotton,11769.0
+2012,Jan-Dec,cake_meal,Cake and meal,3670.0
+2012,Jan-Dec,groundnuts,Groundnuts,3400.0
+2013,Jan-Dec,crude_oil,Crude oil,3910565.0
+2013,Jan-Dec,gold,Gold,1048427.0
+2013,Jan-Dec,livestock,Livestock,593959.0
+2013,Jan-Dec,sesame,Sesame,472363.0
+2013,Jan-Dec,other,Other,398631.0
+2013,Jan-Dec,gum_arabic,Gum arabic,134773.0
+2013,Jan-Dec,cotton,Cotton,102736.0
+2013,Jan-Dec,petroleum_products,Petroleum products,102467.0
+2013,Jan-Dec,sorghum,Sorghum,77916.0
+2013,Jan-Dec,ethanol,Ethanol,77722.0
+2013,Jan-Dec,hides_skins,Hides and skins,72602.0
+2013,Jan-Dec,groundnuts,Groundnuts,42837.0
+2013,Jan-Dec,cake_meal,Cake and meal,35721.0
+2013,Jan-Dec,meat,Meat,15500.0
+2014,Jan-Dec,gold,Gold,1271322.0
+2014,Jan-Dec,crude_oil,Crude oil,1090789.0
+2014,Jan-Dec,livestock,Livestock,792958.0
+2014,Jan-Dec,sesame,Sesame,466338.0
+2014,Jan-Dec,other,Other,327563.0
+2014,Jan-Dec,petroleum_products,Petroleum products,163281.0
+2014,Jan-Dec,gum_arabic,Gum arabic,96976.0
+2014,Jan-Dec,hides_skins,Hides and skins,43510.0
+2014,Jan-Dec,cotton,Cotton,34028.0
+2014,Jan-Dec,meat,Meat,19840.0
+2014,Jan-Dec,ethanol,Ethanol,19709.0
+2014,Jan-Dec,cake_meal,Cake and meal,11737.0
+2014,Jan-Dec,groundnuts,Groundnuts,6123.0
+2014,Jan-Dec,sorghum,Sorghum,6036.0
+2015,Jan-Dec,livestock,Livestock,804300.0
+2015,Jan-Dec,gold,Gold,725697.0
+2015,Jan-Dec,crude_oil,Crude oil,573906.0
+2015,Jan-Dec,sesame,Sesame,453478.0
+2015,Jan-Dec,other,Other,188197.0
+2015,Jan-Dec,gum_arabic,Gum arabic,111687.0
+2015,Jan-Dec,meat,Meat,70081.0
+2015,Jan-Dec,petroleum_products,Petroleum products,53276.0
+2015,Jan-Dec,cotton,Cotton,39365.0
+2015,Jan-Dec,hides_skins,Hides and skins,34197.0
+2015,Jan-Dec,melon_seeds,Melon seeds,30650.0
+2015,Jan-Dec,sorghum,Sorghum,28169.0
+2015,Jan-Dec,cake_meal,Cake and meal,24211.0
+2015,Jan-Dec,hibiscus,Hibiscus,14253.0
+2015,Jan-Dec,ethanol,Ethanol,8763.0
+2015,Jan-Dec,groundnuts,Groundnuts,2994.0
+2015,Jan-Dec,chromite,Chromite,2982.0
+2015,Jan-Dec,molasses,Molasses,2805.0
+2016,Jan-Dec,gold,Gold,1043838.0
+2016,Jan-Dec,livestock,Livestock,711141.0
+2016,Jan-Dec,sesame,Sesame,379347.0
+2016,Jan-Dec,crude_oil,Crude oil,271062.0
+2016,Jan-Dec,other,Other,220633.0
+2016,Jan-Dec,gum_arabic,Gum arabic,98293.0
+2016,Jan-Dec,cotton,Cotton,80001.0
+2016,Jan-Dec,petroleum_products,Petroleum products,64651.0
+2016,Jan-Dec,sugar,Sugar,40520.0
+2016,Jan-Dec,meat,Meat,37074.0
+2016,Jan-Dec,cake_meal,Cake and meal,28704.0
+2016,Jan-Dec,sorghum,Sorghum,28180.0
+2016,Jan-Dec,groundnuts,Groundnuts,26693.0
+2016,Jan-Dec,melon_seeds,Melon seeds,20670.0
+2016,Jan-Dec,hibiscus,Hibiscus,15584.0
+2016,Jan-Dec,hides_skins,Hides and skins,14719.0
+2016,Jan-Dec,molasses,Molasses,6672.0
+2016,Jan-Dec,ethanol,Ethanol,5701.0
+2016,Jan-Dec,chromite,Chromite,156.0
+2017,Jan-Dec,gold,Gold,1519674.0
+2017,Jan-Dec,livestock,Livestock,833936.0
+2017,Jan-Dec,sesame,Sesame,412715.0
+2017,Jan-Dec,crude_oil,Crude oil,321537.0
+2017,Jan-Dec,other,Other,260659.0
+2017,Jan-Dec,cotton,Cotton,139054.0
+2017,Jan-Dec,gum_arabic,Gum arabic,114689.0
+2017,Jan-Dec,sorghum,Sorghum,103225.0
+2017,Jan-Dec,petroleum_products,Petroleum products,95670.0
+2017,Jan-Dec,groundnuts,Groundnuts,80421.0
+2017,Jan-Dec,meat,Meat,61094.0
+2017,Jan-Dec,melon_seeds,Melon seeds,32835.0
+2017,Jan-Dec,hides_skins,Hides and skins,24851.0
+2017,Jan-Dec,cake_meal,Cake and meal,21696.0
+2017,Jan-Dec,sugar,Sugar,10759.0
+2017,Jan-Dec,ethanol,Ethanol,10559.0
+2017,Jan-Dec,hibiscus,Hibiscus,9384.0
+2017,Jan-Dec,molasses,Molasses,5602.0
+2017,Jan-Dec,chromite,Chromite,2619.0
+2018,Jan-Dec,gold,Gold,832230.0
+2018,Jan-Dec,livestock,Livestock,765796.6
+2018,Jan-Dec,sesame,Sesame,576155.0
+2018,Jan-Dec,crude_oil,Crude oil,440367.0
+2018,Jan-Dec,other,Other,325351.0
+2018,Jan-Dec,cotton,Cotton,159481.0
+2018,Jan-Dec,gum_arabic,Gum arabic,112766.0
+2018,Jan-Dec,petroleum_products,Petroleum products,79211.0
+2018,Jan-Dec,meat,Meat,66607.0
+2018,Jan-Dec,groundnuts,Groundnuts,59846.0
+2018,Jan-Dec,sorghum,Sorghum,27149.0
+2018,Jan-Dec,cake_meal,Cake and meal,23817.0
+2018,Jan-Dec,hides_skins,Hides and skins,15905.0
+2019,Jan-Dec,gold,Gold,1220765.0
+2019,Jan-Dec,sesame,Sesame,771641.0
+2019,Jan-Dec,livestock,Livestock,587953.0
+2019,Jan-Dec,crude_oil,Crude oil,474068.0
+2019,Jan-Dec,groundnuts,Groundnuts,205696.0
+2019,Jan-Dec,cotton,Cotton,160761.0
+2019,Jan-Dec,cake_meal,Cake and meal,111693.0
+2019,Jan-Dec,gum_arabic,Gum arabic,109502.0
+2019,Jan-Dec,other,Other,76611.0
+2019,Jan-Dec,petroleum_products,Petroleum products,58086.0
+2019,Jan-Dec,other_agricultural,Other agricultural,46845.0
+2019,Jan-Dec,meat,Meat,46733.0
+2019,Jan-Dec,melon_seeds,Melon seeds,42061.0
+2019,Jan-Dec,sorghum,Sorghum,37507.0
+2019,Jan-Dec,chickpea,Chickpea,13874.0
+2019,Jan-Dec,hides_skins,Hides and skins,9474.0
+2020,Jan-Dec,gold,Gold,1480422.0
+2020,Jan-Dec,sesame,Sesame,788716.0
+2020,Jan-Dec,livestock,Livestock,366504.0
+2020,Jan-Dec,groundnuts,Groundnuts,363691.0
+2020,Jan-Dec,cotton,Cotton,167987.0
+2020,Jan-Dec,other,Other,114421.0
+2020,Jan-Dec,cake_meal,Cake and meal,112554.0
+2020,Jan-Dec,gum_arabic,Gum arabic,104308.0
+2020,Jan-Dec,melon_seeds,Melon seeds,66414.0
+2020,Jan-Dec,meat,Meat,65793.0
+2020,Jan-Dec,other_agricultural,Other agricultural,62245.0
+2020,Jan-Dec,crude_oil,Crude oil,44943.0
+2020,Jan-Dec,chickpea,Chickpea,26058.0
+2020,Jan-Dec,petroleum_products,Petroleum products,20433.0
+2020,Jan-Dec,sorghum,Sorghum,11913.0
+2020,Jan-Dec,hides_skins,Hides and skins,5979.0
+2021,Jan-Dec,gold,Gold,2063172.0
+2021,Jan-Dec,livestock,Livestock,517619.0
+2021,Jan-Dec,sesame,Sesame,508569.0
+2021,Jan-Dec,groundnuts,Groundnuts,423988.0
+2021,Jan-Dec,cotton,Cotton,164927.0
+2021,Jan-Dec,meat,Meat,122757.0
+2021,Jan-Dec,gum_arabic,Gum arabic,110569.0
+2021,Jan-Dec,other_agricultural,Other agricultural,105366.0
+2021,Jan-Dec,other,Other,101175.0
+2021,Jan-Dec,fodder,Fodder,66018.0
+2021,Jan-Dec,petroleum_products,Petroleum products,36613.0
+2021,Jan-Dec,sorghum,Sorghum,35230.0
+2021,Jan-Dec,vegetable_oils,Vegetable oils,15234.0
+2021,Jan-Dec,hides_skins,Hides and skins,7778.0
+2022,Jan-Dec,gold,Gold,2021920.0
+2022,Jan-Dec,sesame,Sesame,487974.0
+2022,Jan-Dec,livestock,Livestock,448805.0
+2022,Jan-Dec,cotton,Cotton,383791.0
+2022,Jan-Dec,groundnuts,Groundnuts,351280.0
+2022,Jan-Dec,other,Other,141216.0
+2022,Jan-Dec,gum_arabic,Gum arabic,139385.0
+2022,Jan-Dec,other_agricultural,Other agricultural,137175.0
+2022,Jan-Dec,fodder,Fodder,102526.0
+2022,Jan-Dec,meat,Meat,101795.0
+2022,Jan-Dec,sorghum,Sorghum,19502.0
+2022,Jan-Dec,vegetable_oils,Vegetable oils,16098.0
+2022,Jan-Dec,hides_skins,Hides and skins,5952.0
+2023,Jan-Mar,gold,Gold,523149.17
+2023,Jan-Mar,sesame,Sesame,285019.43
+2023,Jan-Mar,groundnuts,Groundnuts,261076.87
+2023,Jan-Mar,livestock,Livestock,253452.46
+2023,Jan-Mar,cotton,Cotton,106920.24
+2023,Jan-Mar,other_agricultural,Other agricultural,39293.48
+2023,Jan-Mar,fodder,Fodder,37198.51
+2023,Jan-Mar,gum_arabic,Gum arabic,37070.82
+2023,Jan-Mar,meat,Meat,23782.27
+2023,Jan-Mar,other,Other,19513.58
+2023,Jan-Mar,vegetable_oils,Vegetable oils,5755.32
+2023,Jan-Mar,petroleum_products,Petroleum products,5518.0
+2023,Jan-Mar,hides_skins,Hides and skins,1413.07
+2023,Jan-Mar,sorghum,Sorghum,1203.43
+2023,Jan-Mar,sugar,Sugar,24.29
+2024,Jan-Dec,gold,Gold,1570211.0
+2024,Jan-Dec,livestock,Livestock,530501.0
+2024,Jan-Dec,sesame,Sesame,330276.0
+2024,Jan-Dec,groundnuts,Groundnuts,292984.0
+2024,Jan-Dec,other_agricultural,Other agricultural,94112.0
+2024,Jan-Dec,cotton,Cotton,82382.0
+2024,Jan-Dec,gum_arabic,Gum arabic,82207.0
+2024,Jan-Dec,melon_seeds,Melon seeds,77587.0
+2024,Jan-Dec,fodder,Fodder,32652.0
+2024,Jan-Dec,chickpea,Chickpea,15591.0
+2024,Jan-Dec,minerals,Other minerals,8575.0
+2024,Jan-Dec,other,Other,6560.0
+2024,Jan-Dec,manufactured_goods,Manufactured goods,5916.0
+2024,Jan-Dec,hides_skins,Hides and skins,2408.0
+2024,Jan-Dec,meat,Meat,2306.0
+2024,Jan-Dec,petroleum_products,Petroleum products,221.0
+2025,Jan-Dec,gold,Gold,1536253.42
+2025,Jan-Dec,livestock,Livestock,466263.62
+2025,Jan-Dec,sesame,Sesame,333709.16
+2025,Jan-Dec,gum_arabic,Gum arabic,78170.47
+2025,Jan-Dec,cotton,Cotton,64100.78
+2025,Jan-Dec,melon_seeds,Melon seeds,59186.7
+2025,Jan-Dec,fodder,Fodder,35223.4
+2025,Jan-Dec,other_agricultural,Other agricultural,31222.92
+2025,Jan-Dec,minerals,Other minerals,11621.73
+2025,Jan-Dec,other,Other,9645.85
+2025,Jan-Dec,manufactured_goods,Manufactured goods,6989.16
+2025,Jan-Dec,hides_skins,Hides and skins,4790.47
+2025,Jan-Dec,groundnuts,Groundnuts,2039.72
+2025,Jan-Dec,chickpea,Chickpea,211.5
+2025,Jan-Dec,meat,Meat,15.71
+2026,Jan-Sep,gold,Gold,2353154.95
+2026,Jan-Sep,crude_oil,Crude oil,511661.86
+2026,Jan-Sep,livestock,Livestock,403735.53
+2026,Jan-Sep,sesame,Sesame,160412.75
+2026,Jan-Sep,melon_seeds,Melon seeds,134245.03
+2026,Jan-Sep,other_agricultural,Other agricultural,82300.57
+2026,Jan-Sep,cotton,Cotton,61785.74
+2026,Jan-Sep,gum_arabic,Gum arabic,55058.3
+2026,Jan-Sep,fodder,Fodder,23298.12
+2026,Jan-Sep,minerals,Other minerals,7260.99
+2026,Jan-Sep,other,Other,4438.39
+2026,Jan-Sep,chickpea,Chickpea,2727.11
+2026,Jan-Sep,hides_skins,Hides and skins,2671.26
+2026,Jan-Sep,manufactured_goods,Manufactured goods,1882.59
+2026,Jan-Sep,meat,Meat,592.8
+2026,Jan-Sep,groundnuts,Groundnuts,429.19
