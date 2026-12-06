@@ -11,7 +11,7 @@ license: MIT
 repository-code: "https://github.com/ALKAMELGIS/Sudan_Exports"
 preferred-citation:
   type: article
-  title: "From oil to gold to war: two decades of Sudan's export destinations, measured and mapped from central bank statistics (2003–2026)"
+  title: "From Oil to Gold and Conflict: A Geospatial and Statistical Analysis of Sudan’s Export Destinations and Trade Dynamics (2003–2026)"
   authors:
     - family-names: "Alkamel"
     given-names: "Mohamed"

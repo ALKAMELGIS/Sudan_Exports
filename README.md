@@ -4,7 +4,7 @@ An open dataset and an interactive map of where Sudan's exports went, year by ye
 
 - **Live map:** https://alkamelgis.github.io/Sudan_Exports/
 - **Author:** Mohamed Alkamel, Senior GIS Analyst, Khartoum, Sudan · Alkamelgis@gmail.com
-- **Paper:** *From oil to gold to war: two decades of Sudan's export destinations, measured and mapped from central bank statistics (2003–2026)*, in [`paper/`](paper/)
+- **Paper:** *From Oil to Gold and Conflict: A Geospatial and Statistical Analysis of Sudan’s Export Destinations and Trade Dynamics (2003–2026)*, in [`paper/`](paper/)
 - **Data:** [`data/`](data/), JSON and CSV, US$ thousand as first published
 
 ![The interactive map, 2025](paper/figures/sys_overview.png)
