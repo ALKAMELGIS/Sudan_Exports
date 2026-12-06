@@ -29,7 +29,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);-w
 .prog .gap{width:8px;flex:none}
 .close{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));right:max(24px,env(safe-area-inset-right,0px));z-index:5;font:700 15px var(--sans);color:var(--ink);text-decoration:none;padding:4px 6px}
 .close span{font-size:12px;margin-left:3px}
-#vis,#dots{position:fixed;inset:0;width:100%;height:100%;display:block}
+#vis,#dots,#scene{position:fixed;inset:0;width:100%;height:100%;display:block}
+#scene{pointer-events:none}
 #dots{pointer-events:none}
 .text{position:fixed;top:calc(74px + env(safe-area-inset-top,0px));left:max(32px,env(safe-area-inset-left,0px));width:min(380px,30vw);z-index:3;pointer-events:none}
 .text>*{pointer-events:auto}
@@ -78,6 +79,7 @@ h1{font:700 clamp(30px,2.6vw,38px)/1.12 var(--serif);letter-spacing:-.015em;marg
 <div class="load" id="load">Loading the story</div>
 <nav class="prog" id="prog" aria-label="Story steps"></nav>
 <a class="close" href="../">Close<span aria-hidden="true">✕</span></a>
+<canvas id="scene" aria-hidden="true"></canvas>
 <canvas id="dots" aria-hidden="true"></canvas>
 <svg id="vis" role="img" aria-label="Story picture"></svg>
 <div class="text" id="text" aria-live="polite"></div>
@@ -89,7 +91,7 @@ h1{font:700 clamp(30px,2.6vw,38px)/1.12 var(--serif);letter-spacing:-.015em;marg
 <script>
 (async function(){
 const $=s=>document.querySelector(s);
-const [world,data]=await Promise.all([fetch('../web/world.json').then(r=>r.json()),fetch('../web/data.json').then(r=>r.json())]);
+const [world,data,FLAGS]=await Promise.all([fetch('../web/world.json').then(r=>r.json()),fetch('../web/data.json').then(r=>r.json()),fetch('../web/flags.json').then(r=>r.json()).catch(()=>({}))]);
 const Y=data.years, BY={}; Y.forEach(y=>BY[y.year]=y);
 const OIL='#3a434b',GOLD='#c9a227',WAR='#b63a2f',OTH='#a8b4bf',BLUE='#0f4c81',INK='#16212b',INK3='#8a95a0',GRID='#d3dbe2';
 const SHORT={CHN:'China',ARE:'UAE',SAU:'Saudi Arabia',USA:'United States',GBR:'United Kingdom',KOR:'South Korea',TUR:'Türkiye',EGY:'Egypt',JPN:'Japan',IND:'India',ETH:'Ethiopia',FRA:'France',IDN:'Indonesia',CAN:'Canada',PAK:'Pakistan',OMN:'Oman',SSD:'South Sudan'};
@@ -293,6 +295,92 @@ function silhouettes(){const g=C.append('g');const top=cumTop.slice(0,12),cols=L
     g.append('text').attr('x',cx+cw/2).attr('y',cy+ch-lab+31).attr('text-anchor','middle').attr('font-size',L.m?12:13.5).attr('fill','#53606b').text(bn(v));
   });fadeIn(g)}
 
+
+// ---------- canvas scenes: 3D columns that rise on entry and sink and fade on exit
+const scv=document.getElementById('scene'),sx=scv.getContext('2d');let SCN=null,scRAF=0;
+function sizeScene(){const r=devicePixelRatio||1;scv.width=innerWidth*r;scv.height=innerHeight*r;sx.setTransform(r,0,0,r,0,0)}
+function runScene(f,dur,k0,k1,a0,a1,done){cancelAnimationFrame(scRAF);const t0=performance.now(),red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const tick=now=>{const e=red?1:Math.min(1,(now-t0)/dur);sx.clearRect(0,0,innerWidth,innerHeight);sx.globalAlpha=a0+(a1-a0)*e;f(k0+(k1-k0)*e);sx.globalAlpha=1;if(e<1)scRAF=requestAnimationFrame(tick);else if(done)done()};scRAF=requestAnimationFrame(tick)}
+function sceneEnter(f,instant){sizeScene();SCN=f;runScene(f,instant?1:2000,instant?1:0,1,1,1)}
+function sceneExit(){if(!SCN)return;const f=SCN;SCN=null;runScene(f,750,1,.3,1,0,()=>sx.clearRect(0,0,innerWidth,innerHeight))}
+const RAMP=['#c6dff3','#97c3ea','#6aa2da','#4682c4','#2f64a5','#21487f','#162f55'],RAMPV=[25e3,100e3,250e3,500e3,1e6,2.5e6];
+const ramp=d3.scaleThreshold().domain(RAMPV).range(RAMP),FLAT='#d6dde3';
+const SHD={};RAMP.concat([FLAT]).forEach(c=>SHD[c]=[d3.color(c).darker(.75)+'',d3.color(c).brighter(.3)+'']);
+function prism(x,y,w,d,h,c){const dx=d*.5,dy=-d,sh=SHD[c];
+  sx.fillStyle=sh[0];sx.beginPath();sx.moveTo(x+w,y);sx.lineTo(x+w+dx,y+dy);sx.lineTo(x+w+dx,y+dy-h);sx.lineTo(x+w,y-h);sx.fill();
+  sx.fillStyle=c;sx.fillRect(x,y-h,w,h);
+  sx.fillStyle=sh[1];sx.beginPath();sx.moveTo(x,y-h);sx.lineTo(x+dx,y-h+dy);sx.lineTo(x+w+dx,y-h+dy);sx.lineTo(x+w,y-h);sx.fill()}
+const ease=t=>t<=0?0:t>=1?1:1-Math.pow(1-t,3);
+const OFF=document.createElement('canvas').getContext('2d');
+function bigPoly(f){if(f.geometry.type!=='MultiPolygon')return f;const c=f.geometry.coordinates.slice().sort((a,b)=>d3.geoArea({type:'Polygon',coordinates:b})-d3.geoArea({type:'Polygon',coordinates:a}));return{type:'Feature',geometry:{type:'Polygon',coordinates:c[0]}}}
+function rampKey(g,x,y,w,title){const n=RAMP.length,sw=w/n;g.append('text').attr('x',x).attr('y',y).attr('font-size',L.m?13:16).attr('fill','#26323d').text(title);
+  RAMP.forEach((c,i)=>g.append('rect').attr('x',x+i*sw).attr('y',y+12).attr('width',sw-2).attr('height',12).attr('fill',c));
+  RAMPV.forEach((v,i)=>g.append('text').attr('x',x+(i+1)*sw-1).attr('y',y+42).attr('text-anchor','middle').attr('font-size',L.m?11.5:13).attr('fill','#53606b').text(v>=1e6?'$'+v/1e6+' bn':'$'+v/1e3+' m'))}
+
+// ten biggest buyers as 3D skylines: each shape cut into 24 slices west to east, one per year
+function skyline(instant){const g=C.append('g'),top=cumTop.slice(0,10).map(d=>d[0]),cols=L.m?2:5,rows=Math.ceil(top.length/cols);
+  if(!L.m){L.x1=L.W-40;L.w=L.x1-L.x0}
+  const head=L.m?58:92,cw=L.w/cols,ch=(L.h-head)/rows,lab=L.m?36:52;
+  const VM=d3.max(top,k=>d3.max(Y,y=>y.countries[k]||0));const cells=[];
+  rampKey(g,L.x0+(L.m?0:10),L.y0+(L.m?14:22),Math.min(L.w-20,L.m?L.w-10:460),L.m?'What each buyer bought in a year':'What each buyer bought in a year, 2003 to 2026');
+  if(!L.m)g.append('text').attr('x',L.x0+500).attr('y',L.y0+40).attr('font-size',13).attr('fill','#53606b').text('Each shape is cut into 24 slices, west to east: 2003 at the left edge, 2026 at the right');
+  top.forEach((k,i)=>{const f=FB[k];if(!f)return;const c=cent[k],ox=L.x0+(i%cols)*cw,oy=L.y0+head+Math.floor(i/cols)*ch;
+    const A=ch-lab,maxH=A*.56,Bh=A*.42,bw=cw*.9,fit=['USA','CAN','IDN','JPN'].includes(k)?f:bigPoly(f);
+    const pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]).fitSize([bw,Bh/.5],fit),pa=d3.geoPath(pr),b=pa.bounds(fit),p2=new Path2D(pa(f));
+    const s=Math.max(3,bw/(L.m?26:34)),x0=ox+(cw-(b[1][0]-b[0][0]))/2;
+    for(let yy=b[0][1];yy<=b[1][1];yy+=s)for(let xx=b[0][0];xx<=b[1][0];xx+=s){if(!OFF.isPointInPath(p2,xx+s/2,yy+s/2))continue;
+      const yi=Math.min(23,Math.max(0,Math.floor((xx+s/2-b[0][0])/(b[1][0]-b[0][0])*24))),v=Y[yi].countries[k]||0;
+      cells.push({x:x0+xx-b[0][0],y:oy+maxH+(yy-b[0][1])*.5+s*.5,h:v>0?Math.max(1.5,maxH*Math.sqrt(v/VM)):.8,c:v>0?ramp(v):FLAT,yi,w:s*.84,d:s*.42})}
+    const ly=oy+ch-lab+14,t=g.append('g').attr('transform',`translate(${ox+cw/2},${ly})`);
+    const name=nm(k),tw=name.length*7.4+(FLAGS[k]?22:0)+16;
+    t.append('text').attr('x',-tw/2).attr('font-size',L.m?12.5:14).attr('fill',INK3).text(i+1);
+    if(FLAGS[k])t.append('image').attr('href',FLAGS[k]).attr('x',-tw/2+13).attr('y',-11).attr('width',18).attr('height',13);
+    t.append('text').attr('x',-tw/2+(FLAGS[k]?36:13)).attr('font-size',L.m?12.5:14).attr('font-weight',600).attr('fill',INK).text(name);
+    t.append('text').attr('y',L.m?16:19).attr('text-anchor','middle').attr('font-size',L.m?12:13.5).attr('fill','#53606b').text(bn(cum[k])+' in total')});
+  cells.sort((a,b)=>a.y-b.y||a.x-b.x);
+  sceneEnter(k=>{for(const q of cells){const e=ease(k*1.6-q.yi/24*.6);prism(q.x,q.y,q.w,q.d,q.h*Math.max(.02,e),q.c)}},instant);
+  fadeIn(g)}
+
+// the Red Sea region tilted, buyers raised by what they bought in 2025, shipping lanes as bands
+const LANES=[['ARE',[PS,[38.6,17.6],[40.6,15.2],[42.4,13.6],[43.45,12.6],[46,12.2],[51,13.4],[55.8,16.6],[58.6,20.4],[59.6,22.6],[58.4,24.4],[56.6,26.3],[55.9,25.9],[55.03,25.0]],'Dubai'],
+  ['EGY',[PS,[36.6,21.6],[35.6,23.6],[34.4,25.9],[33.5,27.6],[32.7,29.3],[32.55,29.95]],'Suez'],['SAU',[PS,[38.2,20.6],[39.17,21.5]],'Jeddah']];
+function redSea(instant){const g=C.append('g'),v=BY[2025].countries,VM=d3.max(Object.values(v)),tilt=.58;
+  const X0=L.m?0:0,Y0=L.m?L.y0:40,W=L.W,Hh=(L.m?L.y1:L.H)-Y0;
+  const pr=d3.geoMercator().fitExtent([[L.m?-W*.12:W*.18,Y0],[L.m?W*1.12:W*1.04,Y0+Hh/tilt]],{type:'MultiPoint',coordinates:[[25,7],[59,7],[25,33.5],[59,33.5]]});
+  const T=([x,y])=>[x,Y0+(y-Y0)*tilt],P=c=>T(pr(c)),pa=d3.geoPath(pr);
+  const s=Math.max(5,Math.min(8,W/170)),cells=[],maxH=Hh*(L.m?.13:.15);
+  feats.forEach(f=>{if(!(v[f.id]>0)||f.id==='SDN')return;const b=pa.bounds(f);if(!isFinite(b[0][0])||b[0][0]>W||b[1][0]<0||b[0][1]>Y0+Hh/tilt||b[1][1]<Y0-maxH/tilt)return;
+    const p2=new Path2D(pa(f)),h=Math.max(2,maxH*v[f.id]/VM),c=ramp(v[f.id]);
+    for(let yy=Math.max(b[0][1],Y0-maxH);yy<=Math.min(b[1][1],Y0+Hh/tilt+40);yy+=s)for(let xx=Math.max(b[0][0],-10);xx<=Math.min(b[1][0],W+10);xx+=s){
+      if(!OFF.isPointInPath(p2,xx+s/2,yy+s/2))continue;const geo=pr.invert([xx+s/2,yy+s/2]);
+      cells.push({x:xx,y:Y0+(yy+s/2-Y0)*tilt,h:h*(.82+.18*Math.random()),c,dl:d3.geoDistance(PS,geo)/.6,w:s*.5,d:s*tilt*.5})}});
+  cells.sort((a,b)=>a.y-b.y||a.x-b.x);
+  const lanes=LANES.map(([k,pts,lb])=>{const xy=[];pts.forEach((p,i)=>{if(!i)return;d3.range(0,1.001,.1).forEach(t=>xy.push(P(d3.geoInterpolate(pts[i-1],p)(t))))});let len=0;const cl=[0];for(let i=1;i<xy.length;i++){len+=Math.hypot(xy[i][0]-xy[i-1][0],xy[i][1]-xy[i-1][1]);cl.push(len)}return{k,xy,cl,len,lb}});
+  const land=feats.filter(f=>{const b=pa.bounds(f);return isFinite(b[0][0])&&b[0][0]<W&&b[1][0]>0&&b[0][1]<Y0+Hh/tilt&&b[1][1]>Y0-400});
+  const lp=d3.geoPath(pr,sx);
+  sceneEnter(k=>{sx.save();sx.fillStyle='#d3dee7';sx.fillRect(0,L.m?Y0:0,W,L.m?Hh:L.H);
+    sx.translate(0,Y0);sx.scale(1,tilt);sx.translate(0,-Y0);sx.lineWidth=.9;
+    land.forEach(f=>{sx.beginPath();lp(f);sx.fillStyle=f.id==='SDN'?'#ead9b4':'#f7f9fa';sx.fill();sx.strokeStyle=f.id==='SDN'?'#a8874f':'#aebdca';sx.stroke()});sx.restore();
+    lanes.forEach(ln=>{const upto=ln.len*ease(k*1.3);sx.beginPath();let m=0;for(let i=0;i<ln.xy.length;i++){if(ln.cl[i]>upto)break;i?sx.lineTo(...ln.xy[i]):sx.moveTo(...ln.xy[i]);m=i}
+      sx.lineCap='round';sx.lineJoin='round';sx.strokeStyle='rgba(226,84,42,.3)';sx.lineWidth=L.m?11:17;sx.stroke();sx.strokeStyle='#d2481f';sx.lineWidth=L.m?2:2.6;sx.stroke()});
+    for(const q of cells)prism(q.x,q.y,q.w,q.d,q.h*Math.max(.03,ease(k*1.5-q.dl*.35)),q.c)},instant);
+  // fades behind the text, labels on top
+  if(!L.m){const gr=defs.select('#fadeL').empty()?defs.append('linearGradient').attr('id','fadeL'):defs.select('#fadeL');gr.selectAll('stop').remove();
+    gr.append('stop').attr('offset','0%').attr('stop-color','#e9edf0').attr('stop-opacity',.97);gr.append('stop').attr('offset','62%').attr('stop-color','#e9edf0').attr('stop-opacity',.88);gr.append('stop').attr('offset','100%').attr('stop-color','#e9edf0').attr('stop-opacity',0);
+    g.append('rect').attr('x',0).attr('y',0).attr('width',Math.min(680,L.W*.47)).attr('height',L.H).attr('fill','url(#fadeL)');
+    const gt=defs.select('#fadeT').empty()?defs.append('linearGradient').attr('id','fadeT').attr('x1',0).attr('x2',0).attr('y1',0).attr('y2',1):defs.select('#fadeT');gt.selectAll('stop').remove();
+    gt.append('stop').attr('offset','0%').attr('stop-color','#e9edf0').attr('stop-opacity',.95);gt.append('stop').attr('offset','100%').attr('stop-color','#e9edf0').attr('stop-opacity',0);
+    g.append('rect').attr('x',0).attr('y',0).attr('width',L.W).attr('height',70).attr('fill','url(#fadeT)')}
+  const cap=(c,t)=>{const p=P(c);g.append('text').attr('x',p[0]).attr('y',p[1]).attr('text-anchor','middle').attr('font-size',L.m?11.5:14).attr('font-weight',700).attr('letter-spacing','.08em').attr('fill',INK).attr('stroke','#f7f9fa').attr('stroke-width',3).attr('paint-order','stroke').text(t.toUpperCase())};
+  const city=(c,t,a)=>{const p=P(c),e=g.append('g').attr('transform',`translate(${p})`);e.append('circle').attr('r',4).attr('fill','#fff').attr('stroke',INK).attr('stroke-width',1.6);
+    e.append('text').attr('x',a==='end'?-8:8).attr('y',4).attr('text-anchor',a||'start').attr('font-family','Source Serif 4, Georgia, serif').attr('font-style','italic').attr('font-weight',600).attr('font-size',L.m?12.5:15).attr('fill',INK).attr('stroke','#f7f9fa').attr('stroke-width',3.5).attr('paint-order','stroke').text(t)};
+  cap([29.6,25.6],'Egypt');cap([30.6,16.4],'Sudan');cap([44.6,22.6],'Saudi Arabia');cap([47.2,15.4],'Yemen');cap([39.4,8.6],'Ethiopia');cap([56.8,20.2],'Oman');
+  city(PS,'Port Sudan','end');city(KRT,'Khartoum','end');city([31.24,30.04],'Cairo','end');city([39.17,21.54],'Jeddah');city([55.27,25.2],'Dubai','end');
+  const sea=P([38.4,19.2]);g.append('text').attr('x',sea[0]+(L.m?14:24)).attr('y',sea[1]-(L.m?18:30)).attr('font-family','Source Serif 4, Georgia, serif').attr('font-style','italic').attr('font-size',L.m?12:15).attr('fill','#4e6a83').attr('transform',`rotate(-32 ${sea[0]+(L.m?14:24)} ${sea[1]-(L.m?18:30)})`).text('Red Sea');
+  const ln=LANES[0][1],m=P(ln[7]);g.append('text').attr('x',m[0]+10).attr('y',m[1]+4).attr('font-family','Source Serif 4, Georgia, serif').attr('font-style','italic').attr('font-weight',600).attr('font-size',L.m?12:14).attr('fill','#c0401a').attr('stroke','#d3dee7').attr('stroke-width',3).attr('paint-order','stroke').text('to Dubai');
+  if(!L.m)rampKey(g,L.W-330,L.H-110,300,'What each country bought in 2025');
+  fadeIn(g)}
+
 // ---------- steps
 const lastYr=2025,L25=BY[2025];
 const chapters=[
@@ -328,9 +416,14 @@ const S=[
   draw:()=>{hideGlobe();quarters()}},
  {ch:4,t:`Gold turned from the UAE to Egypt.`,b:`The UAE took <b>${pc(goldBy(2024,'ARE'))}</b> of recorded gold in 2024 and <b>${pc(goldBy(2025,'ARE'))}</b> in 2025. In the first half of 2026 Egypt took <b>${pc(goldBy(2026,'EGY'))}</b>, and the UAE does not appear among gold buyers at all.`,
   draw:()=>{hideGlobe();lines({years:[2020,2021,2022,2023,2024,2025,2026],xl:yr=>yr===2026?'2026 H1':yr===2023?'2023 Q1':yr,title:'Share of recorded gold sold to each country',series:[{l:'UAE',c:GOLD,f:yr=>goldBy(yr,'ARE'),w:3.5,dot:4.5},{l:'Egypt',c:WAR,f:yr=>goldBy(yr,'EGY'),w:3.5,dot:4.5}]})}},
+ {ch:4,t:`Most of it now crosses the Red Sea.`,b:`In 2025 the UAE, Egypt and Saudi Arabia bought <b>${pc(sh(BY[2025],'ARE')+sh(BY[2025],'EGY')+sh(BY[2025],'SAU'))}</b> of Sudan’s exports. Each country rises with what it bought. The bands follow the shipping lanes from Port Sudan to Jeddah, Suez and Dubai, drawn for reading, not tracked ships.`,
+  key:()=>innerWidth>760?null:RAMP.slice(1).map((c,i)=>({l:i<RAMPV.length?(RAMPV[i]>=1e6?'$'+RAMPV[i]/1e6+' bn':'$'+RAMPV[i]/1e3+' m')+'+':'',p:'',v:1,c})),
+  draw:o=>{hideGlobe();redSea(o)}},
  {ch:4,t:`In 2026 Egypt became the biggest buyer.`,b:`Egypt took <b>${pc(sh(BY[2026],'EGY'))}</b> of the exports with a known buyer in January to June 2026, ahead of Saudi Arabia and Oman. Sales also rose: <b>${bn(BY[2026].total)}</b> in nine months, more than in all of 2025.`,
   key:()=>{const y=BY[2026];return[{l:'Egypt',p:pc(sh(y,'EGY')),v:sh(y,'EGY'),c:WAR},{l:'Saudi Arabia',p:pc(sh(y,'SAU')),v:sh(y,'SAU'),c:'#8f9aa4'},{l:'Oman',p:pc(sh(y,'OMN')),v:sh(y,'OMN'),c:'#b3bcc5'},{l:'Every other buyer',p:pc(1-sh(y,'EGY')-sh(y,'SAU')-sh(y,'OMN')),v:1-sh(y,'EGY')-sh(y,'SAU')-sh(y,'OMN'),c:'#d3dae0'}]},
   draw:()=>{C.selectAll('*').remove();globe({rot:[-36,-22,0],vals:BY[2026].countries,color:k=>k==='EGY'?WAR:'#8f9aa4',arcs:Object.entries(BY[2026].countries),arcColor:k=>k==='EGY'?WAR:'#8f9aa4',labels:[['EGY','Egypt'],['SAU','Saudi Arabia'],['OMN','Oman'],['IND','India'],[PS,'Port Sudan','pt']]})}},
+ {ch:5,t:`Each buyer had its own years.`,b:`The ten biggest buyers, each cut into 24 slices from west to east, one for every year from 2003 to 2026. China and Japan stand tallest in the west, the oil years. The UAE rises in the middle, and Egypt at the eastern edge.`,
+  draw:o=>{hideGlobe();skyline(o)}},
  {ch:5,t:`In 20 of 24 years one buyer took more than a third.`,b:`First China, then the UAE, now Egypt. Sudan has never sold to a broad market for long: when one buyer goes, the next one takes its place.`,
   key:()=>[{l:'China',p:'2003–2014',v:12,c:OIL},{l:'UAE',p:'2015–2025',v:11,c:GOLD},{l:'Egypt',p:'2026',v:1,c:WAR}],
   draw:()=>{hideGlobe();const top=yr=>{const y=BY[yr],e=Object.entries(y.countries).sort((a,b)=>b[1]-a[1])[0];return e};
@@ -354,6 +447,7 @@ function go(i,first){cur=Math.max(0,Math.min(S.length-1,i));const s=S[cur];
   layout();if(k&&!L.m){k.style.left=L.kx+'px';k.style.top=(L.cy-160)+'px'}
   C.interrupt().transition().duration(300).style('opacity',0).remove();C=svg.append('g');
   if(!(first&&DOTS.length&&s.draw===drawn))dotsExit();
+  if(!(first&&SCN&&s.draw===drawn))sceneExit();else{SCN=null}
   s.draw(first&&s.draw===drawn);drawn=s.draw;
   $('#prev').disabled=cur===0;$('#next').innerHTML=cur===S.length-1?'Start again <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9M2.5 2.5v3h3"/></svg>':'Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg>';
   if(!first)history.replaceState(null,'','#step-'+(cur+1));

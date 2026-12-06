@@ -9,7 +9,7 @@ An open dataset and an interactive map of where Sudan's exports went, year by ye
 
 ![The interactive map, 2025](paper/figures/sys_overview.png)
 
-**Story:** [Oil, then gold, then war](https://alkamelgis.github.io/Sudan_Exports/story/), the findings in fifteen steps.
+**Story:** [Oil, then gold, then war](https://alkamelgis.github.io/Sudan_Exports/story/), the findings in seventeen steps.
 
 ## What is here
 
