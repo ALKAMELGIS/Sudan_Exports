@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sudan's Exports Story</title>
+<meta name="description" content="Oil, then gold, then war: 24 years of Sudan's recorded exports told in fifteen steps, from the Central Bank of Sudan's trade digests.">
+<meta name="theme-color" content="#e9edf0">
+<meta name="author" content="Mohamed Alkamel">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a guided read, one finding per step
+   IDEA a stepped story like wherewelive.bogachev.fr: progress segments by chapter, one sentence, one big picture, one stacked key
+   PICTURE the globe with flows from Port Sudan, then the bars, waffle, silhouettes and lines that carry each finding
+   COLOUR mist ground #e9edf0, ink #16212b, oil #3a434b, gold #c9a227, war #b63a2f, buyer blue #0f4c81
+   TYPE Source Serif 4 titles + Source Sans 3 text, the same as the map and landing page
+   LAYOUT text top-left, picture centre, key right, Back/Next bottom-left; on a phone text, key, picture, buttons */
+:root{--bg:#e9edf0;--ink:#16212b;--ink2:#53606b;--ink3:#8a95a0;--line:#d3dbe2;--blue:#0f4c81;--oil:#3a434b;--gold:#c9a227;--war:#b63a2f;--other:#a8b4bf;--sea:#d3dee7;
+  --serif:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow:hidden}
+.prog{position:fixed;top:calc(18px + env(safe-area-inset-top,0px));left:max(32px,env(safe-area-inset-left,0px));right:120px;display:flex;gap:4px;z-index:5}
+.prog button{flex:1;height:14px;border:0;padding:5px 0;background:none;cursor:pointer}
+.prog button i{display:block;height:4px;background:#c3ccd4;transition:background .3s}
+.prog button.done i{background:#7d8892}
+.prog button.on i{background:var(--ink)}
+.prog .gap{width:8px;flex:none}
+.close{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));right:max(24px,env(safe-area-inset-right,0px));z-index:5;font:700 15px var(--sans);color:var(--ink);text-decoration:none;padding:4px 6px}
+.close span{font-size:12px;margin-left:3px}
+#vis{position:fixed;inset:0;width:100%;height:100%;display:block}
+.text{position:fixed;top:calc(74px + env(safe-area-inset-top,0px));left:max(32px,env(safe-area-inset-left,0px));width:min(380px,30vw);z-index:3;pointer-events:none}
+.text>*{pointer-events:auto}
+.kick{font:600 14px var(--sans);color:var(--ink2);margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.kick i{width:10px;height:10px;display:inline-block}
+h1{font:700 clamp(30px,2.6vw,38px)/1.12 var(--serif);letter-spacing:-.015em;margin:0;text-wrap:balance}
+.body{margin:14px 0 0;font-size:17px;line-height:1.62;color:#26323d}
+.body b{font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+.ends{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ends a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:600 16px/1 var(--sans);padding:13px 16px;border-radius:2px;background:#fff;color:var(--ink);border:1px solid var(--line)}
+.ends a.p{background:var(--blue);border-color:var(--blue);color:#fff}
+.key{position:fixed;z-index:3;font-size:15px}
+.key .bar{position:absolute;left:0;top:0;width:12px}
+.key .bar i{position:absolute;left:0;width:12px;display:block}
+.key .lab{position:absolute;left:24px;white-space:nowrap;transform:translateY(-50%);font-variant-numeric:lining-nums;line-height:1.2}
+.key .lab b{font-weight:600}
+.nav{position:fixed;left:max(32px,env(safe-area-inset-left,0px));bottom:calc(52px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;z-index:5}
+.nav button{height:46px;border:0;cursor:pointer;font:600 17px var(--sans);display:inline-flex;align-items:center;gap:12px;border-radius:0}
+#prev{width:46px;justify-content:center;background:#fff;color:var(--ink)}
+#prev:disabled{opacity:.5;cursor:default}
+#next{background:var(--ink);color:#fff;padding:0 18px}
+.nav button:focus-visible,.prog button:focus-visible,.close:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.credit{position:fixed;left:max(32px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--ink3);z-index:5}
+.credit a{color:var(--ink2)}
+.load{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg);z-index:9;font:600 18px var(--serif);color:var(--ink2);transition:opacity .4s}
+.load.gone{opacity:0;pointer-events:none}
+.fade{animation:fd .5s ease both}
+@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:760px){
+  .prog{left:16px;right:72px;top:calc(12px + env(safe-area-inset-top,0px))}
+  .close{right:12px;top:calc(8px + env(safe-area-inset-top,0px))}
+  .text{left:16px;right:16px;width:auto;top:calc(46px + env(safe-area-inset-top,0px))}
+  h1{font-size:25px}
+  .body{font-size:15.5px;line-height:1.5;margin-top:8px}
+  .key{position:static;display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font-size:14px}
+  .key .bar{display:none}
+  .key .lab{position:static;transform:none;display:inline-flex;align-items:center;gap:6px}
+  .key .lab::before{content:"";width:10px;height:10px;background:var(--c)}
+  .nav{left:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+  .credit{display:none}
+}
+@media (prefers-reduced-motion:reduce){.fade{animation:none}}
+</style>
+</head>
+<body>
+<div class="load" id="load">Loading the story</div>
+<nav class="prog" id="prog" aria-label="Story steps"></nav>
+<a class="close" href="../">Close<span aria-hidden="true">✕</span></a>
+<svg id="vis" role="img" aria-label="Story picture"></svg>
+<div class="text" id="text" aria-live="polite"></div>
+<div class="nav"><button id="prev" aria-label="Previous step"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg></button><button id="next">Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></button></div>
+<div class="credit"><a href="https://github.com/ALKAMELGIS/Sudan_Exports">Mohamed Alkamel</a>, 2026 · Data: Central Bank of Sudan</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+(async function(){
+const $=s=>document.querySelector(s);
+const [world,data]=await Promise.all([fetch('../web/world.json').then(r=>r.json()),fetch('../web/data.json').then(r=>r.json())]);
+const Y=data.years, BY={}; Y.forEach(y=>BY[y.year]=y);
+const OIL='#3a434b',GOLD='#c9a227',WAR='#b63a2f',OTH='#a8b4bf',BLUE='#0f4c81',INK='#16212b',INK3='#8a95a0',GRID='#d3dbe2';
+const SHORT={CHN:'China',ARE:'UAE',SAU:'Saudi Arabia',USA:'United States',GBR:'United Kingdom',KOR:'South Korea',TUR:'Türkiye',EGY:'Egypt',JPN:'Japan',IND:'India',ETH:'Ethiopia',FRA:'France',IDN:'Indonesia',CAN:'Canada',PAK:'Pakistan',OMN:'Oman',SSD:'South Sudan'};
+const nm=i=>SHORT[i]||(data.names[i]||[i,i])[1];
+const OVR={USA:[-98,39],FRA:[2.5,46.6],RUS:[40,56],NOR:[9,61],CAN:[-100,56],GBR:[-2,53],IDN:[113,-1],MYS:[102,4],CHN:[104,34],IND:[79,22],JPN:[138,36],NLD:[5.3,52.2],ITA:[12.5,42.5]};
+const PS=[37.22,19.62],KRT=[32.53,15.59],JUB=[31.58,4.85];
+const feats=topojson.feature(world,world.objects.countries).features;
+const FB={};feats.forEach(f=>FB[f.id]=f);
+const cent={};feats.forEach(f=>cent[f.id]=OVR[f.id]||d3.geoCentroid(f));
+const bn=v=>'US$'+(v/1e6).toFixed(v>=1e7?1:2)+' bn';
+const pc=v=>Math.round(v*100)+'%';
+const eraOf=yr=>yr<=2011?'oil':yr<=2022?'gold':'war';
+const ERA={oil:OIL,gold:GOLD,war:WAR};
+
+// cumulative figures
+const cum={},cumEra={};Y.forEach(y=>Object.entries(y.countries).forEach(([k,v])=>{cum[k]=(cum[k]||0)+v;(cumEra[k]=cumEra[k]||{oil:0,gold:0,war:0})[eraOf(y.year)]+=v}));
+const TOT=d3.sum(Y,y=>y.total), PET=d3.sum(Y,y=>y.petroleum);
+const cumTop=Object.entries(cum).sort((a,b)=>b[1]-a[1]);
+const nBuyers=cumTop.filter(d=>d[1]>0).length;
+const sh=(y,k)=>{const s=y.year===2026?d3.sum(Object.values(y.countries)):y.total;return (y.countries[k]||0)/s};
+const goldBy=(yr,k)=>{const cc=BY[yr].cc,t=d3.sum(Object.values(cc),g=>g.gold||0);return t?((cc[k]||{}).gold||0)/t:0};
+
+// ---------- svg layers
+const svg=d3.select('#vis');
+const defs=svg.append('defs');
+const rg=defs.append('radialGradient').attr('id','sea').attr('cx','42%').attr('cy','38%').attr('r','70%');
+rg.append('stop').attr('offset','0%').attr('stop-color','#e3eaf0');rg.append('stop').attr('offset','80%').attr('stop-color','#cfdbe5');rg.append('stop').attr('offset','100%').attr('stop-color','#bccbd8');
+const rim=defs.append('radialGradient').attr('id','rim').attr('cx','50%').attr('cy','50%').attr('r','50%');
+rim.append('stop').attr('offset','86%').attr('stop-color','#fff').attr('stop-opacity',0);rim.append('stop').attr('offset','100%').attr('stop-color','#9fb0bf').attr('stop-opacity',.35);
+const hp=defs.append('pattern').attr('id','hatch').attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse').attr('patternTransform','rotate(45)');
+hp.append('rect').attr('width',5).attr('height',5).attr('fill','#e2cfa5');hp.append('line').attr('x1',0).attr('y1',0).attr('x2',0).attr('y2',5).attr('stroke','#a8874f').attr('stroke-width',1.3);
+const hg=defs.append('pattern').attr('id','gapp').attr('width',6).attr('height',6).attr('patternUnits','userSpaceOnUse').attr('patternTransform','rotate(45)');
+hg.append('line').attr('x1',0).attr('y1',0).attr('x2',0).attr('y2',6).attr('stroke','#b9c4ce').attr('stroke-width',1.5);
+
+const G=svg.append('g').attr('class','globe').style('opacity',0);
+const proj=d3.geoOrthographic().clipAngle(90).precision(.4),path=d3.geoPath(proj);
+const gSea=G.append('path').datum({type:'Sphere'}).attr('fill','url(#sea)');
+const gGrat=G.append('path').datum(d3.geoGraticule10()).attr('fill','none').attr('stroke','#c4d1dc').attr('stroke-width',.5);
+const gLand=G.append('g').selectAll('path').data(feats).join('path').attr('stroke','#9fb0bf').attr('stroke-width',.45).attr('fill','#f7f9fa');
+const gArc=G.append('g').attr('fill','none').attr('stroke-linecap','round');
+const gRim=G.append('path').datum({type:'Sphere'}).attr('fill','url(#rim)').attr('stroke','#c2ced8').attr('pointer-events','none');
+const gLab=G.append('g').attr('font-family','Source Sans 3, system-ui, sans-serif');
+let gs={rot:[-30,-12,0],arcs:[],labels:[],color:BLUE};
+let C=svg.append('g');
+
+function redraw(){gSea.attr('d',path);gGrat.attr('d',path);gLand.attr('d',path);gRim.attr('d',path);
+  gArc.selectAll('path').attr('d',d=>path({type:'LineString',coordinates:[PS,cent[d.k]]}));
+  const front=c=>d3.geoDistance(c,[-proj.rotate()[0],-proj.rotate()[1]])<1.45;
+  gLab.selectAll('g').attr('transform',d=>{const p=proj(d.c);return p?`translate(${p})`:null}).style('display',d=>front(d.c)?null:'none');}
+
+// ---------- layout
+let L={};
+function layout(){const W=innerWidth,H=innerHeight,m=W<=760;
+  const tb=$('#text').getBoundingClientRect();
+  if(m){const y0=tb.bottom+10,y1=H-74;L={W,H,m,x0:12,x1:W-12,y0,y1:Math.max(y1,y0+160)}}
+  else{const x0=Math.max(32+Math.min(380,W*.3)+40,W*.25);L={W,H,m,x0,x1:W-260,y0:70,y1:H-40,kx:W-236}}
+  L.cx=(L.x0+L.x1)/2;L.cy=(L.y0+L.y1)/2;L.w=L.x1-L.x0;L.h=L.y1-L.y0;return L}
+
+// ---------- globe step
+function globe(o){
+  const r=Math.min(L.w,L.h)/2*(L.m?.98:.94);
+  proj.translate([L.cx,L.cy]).scale(r);
+  G.transition().duration(500).style('opacity',1);
+  const vals=o.vals||{},vmax=d3.max(Object.values(vals))||1,col=o.color||BLUE;
+  gLand.transition().duration(800).attr('fill',d=>d.id==='SDN'?'url(#hatch)':vals[d.id]>0?d3.interpolateRgb('#f7f9fa',typeof col==='function'?col(d.id):col)(.25+.75*Math.sqrt(vals[d.id]/vmax)):(o.dim&&o.dim[d.id]?o.dim[d.id]:'#f7f9fa'));
+  const arcs=(o.arcs||[]).filter(([k,v])=>cent[k]&&k!=='SDN'),am=d3.max(arcs,a=>a[1])||1,wS=d3.scaleSqrt().domain([0,am]).range([.6,Math.max(5,r/22)]);
+  gArc.selectAll('path').data(arcs.map(([k,v])=>({k,v})),d=>d.k).join(e=>e.append('path').attr('stroke-opacity',0),u=>u,x=>x.transition().duration(300).attr('stroke-opacity',0).remove())
+    .attr('stroke',d=>typeof o.arcColor==='function'?o.arcColor(d.k):(o.arcColor||INK)).transition().duration(900).attr('stroke-width',d=>wS(d.v)).attr('stroke-opacity',.72);
+  const labs=(o.labels||[]).map(([k,t,s])=>({c:k.length?(typeof k==='string'?cent[k]:k):k,t,s}));
+  gLab.selectAll('g').remove();
+  const lg=gLab.selectAll('g').data(labs).join('g').style('opacity',0);
+  lg.append('circle').attr('r',d=>d.s==='pt'?3.5:0).attr('fill','#fff').attr('stroke',INK).attr('stroke-width',1.5);
+  lg.append('text').attr('x',d=>d.s==='pt'?7:0).attr('y',4).attr('text-anchor',d=>d.s==='pt'?'start':'middle').attr('font-size',d=>d.s==='big'?15:13).attr('font-weight',d=>d.s==='big'?700:600).attr('letter-spacing',d=>d.s==='big'?'.06em':0)
+    .attr('fill',INK).attr('stroke','#fff').attr('stroke-width',3.5).attr('paint-order','stroke').text(d=>d.s==='big'?d.t.toUpperCase():d.t);
+  lg.transition().delay(700).duration(400).style('opacity',1);
+  const from=proj.rotate(),to=o.rot,ip=d3.interpolate(from,to);
+  if(G.node().__tw)G.node().__tw.stop();
+  const t0=performance.now(),dur=matchMedia('(prefers-reduced-motion:reduce)').matches?0:1300;
+  const tk=d3.timer(e=>{const k=dur?d3.easeCubicInOut(Math.min(1,e/dur)):1;proj.rotate(ip(k));redraw();if(k>=1)tk.stop()});G.node().__tw=tk;redraw();
+}
+function hideGlobe(){if(G.node().__tw)G.node().__tw.stop();G.transition().duration(400).style('opacity',0)}
+
+// ---------- key (stacked bar at right, list on phones)
+function key(items){const k=document.createElement('div');k.className='key';if(!items)return k;
+  const tot=d3.sum(items,d=>d.v),H=320;let y=0;const bar=document.createElement('div');bar.className='bar';bar.style.height=H+'px';k.appendChild(bar);
+  const mids=[];items.forEach(d=>{const h=d.v/tot*H;const i=document.createElement('i');i.style.cssText=`top:${y}px;height:${Math.max(h,1.5)}px;background:${d.c}`;bar.appendChild(i);mids.push(y+h/2);y+=h});
+  for(let i=1;i<mids.length;i++)if(mids[i]-mids[i-1]<24)mids[i]=mids[i-1]+24;
+  items.forEach((d,i)=>{const l=document.createElement('div');l.className='lab';l.style.top=mids[i]+'px';l.style.setProperty('--c',d.c);l.style.color=d.tc||'#26323d';l.innerHTML=`<b>${d.l}</b> ${d.p}`;k.appendChild(l)});
+  return k}
+
+// ---------- chart helpers
+const fadeIn=g=>g.style('opacity',0).transition().duration(600).style('opacity',1);
+function axisY(g,y,x0,x1,ticks,fmt){ticks.forEach(v=>{g.append('line').attr('x1',x0).attr('x2',x1).attr('y1',y(v)).attr('y2',y(v)).attr('stroke',GRID).attr('stroke-width',v?1:1.2);g.append('text').attr('x',x0).attr('y',y(v)-6).attr('font-size',13).attr('fill',INK3).text(fmt(v))})}
+function note(g,x,y,tx,ty,lines,anchor){g.append('path').attr('d',`M${x},${y}C${x},${(y+ty)/2} ${tx},${(y+ty)/2} ${tx},${ty+8}`).attr('fill','none').attr('stroke',INK).attr('stroke-width',1);
+  g.append('circle').attr('cx',x).attr('cy',y).attr('r',3.5).attr('fill','#fff').attr('stroke',INK).attr('stroke-width',1.5);
+  const t=g.append('text').attr('x',tx).attr('y',ty-(lines.length-1)*17).attr('font-size',14).attr('fill','#26323d').attr('text-anchor',anchor||'middle');
+  lines.forEach((s,i)=>t.append('tspan').attr('x',tx).attr('dy',i?17:0).attr('font-weight',i?400:600).text(s))}
+
+function yearBars(o){const g=C.append('g');const yrs=Y.map(y=>y.year),pad=L.m?4:30;
+  const x=d3.scaleBand().domain(yrs).range([L.x0+pad+(L.m?34:52),L.x1-pad]).padding(.22),ymax=12e6,y=d3.scaleLinear().domain([0,ymax]).range([L.y1-34,L.y0+(L.m?30:110)]);
+  axisY(g,y,L.x0+pad,L.x1-pad,[0,4e6,8e6,12e6],v=>v?'US$'+v/1e6+' bn':'');
+  if(!L.m)g.append('text').attr('x',L.x0+pad).attr('y',y(ymax)-30).attr('font-size',16).attr('fill','#26323d').text('Sudan’s recorded exports each year, petroleum in dark');
+  const hi=o.hi||(()=>true);
+  const b=g.selectAll('g.b').data(Y).join('g').attr('transform',d=>`translate(${x(d.year)},0)`).style('opacity',d=>hi(d.year)?(d.period==='Jan-Dec'?1:.5):.28);
+  b.append('rect').attr('width',x.bandwidth()).attr('fill',OTH).attr('y',y(0)).attr('height',0).transition().duration(800).delay((d,i)=>i*25).attr('y',d=>y(d.total)).attr('height',d=>y(0)-y(d.total-d.petroleum));
+  b.append('rect').attr('width',x.bandwidth()).attr('fill',OIL).attr('y',y(0)).attr('height',0).transition().duration(800).delay((d,i)=>i*25).attr('y',d=>y(d.petroleum)).attr('height',d=>y(0)-y(d.petroleum));
+  yrs.forEach((yr,i)=>{if(L.m?yr%5===3||yr===2026:(yr%2===1||yr===2026)&&!(yr===2025))g.append('text').attr('x',x(yr)+x.bandwidth()/2).attr('y',L.y1-12).attr('text-anchor','middle').attr('font-size',13).attr('fill',INK3).text(yr)});
+  if(o.notes)o.notes(g,x,y);fadeIn(g)}
+
+function wparts(yr){const y=BY[yr];const groups=[['crude_oil','Crude oil',OIL],['petroleum_products','Petroleum products','#6b7782'],['gold','Gold',GOLD]];
+  const vals=groups.map(([k])=>y.commodities[k]||0),parts=groups.map((g,i)=>({l:g[1],c:g[2],v:vals[i]})).concat([{l:'Everything else',c:OTH,v:y.total-d3.sum(vals)}]);
+  const raw=parts.map(p=>p.v/y.total*100),fl=raw.map(Math.floor);const left=100-d3.sum(fl);raw.map((r,i)=>[r-fl[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(([,i])=>fl[i]++);
+  parts.forEach((p,i)=>p.n=fl[i]);return parts}
+function waffle(yr){const g=C.append('g'),cells=[];wparts(yr).forEach(p=>{for(let j=0;j<p.n;j++)cells.push(p)});
+  const s=Math.min(L.w,L.h-(L.m?10:60))/10,gap=s*.12,ox=L.cx-5*s,oy=L.cy-5*s+(L.m?0:20);
+  if(!L.m)g.append('text').attr('x',ox).attr('y',oy-18).attr('font-size',16).attr('fill','#26323d').text(`Every US$100 Sudan earned abroad in ${yr}`);
+  g.selectAll('rect').data(cells).join('rect').attr('x',(d,i)=>ox+(i%10)*s).attr('y',(d,i)=>oy+Math.floor(i/10)*s).attr('width',s-gap).attr('height',s-gap).attr('fill',d=>d.c).style('opacity',0).transition().delay((d,i)=>i*8).duration(300).style('opacity',1);
+  fadeIn(g)}
+
+function sudanMap(){const g=C.append('g');const fc={type:'FeatureCollection',features:[FB.SDN,FB.SSD]};
+  const pr=d3.geoAzimuthalEqualArea().rotate([-31,-12]).fitExtent([[L.x0+10,L.y0+20],[L.x1-10,L.y1-10]],fc);if(L.m)pr.clipExtent([[0,L.y0],[L.W,L.y1]]);const pa=d3.geoPath(pr);
+  const near=feats.filter(f=>['EGY','LBY','TCD','CAF','ETH','ERI','SSD','SDN','COD','UGA','KEN','SAU'].includes(f.id));
+  g.append('rect').attr('x',0).attr('y',0).attr('width',L.W).attr('height',L.H).attr('fill','#d3dee7').style('opacity',.0);
+  g.selectAll('path.n').data(near).join('path').attr('d',pa).attr('fill',d=>d.id==='SDN'?'url(#hatch)':d.id==='SSD'?OIL:'#f7f9fa').attr('stroke','#9fb0bf').attr('stroke-width',.8);
+  g.append('path').datum(FB.SDN).attr('d',pa).attr('fill','none').attr('stroke',INK).attr('stroke-width',1.6);
+  const lab=(c,t,b,pt)=>{const p=pr(c);const e=g.append('g').attr('transform',`translate(${p})`);if(pt)e.append('circle').attr('r',4).attr('fill','#fff').attr('stroke',INK).attr('stroke-width',1.6);
+    e.append('text').attr('x',pt?8:0).attr('y',4).attr('text-anchor',pt?'start':'middle').attr('font-size',b?15:14).attr('font-weight',b?700:600).attr('letter-spacing',b?'.06em':0).attr('fill',b&&t==='South Sudan'?'#fff':INK).attr('stroke',b&&t==='South Sudan'?'none':'#fff').attr('stroke-width',3.5).attr('paint-order','stroke').text(b?t.toUpperCase():t)};
+  lab([30,16.8],'Sudan',1);lab([30.2,7.4],'South Sudan',1);lab(PS,'Port Sudan',0,1);lab(KRT,'Khartoum',0,1);lab(JUB,'Juba',0,1);lab([24.5,23.6],'Egypt',0);lab([39.5,9],'Ethiopia',0);
+  const sea=pr([38.6,21.4]);g.append('text').attr('x',sea[0]).attr('y',sea[1]).attr('font-size',14).attr('font-style','italic').attr('fill','#4e6a83').attr('transform',`rotate(-55 ${sea})`).text('Red Sea');
+  fadeIn(g)}
+
+function lines(o){const g=C.append('g'),pad=L.m?8:30,yrs=o.years;
+  const x=d3.scalePoint().domain(yrs).range([L.x0+pad+(L.m?20:30),L.x1-pad-(L.m?56:120)]),y=d3.scaleLinear().domain([0,1]).range([L.y1-34,L.y0+(L.m?24:110)]);
+  axisY(g,y,L.x0+pad,L.x1-pad,[0,.25,.5,.75,1],v=>v?Math.round(v*100)+'%':'');
+  if(!L.m&&o.title)g.append('text').attr('x',L.x0+pad).attr('y',y(1)-34).attr('font-size',16).attr('fill','#26323d').text(o.title);
+  yrs.forEach((yr,i)=>{if(L.m?(i%(yrs.length>10?5:2)===0||i===yrs.length-1):(yrs.length<12||(yr%2===1&&yr!==yrs[yrs.length-2])||yr===yrs[yrs.length-1]))g.append('text').attr('x',x(yr)).attr('y',L.y1-12).attr('text-anchor','middle').attr('font-size',13).attr('fill',INK3).text(o.xl?o.xl(yr):yr)});
+  o.series.forEach(s=>{const pts=yrs.map(yr=>[x(yr),y(s.f(yr))]);
+    const p=g.append('path').attr('d',d3.line().curve(d3.curveMonotoneX)(pts)).attr('fill','none').attr('stroke',s.c).attr('stroke-width',s.w||3);
+    const len=p.node().getTotalLength();p.attr('stroke-dasharray',len).attr('stroke-dashoffset',len).transition().duration(1200).attr('stroke-dashoffset',0);
+    g.selectAll(null).data(pts).join('circle').attr('cx',d=>d[0]).attr('cy',d=>d[1]).attr('r',s.dot||3).attr('fill',s.dotc?(d,i)=>s.dotc(yrs[i]):s.c).attr('stroke','#e9edf0').attr('stroke-width',1.5);
+    const last=pts[pts.length-1];g.append('text').attr('x',last[0]+10).attr('y',last[1]+(s.dy||0)+5).attr('font-size',15).attr('font-weight',600).attr('fill',s.c).text(L.m?pc(s.f(yrs[yrs.length-1])):s.l+' '+pc(s.f(yrs[yrs.length-1])));
+  });
+  if(o.notes)o.notes(g,x,y);fadeIn(g)}
+
+function quarters(){const g=C.append('g'),pad=L.m?6:30;const Q=[];[2022,2023,2024,2025,2026].forEach(yr=>['Q1','Q2','Q3','Q4'].forEach(q=>{if(yr===2026&&q==='Q4')return;const r=(BY[yr].quarters||[]).find(z=>z.q===q);Q.push({k:yr+' '+q,yr,q,v:r?r.total:null})}));
+  const x=d3.scaleBand().domain(Q.map(d=>d.k)).range([L.x0+pad+(L.m?34:52),L.x1-pad]).padding(.18),y=d3.scaleLinear().domain([0,2e6]).range([L.y1-34,L.y0+(L.m?30:110)]);
+  axisY(g,y,L.x0+pad,L.x1-pad,[0,5e5,1e6,1.5e6,2e6],v=>v?'US$'+(v/1e6)+' bn':'');
+  if(!L.m)g.append('text').attr('x',L.x0+pad).attr('y',y(2e6)-34).attr('font-size',16).attr('fill','#26323d').text('Recorded exports each quarter, 2022 to September 2026');
+  g.selectAll('rect.q').data(Q).join('rect').attr('x',d=>x(d.k)).attr('width',x.bandwidth()).attr('y',d=>d.v==null?y(1.5e6):y(0)).attr('height',d=>d.v==null?y(0)-y(1.5e6):0).attr('fill',d=>d.v==null?'url(#gapp)':d.yr<2023||(d.yr===2023&&d.q==='Q1')?OTH:WAR)
+    .transition().duration(700).delay((d,i)=>i*30).attr('y',d=>d.v==null?y(1.5e6):y(d.v)).attr('height',d=>d.v==null?y(0)-y(1.5e6):y(0)-y(d.v));
+  [2022,2023,2024,2025,2026].forEach(yr=>g.append('text').attr('x',x(yr+' Q1')).attr('y',L.y1-12).attr('font-size',13).attr('fill',INK3).text(yr));
+  const gx=(x('2023 Q2')+x('2023 Q4')+x.bandwidth())/2;g.append('text').attr('x',gx).attr('y',y(1.5e6)-10).attr('text-anchor','middle').attr('font-size',14).attr('font-weight',600).attr('fill','#53606b').text('No digest');
+  const wx=x('2023 Q2');g.append('line').attr('x1',wx-x.step()*x.padding()/2).attr('x2',wx-x.step()*x.padding()/2).attr('y1',y(0)).attr('y2',y(2e6)+4).attr('stroke',WAR).attr('stroke-width',1.5).attr('stroke-dasharray','4 3');
+  g.append('text').attr('x',wx-x.step()*x.padding()/2-6).attr('y',y(2e6)+16).attr('text-anchor','end').attr('font-size',14).attr('font-weight',600).attr('fill',WAR).text('15 April 2023');
+  const l=x('2026 Q3');note(g,l+x.bandwidth()/2,y(BY[2026].quarters[2].total),l-(L.m?40:90),y(1.95e6),[bn(BY[2026].quarters[2].total),'Q3 2026'],'middle');
+  fadeIn(g)}
+
+function silhouettes(){const g=C.append('g');const top=cumTop.slice(0,12),cols=L.m?3:4,rows=Math.ceil(top.length/cols);
+  const cw=L.w/cols,ch=(L.h-(L.m?0:50))/rows,oy=L.y0+(L.m?0:50);
+  if(!L.m)g.append('text').attr('x',L.x0).attr('y',L.y0+20).attr('font-size',16).attr('fill','#26323d').text('The twelve biggest buyers, 2003–2026, filled by when they bought (shapes not to scale)');
+  top.forEach(([k,v],i)=>{const f=FB[k];if(!f)return;const cx=L.x0+(i%cols)*cw,cy=oy+Math.floor(i/cols)*ch,lab=L.m?30:38;
+    const c=cent[k],main=f.geometry.type==='MultiPolygon'?{type:'Polygon',coordinates:f.geometry.coordinates.slice().sort((a,b)=>d3.geoArea({type:'Polygon',coordinates:b})-d3.geoArea({type:'Polygon',coordinates:a}))[0]}:f,pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]).fitExtent([[cx+10,cy+8],[cx+cw-10,cy+ch-lab-6]],k==='USA'||k==='CAN'||k==='IDN'?f:main).clipExtent([[cx,cy],[cx+cw,cy+ch-lab]]),pa=d3.geoPath(pr),b=pa.bounds(f);
+    const id='cl'+k;defs.select('#'+id).remove();defs.append('clipPath').attr('id',id).append('path').attr('d',pa(f));
+    const e=cumEra[k],tt=e.oil+e.gold+e.war;let yb=b[1][1];const hh=b[1][1]-b[0][1];
+    const sg=g.append('g').attr('clip-path',`url(#${id})`);
+    g.append('path').attr('d',pa(f)).attr('fill','#f4f1ea');
+    const sg2=g.append('g').attr('clip-path',`url(#${id})`);
+    [['oil',OIL],['gold',GOLD],['war',WAR]].forEach(([era,col])=>{const h=hh*e[era]/tt;sg2.append('rect').attr('x',b[0][0]-2).attr('width',b[1][0]-b[0][0]+4).attr('y',b[1][1]).attr('height',0).attr('fill',col).transition().duration(900).delay(i*60).attr('y',yb-h).attr('height',h+.5);yb-=h});
+    g.append('path').attr('d',pa(f)).attr('fill','none').attr('stroke',INK).attr('stroke-width',1.1);
+    const t=g.append('text').attr('x',cx+cw/2).attr('y',cy+ch-lab+14).attr('text-anchor','middle').attr('font-size',L.m?12.5:14);
+    t.append('tspan').attr('fill',INK3).text((i+1)+'  ');t.append('tspan').attr('font-weight',600).attr('fill',INK).text(nm(k));
+    g.append('text').attr('x',cx+cw/2).attr('y',cy+ch-lab+31).attr('text-anchor','middle').attr('font-size',L.m?12:13.5).attr('fill','#53606b').text(bn(v));
+  });fadeIn(g)}
+
+// ---------- steps
+const lastYr=2025,L25=BY[2025];
+const chapters=[
+ {n:'Sudan and its buyers',c:'#0f4c81'},{n:'The oil era',c:OIL},{n:'The break',c:'#6b7782'},{n:'The gold era',c:GOLD},{n:'The war years',c:WAR},{n:'What it adds up to',c:BLUE}];
+const kc=(k,c)=>({CHN:OIL,ARE:GOLD,EGY:WAR}[k]||c||OTH);
+const S=[
+ {ch:0,t:`Sudan sold ${bn(TOT)} abroad in 24 years.`,b:`That is every export the Central Bank of Sudan recorded from 2003 to September 2026, sold to <b>${nBuyers}</b> countries. Nearly all of it left through Port Sudan on the Red Sea.`,
+  key:()=>[{l:'Petroleum',p:pc(PET/TOT),v:PET,c:OIL},{l:'Everything else',p:pc(1-PET/TOT),v:TOT-PET,c:OTH}],
+  draw:()=>globe({rot:[-32,-14,0],vals:cum,color:BLUE,labels:[[PS,'Port Sudan','pt'],['SDN','Sudan','big']]})},
+ {ch:0,t:`Half of it went to one country.`,b:`China bought <b>${bn(cum.CHN)}</b>, almost all of it before 2012. The UAE comes second with <b>${bn(cum.ARE)}</b>. Each line runs from Port Sudan to a buyer and is as wide as everything that buyer paid.`,
+  key:()=>[{l:'China',p:pc(cum.CHN/TOT),v:cum.CHN,c:OIL},{l:'UAE',p:pc(cum.ARE/TOT),v:cum.ARE,c:GOLD},{l:'Every other buyer',p:pc(1-(cum.CHN+cum.ARE)/TOT),v:TOT-cum.CHN-cum.ARE,c:OTH}],
+  draw:()=>globe({rot:[-72,-18,0],vals:cum,color:k=>kc(k,BLUE),arcs:cumTop,arcColor:k=>kc(k,BLUE),labels:[['CHN','China'],['ARE','UAE'],['SAU','Saudi Arabia'],['JPN','Japan'],[PS,'Port Sudan','pt']]})},
+ {ch:1,t:`Oil made exports four times larger in five years.`,b:`Sudan began shipping crude in 1999. Sales rose from <b>${bn(BY[2003].total)}</b> in 2003 to <b>${bn(BY[2008].total)}</b> in 2008, and in every one of those years petroleum was more than four in five dollars earned.`,
+  draw:()=>{hideGlobe();yearBars({hi:yr=>yr<=2011,notes:(g,x,y)=>note(g,x(2008)+x.bandwidth()/2,y(BY[2008].total),x(2008)+x.bandwidth()/2+(L.m?60:110),y(12e6)+14,[bn(BY[2008].total),'the peak, 2008'],'start')})}},
+ {ch:1,t:`China bought three quarters of it.`,b:`In 2008 China took <b>${pc(sh(BY[2008],'CHN'))}</b> of Sudan’s exports and Japan <b>${pc(sh(BY[2008],'JPN'))}</b>. Tankers left Port Sudan for the east, and the rest of the world bought very little.`,
+  key:()=>[{l:'China',p:pc(sh(BY[2008],'CHN')),v:sh(BY[2008],'CHN'),c:OIL},{l:'Japan',p:pc(sh(BY[2008],'JPN')),v:sh(BY[2008],'JPN'),c:'#6b7782'},{l:'Every other buyer',p:pc(1-sh(BY[2008],'CHN')-sh(BY[2008],'JPN')),v:1-sh(BY[2008],'CHN')-sh(BY[2008],'JPN'),c:OTH}],
+  draw:()=>{C.selectAll('*').remove();globe({rot:[-82,-20,0],vals:BY[2008].countries,color:k=>kc(k,'#6b7782'),arcs:Object.entries(BY[2008].countries),arcColor:k=>k==='CHN'?OIL:'#6b7782',labels:[['CHN','China'],['JPN','Japan'],['IND','India'],[PS,'Port Sudan','pt']]})}},
+ {ch:1,t:`Crude oil was 93 of every 100 dollars.`,b:`Cotton, gum arabic, sesame and livestock, the goods Sudan had sold for a century, shrank to a sliver of the total.`,
+  key:()=>wparts(2008).map(p=>({l:p.l,p:p.n+'%',v:Math.max(p.n,.6),c:p.c})),draw:()=>{hideGlobe();waffle(2008)}},
+ {ch:2,t:`In 2012 exports fell by two thirds.`,b:`South Sudan became independent in July 2011 and took most of the oil fields with it. Exports dropped from <b>${bn(BY[2011].total)}</b> to <b>${bn(BY[2012].total)}</b>, and the 2012 digest records no crude sales at all.`,
+  draw:()=>{hideGlobe();yearBars({hi:yr=>yr===2011||yr===2012,notes:(g,x,y)=>note(g,x(2012)+x.bandwidth()/2,y(BY[2012].total),x(2012)+x.bandwidth()/2+(L.m?50:90),y(9e6),[pc(BY[2012].total/BY[2011].total-1).replace('-','−'),'2011 to 2012'],'start')})}},
+ {ch:2,t:`The oil now lay across a border.`,b:`The fields of the south, dark on the map, became another country’s. Sudan kept the pipeline and Port Sudan, and the Halaib Triangle in the north-east is drawn here as part of Sudan.`,
+  draw:()=>{hideGlobe();sudanMap()}},
+ {ch:3,t:`Gold took oil’s place.`,b:`Gold was <b>1%</b> of exports in 2008. It was <b>${pc(BY[2012].commodities.gold/BY[2012].total)}</b> in 2012 and <b>${pc(L25.commodities.gold/L25.total)}</b> in 2025. Livestock and sesame grew too, and in 2018 the basket was the broadest it has been.`,
+  draw:()=>{hideGlobe();lines({years:Y.map(y=>y.year),title:'Share of each year’s exports',series:[{l:'Crude oil',c:OIL,f:yr=>(BY[yr].commodities.crude_oil||0)/BY[yr].total,dy:8},{l:'Gold',c:GOLD,f:yr=>(BY[yr].commodities.gold||0)/BY[yr].total,dy:-6,w:3.5}]})}},
+ {ch:3,t:`The UAE bought nearly all of the gold.`,b:`From 2020 to 2024 at least <b>95%</b> of recorded gold went to the UAE, and in 2021 all of it did. In 2024 the UAE took <b>${pc(sh(BY[2024],'ARE'))}</b> of everything Sudan sold.`,
+  key:()=>[{l:'UAE',p:pc(sh(BY[2024],'ARE')),v:sh(BY[2024],'ARE'),c:GOLD},{l:'Saudi Arabia',p:pc(sh(BY[2024],'SAU')),v:sh(BY[2024],'SAU'),c:'#8f9aa4'},{l:'Every other buyer',p:pc(1-sh(BY[2024],'ARE')-sh(BY[2024],'SAU')),v:1-sh(BY[2024],'ARE')-sh(BY[2024],'SAU'),c:OTH}],
+  draw:()=>{C.selectAll('*').remove();globe({rot:[-44,-20,0],vals:BY[2024].countries,color:k=>k==='ARE'?GOLD:'#8f9aa4',arcs:Object.entries(BY[2024].countries),arcColor:k=>k==='ARE'?GOLD:'#8f9aa4',labels:[['ARE','UAE'],['SAU','Saudi Arabia'],['EGY','Egypt'],['CHN','China'],[PS,'Port Sudan','pt']]})}},
+ {ch:3,t:`Twelve countries bought ${pc(d3.sum(cumTop.slice(0,12),d=>d[1])/TOT)} of it all.`,b:`Each shape is filled by when that country bought: dark for the oil years, gold for 2012 to 2022, red for the war. China is almost all oil. The UAE is gold. Egypt, Saudi Arabia and India bought in all three.`,
+  key:()=>[{l:'Oil era',p:'2003–2011',v:1,c:OIL},{l:'Gold era',p:'2012–2022',v:1,c:GOLD},{l:'War years',p:'2023–2026',v:1,c:WAR}],
+  draw:()=>{hideGlobe();silhouettes()}},
+ {ch:4,t:`The war began on 15 April 2023, and the record went quiet.`,b:`The Central Bank published January to March 2023, then nothing for the rest of the year. When the digests came back in 2024, most quarters brought in US$0.4–0.9 bn, until sales rose in 2026.`,
+  draw:()=>{hideGlobe();quarters()}},
+ {ch:4,t:`Gold turned from the UAE to Egypt.`,b:`The UAE took <b>${pc(goldBy(2024,'ARE'))}</b> of recorded gold in 2024 and <b>${pc(goldBy(2025,'ARE'))}</b> in 2025. In the first half of 2026 Egypt took <b>${pc(goldBy(2026,'EGY'))}</b>, and the UAE does not appear among gold buyers at all.`,
+  draw:()=>{hideGlobe();lines({years:[2020,2021,2022,2023,2024,2025,2026],xl:yr=>yr===2026?'2026 H1':yr===2023?'2023 Q1':yr,title:'Share of recorded gold sold to each country',series:[{l:'UAE',c:GOLD,f:yr=>goldBy(yr,'ARE'),w:3.5,dot:4.5},{l:'Egypt',c:WAR,f:yr=>goldBy(yr,'EGY'),w:3.5,dot:4.5}]})}},
+ {ch:4,t:`In 2026 Egypt became the biggest buyer.`,b:`Egypt took <b>${pc(sh(BY[2026],'EGY'))}</b> of the exports with a known buyer in January to June 2026, ahead of Saudi Arabia and Oman. Sales also rose: <b>${bn(BY[2026].total)}</b> in nine months, more than in all of 2025.`,
+  key:()=>{const y=BY[2026];return[{l:'Egypt',p:pc(sh(y,'EGY')),v:sh(y,'EGY'),c:WAR},{l:'Saudi Arabia',p:pc(sh(y,'SAU')),v:sh(y,'SAU'),c:'#8f9aa4'},{l:'Oman',p:pc(sh(y,'OMN')),v:sh(y,'OMN'),c:'#b3bcc5'},{l:'Every other buyer',p:pc(1-sh(y,'EGY')-sh(y,'SAU')-sh(y,'OMN')),v:1-sh(y,'EGY')-sh(y,'SAU')-sh(y,'OMN'),c:'#d3dae0'}]},
+  draw:()=>{C.selectAll('*').remove();globe({rot:[-36,-22,0],vals:BY[2026].countries,color:k=>k==='EGY'?WAR:'#8f9aa4',arcs:Object.entries(BY[2026].countries),arcColor:k=>k==='EGY'?WAR:'#8f9aa4',labels:[['EGY','Egypt'],['SAU','Saudi Arabia'],['OMN','Oman'],['IND','India'],[PS,'Port Sudan','pt']]})}},
+ {ch:5,t:`In 20 of 24 years one buyer took more than a third.`,b:`First China, then the UAE, now Egypt. Sudan has never sold to a broad market for long: when one buyer goes, the next one takes its place.`,
+  key:()=>[{l:'China',p:'2003–2014',v:12,c:OIL},{l:'UAE',p:'2015–2025',v:11,c:GOLD},{l:'Egypt',p:'2026',v:1,c:WAR}],
+  draw:()=>{hideGlobe();const top=yr=>{const y=BY[yr],e=Object.entries(y.countries).sort((a,b)=>b[1]-a[1])[0];return e};
+    lines({years:Y.map(y=>y.year),title:'Share of each year’s exports bought by the single biggest buyer',series:[{l:'Biggest buyer',c:'#53606b',w:2,dot:6,f:yr=>sh(BY[yr],top(yr)[0]),dotc:yr=>kc(top(yr)[0])}],
+      notes:(g,x,y)=>{g.append('line').attr('x1',x(2003)-10).attr('x2',x(2026)+10).attr('y1',y(1/3)).attr('y2',y(1/3)).attr('stroke',INK).attr('stroke-dasharray','3 3');g.append('text').attr('x',x(2003)-10).attr('y',y(1/3)+18).attr('font-size',13).attr('fill',INK).text('one third')}})}},
+ {ch:5,t:`See every buyer, every good and every quarter.`,b:`The map lets you pick any year from 2003 to 2026, follow each flow from Port Sudan and check every number against the digest it came from.`,ends:1,
+  draw:()=>{C.selectAll('*').remove();globe({rot:[-35,-15,0],vals:cum,color:k=>kc(k,BLUE),arcs:cumTop.slice(0,40),arcColor:k=>kc(k,BLUE),labels:[[PS,'Port Sudan','pt']]})}}
+];
+
+// ---------- progress and navigation
+const prog=$('#prog');let cur=0;
+S.forEach((s,i)=>{if(i&&s.ch!==S[i-1].ch){const g=document.createElement('span');g.className='gap';prog.appendChild(g)}
+  const b=document.createElement('button');b.setAttribute('aria-label',`Step ${i+1}: ${chapters[s.ch].n}`);b.innerHTML='<i></i>';b.onclick=()=>go(i);prog.appendChild(b);s.btn=b});
+function go(i,first){cur=Math.max(0,Math.min(S.length-1,i));const s=S[cur];
+  S.forEach((z,j)=>{z.btn.className=j<cur?'done':j===cur?'on':'';z.btn.setAttribute('aria-current',j===cur?'step':'false')});
+  const tx=$('#text');tx.innerHTML='';const wrap=document.createElement('div');wrap.className='fade';
+  wrap.innerHTML=`<p class="kick"><i style="background:${chapters[s.ch].c}"></i>${chapters[s.ch].n}</p><h1>${s.t}</h1><p class="body">${s.b}</p>`+(s.ends?`<div class="ends"><a class="p" href="../web/">Enter the map</a><a href="../paper/Sudan%20exports%202003-2026%20paper.pdf">Read the paper</a><a href="https://github.com/ALKAMELGIS/Sudan_Exports">Data and code</a></div>`:'');
+  tx.appendChild(wrap);
+  document.querySelectorAll('body>.key').forEach(k=>k.remove());
+  let k=null;if(s.key){k=key(s.key());k.classList.add('fade');if(innerWidth<=760)wrap.appendChild(k);else document.body.appendChild(k)}
+  layout();if(k&&!L.m){k.style.left=L.kx+'px';k.style.top=(L.cy-160)+'px'}
+  C.interrupt().transition().duration(300).style('opacity',0).remove();C=svg.append('g');
+  s.draw();
+  $('#prev').disabled=cur===0;$('#next').innerHTML=cur===S.length-1?'Start again <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9M2.5 2.5v3h3"/></svg>':'Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg>';
+  if(!first)history.replaceState(null,'','#step-'+(cur+1));
+}
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur===S.length-1?0:cur+1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '&&e.target===document.body){e.preventDefault();go(cur+1)}else if(e.key==='ArrowLeft')go(cur-1);else if(e.key==='Escape')location.href='../'});
+let tx0=null;addEventListener('touchstart',e=>{tx0=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(tx0==null)return;const dx=e.changedTouches[0].clientX-tx0;if(Math.abs(dx)>60)go(cur+(dx<0?1:-1));tx0=null});
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>go(cur,true),150)});
+const m=/step-(\d+)/.exec(location.hash);go(m?+m[1]-1:0,true);
+$('#load').classList.add('gone');
+})().catch(e=>{document.getElementById('load').textContent='The story could not load. Please reload the page.';console.error(e)});
+</script>
+</body>
+</html>

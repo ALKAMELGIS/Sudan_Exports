@@ -36,6 +36,7 @@ header{position:relative;z-index:3}
 .btn:hover{background:#0b1218}
 .btn:focus-visible,.nav a:focus-visible,.txt:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .btn.sm{padding:10px 14px;font-size:15px}
+.btn.story{background:var(--blue)}.btn.story:hover{background:#0b3c66}
 .txt{font:600 16px var(--sans);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;color:var(--ink)}
 
 /* hero */
@@ -131,6 +132,7 @@ footer b{color:var(--ink);font-weight:600}
 <header class="wrap">
   <nav class="nav" aria-label="Main">
     <a class="logo" href="./"><svg width="24" height="24" viewBox="0 0 26 26" fill="none" stroke="#16212b" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="13" r="10.5"/><ellipse cx="13" cy="13" rx="4.6" ry="10.5"/><path d="M2.5 13h21M4.5 7.5h17M4.5 18.5h17"/></svg>Sudan's Exports</a>
+    <a class="l" href="story/">Story</a>
     <a class="l" href="#eras">Three eras</a>
     <a class="l" href="#data">The data</a>
     <a class="l" href="paper/Sudan%20exports%202003-2026%20paper.pdf">Paper</a>
@@ -149,7 +151,7 @@ footer b{color:var(--ink);font-weight:600}
       <p class="sent" id="sent">The UAE took 35% and Egypt 27%. Gold was 58% of everything sold.</p>
       <div class="acts">
         <a class="btn" href="web/">Enter the map <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="txt" href="#eras">How the trade changed</a>
+        <a class="btn story" href="story/">Read the story</a>
       </div>
     </div>
     <figure class="gwrap">
@@ -161,7 +163,7 @@ footer b{color:var(--ink);font-weight:600}
   <section class="band" id="eras">
     <div class="wrap">
       <h2>Oil, then gold, then war</h2>
-      <p class="intro">Sudan changed what it sells twice in twenty years, and each time the buyers changed with it. Bars show recorded exports each year; the darker part is petroleum, and the faded bars of 2023 and 2026 are part years.</p>
+      <p class="intro">Sudan changed what it sells twice in twenty years, and each time the buyers changed with it. <a href="story/">Read it as a story in fifteen steps</a>. Bars show recorded exports each year; the darker part is petroleum, and the faded bars of 2023 and 2026 are part years.</p>
       <div class="bars"><svg id="bars" role="img" aria-label="Sudan's recorded exports by year, 2003 to 2026, split into petroleum and other goods"></svg></div>
       <div class="eras">
         <div class="era" style="border-color:var(--oil)"><h3>The oil era</h3><div class="yrs">2003–2011</div><p>Crude oil was <b>87%</b> of exports on average, and China bought <b>73%</b> of everything. Exports peaked at <b>US$11.7 bn</b> in 2008.</p></div>
