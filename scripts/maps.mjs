@@ -54,20 +54,6 @@ function map({year,mode,file,extent,routes=false,labelsN=9,legendTitle}){
  if(mode!=='trend'){const seen=new Set(lab.map(e=>e[0]));for(const reg of ['Americas','Oceania','Europe','Asia','Africa']){const f=rs.find(([i])=>D.regions?.[i]===reg);if(f&&!seen.has(f[0])){lab.push(f);seen.add(f[0])}}}
  for(const [i,v] of lab){if(!cent[i])continue;const p=proj(cent[i]);if(!p||p[0]<20||p[0]>Wd-20)continue;const t1=nm(i),t2=mode==='trend'?'r = '+v.toFixed(2):money(v);const w=Math.max(t1.length*15.5,t2.length*13)+14,bx={x:p[0]+8,y:p[1]-46,w,h:56};if(box.some(k=>hit(k,bx)))continue;box.push(bx);
   out+=`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#16212b"/><text x="${p[0]+9}" y="${p[1]-18}" class="a">${esc(t1)}</text><text x="${p[0]+9}" y="${p[1]+8}" class="b">${esc(t2)}</text>`}
- // inset: Sudan's north-east, so the Halaib Triangle (drawn as part of Sudan) can be seen at world scale
- {const X=36,Y=498,IW=330,IH=262,ip=d3g.geoMercator().clipExtent([[X,Y+34],[X+IW,Y+IH]]);
-  ip.fitExtent([[X,Y+34],[X+IW,Y+IH]],{type:'MultiPoint',coordinates:[[31.2,19.3],[38.4,24.4]]});const pp=d3g.geoPath(ip);
-  out+=`<rect x="${X}" y="${Y}" width="${IW}" height="${IH}" fill="#e3e9ee" stroke="#8a95a0" stroke-width="1.2"/>`;
-  for(const f of feats){if(!['SDN','EGY','SAU','ERI','LBY','TCD'].includes(f.id))continue;const d=pp(f);if(!d)continue;out+=`<path d="${d}" fill="${f.id==='SDN'?'url(#hs)':(f.id==='EGY'?fill(f.id):'#ffffff')}" stroke="#7d8892" stroke-width="1.1"/>`}
-  const p22a=ip([31.2,22]),p22b=ip([37.6,22]);out+=`<path d="M${p22a}L${p22b}" fill="none" stroke="#16212b" stroke-width="1.4" stroke-dasharray="6 4"/>`;
-  const tri=[[36.87,22.0],[36.23,22.63],[35.70,22.94],[35.38,22.86],[35.15,22.70],[34.86,22.60],[34.62,22.42],[34.38,22.30],[34.20,22.13],[34.08,22.0]];
-  out+=`<path d="M${tri.map(q=>ip(q)).join('L')}Z" fill="none" stroke="#b63a2f" stroke-width="2.6"/>`;
-  const lt=ip([35.3,23.55]),la=ip([35.5,22.55]);out+=`<path d="M${lt[0]},${lt[1]+6}L${la[0]},${la[1]-4}" fill="none" stroke="#b63a2f" stroke-width="1.4"/>`;
-  out+=`<text x="${lt[0]}" y="${lt[1]}" class="ih" text-anchor="middle">Halaib Triangle</text>`;
-  const ts=ip([33.1,20.6]),te=ip([32.3,24.0]),pt=ip(PS);out+=`<text x="${ts[0]}" y="${ts[1]}" class="in" text-anchor="middle">SUDAN</text><text x="${te[0]}" y="${te[1]}" class="in" text-anchor="middle">EGYPT</text>`;
-  out+=`<circle cx="${pt[0]}" cy="${pt[1]}" r="5" fill="#fff" stroke="#16212b" stroke-width="2.4"/><text x="${pt[0]-8}" y="${pt[1]+6}" class="is" text-anchor="end">Port Sudan</text>`;
-  const l22=ip([31.3,21.82]);out+=`<text x="${l22[0]}" y="${l22[1]+18}" class="is">22°N</text>`;
-  out+=`<rect x="${X}" y="${Y}" width="${IW}" height="34" fill="#ffffff" stroke="#8a95a0" stroke-width="1.2"/><text x="${X+12}" y="${Y+24}" class="it">Sudan's north-east</text>`}
  const ps=proj(PS),kr=proj(KRT);out+=`<circle cx="${ps[0]}" cy="${ps[1]}" r="7" fill="#fff" stroke="#16212b" stroke-width="3"/><text x="${ps[0]+12}" y="${ps[1]+28}" class="c">Port Sudan</text>`;
  // legend: a horizontal band under the map
  const MH=Ht; let LH2=96, items=[], title='';
@@ -82,7 +68,7 @@ function map({year,mode,file,extent,routes=false,labelsN=9,legendTitle}){
   items.forEach(([c,t],k)=>{const cx=14+(k%cols)*slot,cy=MH+74+Math.floor(k/cols)*40;
    L+=`<rect x="${cx}" y="${cy-sq/2}" width="${sq*1.6}" height="${sq}" fill="${c}" stroke="#9aa5ae" stroke-width="1"/><text x="${cx+sq*1.6+12}" y="${cy}" dominant-baseline="central" class="l">${esc(t)}</text>`})
   LH2=58+rowsN*40}
- const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${Wd}" height="${Ht+LH2}" viewBox="0 0 ${Wd} ${Ht+LH2}"><style>text{font-family:'Source Sans 3',sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.a{font-size:30px;font-weight:700;fill:#16212b}.b{font-size:26px;fill:#3d4852}.c{font-size:28px;font-weight:700;fill:#16212b}.l{font-size:26px;fill:#16212b;stroke:none}.lh{font-size:27px;font-weight:700;fill:#16212b;stroke:none}.ih{font-size:22px;font-weight:700;fill:#b63a2f}.in{font-size:21px;font-weight:700;fill:#53606b;letter-spacing:2px;stroke:none}.is{font-size:19px;fill:#16212b}.it{font-size:21px;font-weight:700;fill:#16212b;stroke:none}</style><rect width="${Wd}" height="${Ht+LH2}" fill="#ffffff"/>${out}${L}</svg>`;
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${Wd}" height="${Ht+LH2}" viewBox="0 0 ${Wd} ${Ht+LH2}"><style>text{font-family:'Source Sans 3',sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.a{font-size:30px;font-weight:700;fill:#16212b}.b{font-size:26px;fill:#3d4852}.c{font-size:28px;font-weight:700;fill:#16212b}.l{font-size:26px;fill:#16212b;stroke:none}.lh{font-size:27px;font-weight:700;fill:#16212b;stroke:none}</style><rect width="${Wd}" height="${Ht+LH2}" fill="#ffffff"/>${out}${L}</svg>`;
  fs.writeFileSync('build/'+file+'.svg',svg)}
 map({year:2008,mode:'good',file:'map_2008',labelsN:14});
 map({year:2018,mode:'good',file:'map_2018',labelsN:14});
