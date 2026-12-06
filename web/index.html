@@ -5,6 +5,7 @@
 <title>Sudan's Exports Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>window.EMBED=/[?&]embed=1/.test(location.search);if(EMBED)document.documentElement.classList.add('embed')</script>
 <style>
 /* VOICE work: a public trade reference, reading model borrowed from wherewelive.bogachev.fr, identity of its own
    IDEA a shipping ledger for Sudan: the origin in desert sand, buyers in Red Sea blue, every column capped with the good it mostly bought
@@ -188,6 +189,15 @@ svg text{font-family:var(--sans)}
  #prev{display:none}#next{display:none}
  .ch{flex-wrap:wrap;gap:10px 16px}.ch .sz{margin-left:0}
 }
+
+/* embed: the landing page shows only the globe and the Flow choices */
+html.embed,html.embed body{height:100%!important;overflow:hidden!important;background:transparent}
+html.embed .app{height:100%!important;display:block!important}
+html.embed #map{position:absolute!important;inset:0!important;height:auto!important;min-height:0!important}
+html.embed .panel,html.embed .story,html.embed .nav,html.embed .zoom,html.embed .side,html.embed .lg,html.embed .chart,html.embed .credit,html.embed #clist,html.embed #loader .nm,html.embed #loader .rule{display:none!important}
+html.embed .fs{position:absolute!important;top:6px!important;left:0!important;right:0!important;justify-content:center!important;font-size:15px}
+html.embed #loader{background:transparent}
+@media (pointer:coarse){html.embed #map{pointer-events:none}}
 </style>
 
 <div id="loader" role="status" aria-live="polite"><div class="in">
@@ -520,7 +530,7 @@ function render(){
  if(!svg||!Wd)return;
  document.querySelector('.app').classList.toggle('zoomed',S.k>1.25&&Wd>860);
  if(Math.abs(ZP.k-S.k)>1e-9){ZP=d3.zoomIdentity.translate(ZP.x,ZP.y).scale(S.k);svg.node().__zoom=ZP;$('#zlev').textContent=S.k.toFixed(1)+'×'}const y=Y(),narrow=Wd<860;
- R=narrow?Math.min(Wd*.46,Ht*.46):Math.min(Ht*.74,Wd*.4);C=narrow?[Wd/2,Ht*.52]:[Wd*.6,Ht*.56];
+ R=window.EMBED?Math.min(Wd*.47,(Ht-36)*.47):narrow?Math.min(Wd*.46,Ht*.46):Math.min(Ht*.74,Wd*.4);C=window.EMBED?[Wd/2,Ht/2+16]:narrow?[Wd/2,Ht*.52]:[Wd*.6,Ht*.56];
  if(S.proj==='globe')proj=d3.geoOrthographic().rotate(S.rot).scale(R*S.k).translate(C).clipAngle(90);
  else{proj=d3.geoEqualEarth().rotate([-25,0]).fitExtent([[narrow?8:440,70],[Wd-20,Ht-(narrow?20:250)]],{type:'Sphere'});proj.scale(proj.scale()*S.k).translate([proj.translate()[0]+S.tx,proj.translate()[1]+S.ty])}
  const path=d3.geoPath(proj);

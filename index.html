@@ -53,6 +53,7 @@ h1{font:700 clamp(40px,4.6vw,64px)/1.03 var(--serif);letter-spacing:-.025em;marg
 .globe{position:relative;height:min(74svh,720px);min-height:420px}
 figcaption{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:4px}
 .globe svg{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.globe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:transparent}
 .globe svg:active{cursor:grabbing}
 .key{display:grid;grid-template-columns:repeat(3,auto);gap:5px 18px;font-size:14px;color:var(--ink2)}
 .key i{display:inline-block;width:12px;height:12px;border:1px solid rgba(22,33,43,.25);vertical-align:-1px;margin-right:7px}
@@ -155,8 +156,8 @@ footer b{color:var(--ink);font-weight:600}
       </div>
     </div>
     <figure class="gwrap">
-      <div class="globe" id="globe" role="img" aria-label="Globe showing Sudan's export buyers in 2025, coloured by the good each bought most, with routes from Port Sudan"></div>
-      <figcaption><span class="cap" id="cap">2025 · drag to turn</span><span class="key" id="key"></span></figcaption>
+      <div class="globe" id="globe"><iframe src="web/?embed=1" title="Globe showing Sudan's export buyers in 2025, with flows from Port Sudan" loading="eager"></iframe></div>
+      <figcaption><span class="cap" id="cap">2025 · drag to turn, pick a flow style above</span><span class="key" id="key"></span></figcaption>
     </figure>
   </div>
 
@@ -245,75 +246,10 @@ footer b{color:var(--ink);font-weight:600}
   document.getElementById('totl').textContent = 'exported in ' + yr + ', the last full year';
   document.getElementById('sent').textContent = `The ${nm(buyers[0][0])} took ${pc(buyers[0][1] / tot)} and ${nm(buyers[1][0])} ${pc(buyers[1][1] / tot)}. ${C[goods[0][0]].en} was ${pc(goods[0][1] / tot)} of everything sold.`;
 
-  // ---- globe
-  const host = document.getElementById('globe');
-  const svg = d3.select(host).insert('svg', ':first-child');
-  const proj = d3.geoOrthographic().clipAngle(90).precision(.4), path = d3.geoPath(proj);
+  // ---- globe: the map system itself runs in the iframe (web/?embed=1); here only the key under it
   const main = {}; Object.entries(Yr.cc || {}).forEach(([k, g]) => { const e = Object.entries(g).sort((a, b) => b[1] - a[1])[0]; if (e) main[k] = e[0]; });
-  const col = k => (C[main[k]] || C.other || {color: '#a6adb4'}).color;
-  const vmax = buyers[0][1], tint = v => .35 + .65 * Math.sqrt(v / vmax);
-  const defs = svg.append('defs');
-  const sh = defs.append('radialGradient').attr('id', 'sh').attr('cx', '38%').attr('cy', '34%').attr('r', '75%');
-  sh.append('stop').attr('offset', '0%').attr('stop-color', '#ffffff');
-  sh.append('stop').attr('offset', '100%').attr('stop-color', '#dfe5ea');
-  const pat = defs.append('pattern').attr('id', 'hatch').attr('width', 5).attr('height', 5).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)');
-  pat.append('rect').attr('width', 5).attr('height', 5).attr('fill', '#e2cfa5'); pat.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 5).attr('stroke', '#a8874f').attr('stroke-width', 1.2);
-  const sphere = svg.append('path').datum({type: 'Sphere'}).attr('fill', 'url(#sh)').attr('stroke', '#c7d0d8');
-  const grat = svg.append('path').datum(d3.geoGraticule10()).attr('fill', 'none').attr('stroke', '#d6dde3').attr('stroke-width', .6);
-  const land = svg.append('g').selectAll('path').data(feats).join('path')
-    .attr('fill', d => d.id === 'SDN' ? 'url(#hatch)' : Yr.countries[d.id] ? d3.interpolateRgb('#ffffff', col(d.id))(tint(Yr.countries[d.id])) : '#ffffff')
-    .attr('stroke', '#c3cbd3').attr('stroke-width', .5);
-  const top = buyers.slice(0, 18);
-  const wmax = Math.sqrt(vmax);
-  const arcs = svg.append('g').attr('fill', 'none').attr('stroke-linecap', 'round').selectAll('path').data(top).join('path')
-    .attr('stroke', d => col(d[0])).attr('stroke-opacity', .85).attr('stroke-width', d => .8 + 5 * Math.sqrt(d[1]) / wmax)
-    .datum(d => ({d, line: {type: 'LineString', coordinates: d3.range(0, 1.0001, .04).map(d3.geoInterpolate(PS, cent[d[0]] || PS))}}));
-  const port = svg.append('g');
-  port.append('circle').attr('r', 5).attr('fill', '#16212b').attr('stroke', '#fff').attr('stroke-width', 2);
-  const labs = svg.append('g').attr('font-family', 'Source Sans 3, system-ui, sans-serif').selectAll('g').data(buyers.slice(0, 8)).join('g');
-  labs.append('text').attr('font-size', 14).attr('font-weight', 700).attr('fill', '#16212b').attr('stroke', '#eef1f3').attr('stroke-width', 4).attr('paint-order', 'stroke').attr('x', 8).attr('y', -6).text(d => nm(d[0]));
-  labs.append('text').attr('font-size', 13).attr('fill', '#53606b').attr('stroke', '#eef1f3').attr('stroke-width', 4).attr('paint-order', 'stroke').attr('x', 8).attr('y', 9).text(d => pc(d[1] / tot));
-  labs.append('circle').attr('r', 2.5).attr('fill', '#16212b');
-
-  // key: goods that lead at least one buyer this year
   const used = [...new Set(Object.values(main))].filter(k => C[k]).sort((a, b) => (Yr.commodities[b] || 0) - (Yr.commodities[a] || 0)).slice(0, 6);
   document.getElementById('key').innerHTML = used.map(k => `<span><i style="background:${C[k].color}"></i>${C[k].en}</span>`).join('');
-
-  let rot = [-48, -16, 0];
-  function size() {
-    const w = host.clientWidth, h = host.clientHeight, r = Math.min(w, h) / 2 - 10;
-    svg.attr('viewBox', `0 0 ${w} ${h}`); proj.translate([w / 2, h / 2]).scale(r);
-  }
-  function draw() {
-    proj.rotate(rot);
-    sphere.attr('d', path); grat.attr('d', path); land.attr('d', path);
-    arcs.attr('d', d => path(d.line));
-    const p = proj(PS), vis = c => d3.geoDistance(c, [-rot[0], -rot[1]]) < Math.PI / 2 - .05;
-    port.attr('transform', `translate(${p})`).attr('display', vis(PS) ? null : 'none');
-    const boxes = [];
-    labs.each(function (d) {
-      const c = cent[d[0]], el = d3.select(this);
-      if (!c || !vis(c)) return el.attr('display', 'none');
-      const [px, py] = proj(c), w = nm(d[0]).length * 7.6 + 12;
-      // try right, then left of the point; drop the label if both collide with a bigger buyer's
-      const opts = [[px, py - 20, px + w, py + 14, 'start', 8, 0], [px, py - 54, px + w, py - 20, 'start', 8, -34], [px - w, py - 20, px, py + 14, 'end', -8, 0],
-                    [px, py + 14, px + w, py + 48, 'start', 8, 34], [px - w, py + 14, px, py + 48, 'end', -8, 34]];
-      const ok = opts.find(([a, b, c2, d2]) => !boxes.some(([e, f, g, h]) => a < g && c2 > e && b < h && d2 > f));
-      if (!ok) return el.attr('display', 'none');
-      boxes.push(ok); el.attr('display', null).attr('transform', `translate(${px},${py})`);
-      el.selectAll('text').attr('text-anchor', ok[4]).attr('x', ok[5]).attr('dy', ok[6]);
-    });
-  }
-  size(); draw();
-  window.addEventListener('resize', () => { size(); draw(); });
-
-  // slow drift east and back, paused while dragging; still for reduced motion
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let drag = false, t0 = performance.now();
-  svg.call(d3.drag().on('start', () => drag = true).on('drag', e => { const k = 75 / proj.scale(); rot = [rot[0] + e.dx * k, Math.max(-60, Math.min(60, rot[1] - e.dy * k)), 0]; draw(); })
-    .on('end', () => { drag = false; t0 = performance.now(); base = rot[0]; }));
-  let base = rot[0];
-  if (!still) d3.timer(() => { if (drag || document.hidden) return; const s = (performance.now() - t0) / 1000; rot = [base + 14 * Math.sin(s / 9), rot[1], 0]; draw(); });
 
   // ---- era bars
   const bs = d3.select('#bars'), bw = bs.node().clientWidth, bh = bs.node().clientHeight, m = {t: 10, r: 0, b: 26, l: 0};
