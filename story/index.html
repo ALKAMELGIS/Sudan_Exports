@@ -74,6 +74,14 @@ h1{font:700 clamp(30px,2.6vw,38px)/1.12 var(--serif);letter-spacing:-.015em;marg
   .credit{display:none}
 }
 @media (prefers-reduced-motion:reduce){.fade{animation:none}}
+#play{background:var(--blue);color:#fff;padding:0 18px 0 15px;gap:9px}
+#play[aria-pressed=true]{background:#0b3c66}
+#play svg{transform:none!important}
+.prog.playing button.on i{background:linear-gradient(90deg,var(--ink) calc(var(--p,0)*100%),#9aa5ae calc(var(--p,0)*100%))}
+html[lang=ar] .prog.playing button.on i{background:linear-gradient(270deg,var(--ink) calc(var(--p,0)*100%),#9aa5ae calc(var(--p,0)*100%))}
+.toast{position:fixed;left:50%;bottom:calc(110px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:8;background:var(--ink);color:#fff;font:500 15px/1.4 var(--sans);padding:10px 14px;border-radius:2px;max-width:min(520px,90vw);text-align:center}
+@media (max-width:760px){#play{padding:0 14px}#play span{display:none}}
+
 .lang{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:max(92px,env(safe-area-inset-right,0px));z-index:6;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 14px/1 var(--sans);padding:7px 11px;border-radius:2px;cursor:pointer}
 .lang:hover{border-color:var(--ink3)}
 html[lang=ar] .lang{font-family:"Source Sans 3",system-ui,sans-serif}
@@ -112,7 +120,8 @@ html[lang=ar] .close span{margin-left:0;margin-right:3px}
 <canvas id="dots" aria-hidden="true"></canvas>
 <svg id="vis" role="img" aria-label="Story picture"></svg>
 <div class="text" id="text" aria-live="polite"></div>
-<div class="nav"><button id="prev" aria-label="Previous step"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg></button><button id="next"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></button></div>
+<div class="nav"><button id="prev" aria-label="Previous step"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg></button><button id="next"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></button><button id="play" type="button" aria-pressed="false"></button></div>
+<div class="toast" id="toast" role="status" hidden></div>
 <div class="credit"><a href="https://github.com/ALKAMELGIS/Sudan_Exports">Mohamed Alkamel</a>, 2026 · Data: Central Bank of Sudan</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
@@ -266,7 +275,7 @@ function waffle(yr,instant){const g=C.append('g'),parts=wparts(yr);sizeCanvas();
   const nodes=parts.map(p=>({p,r:Math.sqrt(p.v)}));d3.packSiblings(nodes);if(AR)nodes.forEach(n=>n.x=-n.x);const enc=d3.packEnclose(nodes);
   const top=L.m?8:60,R=Math.min(L.w,L.h-top)/2*.96,sc=R/enc.r,ox=L.cx-enc.x*sc,oy=L.cy+top/2-enc.y*sc;
   nodes.forEach(n=>{n.X=ox+n.x*sc;n.Y=oy+n.y*sc;n.R=n.r*sc});
-  if(!L.m)g.append('text').attr('x',L.x0).attr('y',L.y0+20).attr('font-size',16).attr('fill','#26323d').text(T(`Every good Sudan sold in ${yr} as a circle, sized by its share of the total`,`كل سلعة صدّرها السودان في ${yr} دائرةٌ بحجم حصتها من المجموع`));
+  if(!L.m)g.append('text').attr('x',L.x0).attr('y',L.y0+20).attr('font-size',16).attr('fill','#26323d').text(T(`Every good Sudan exported in ${yr} as a circle, sized by its share of the total`,`كل سلعة صدّرها السودان في ${yr} دائرةٌ بحجم حصتها من المجموع`));
   const sp=Math.max(2.1,Math.min(2.9,R/120)),dr=sp*.32;DOTS=[];RINGS=[];
   nodes.forEach(n=>{const N=Math.max(12,Math.floor(n.R*n.R/(sp*sp)));
     for(let i=0;i<N;i++){const rr=sp*Math.sqrt(i),th=i*2.39996323;if(rr>n.R-dr)break;
@@ -429,12 +438,12 @@ function redSea(instant){const g=C.append('g'),v=BY[2025].countries,VM=d3.max(Ob
 // ---------- steps
 const lastYr=2025,L25=BY[2025];
 const chapters=[
- {n:T('Sudan and its buyers','السودان ووجهات صادراته'),c:'#0f4c81'},{n:T('The oil era','عصر النفط'),c:OIL},{n:T('The break','الانفصال'),c:'#6b7782'},{n:T('The gold era','عصر الذهب'),c:GOLD},{n:T('The war years','سنوات الحرب'),c:WAR},{n:T('What it adds up to','الخلاصة'),c:BLUE}];
+ {n:T('Sudan and its buyers','السودان ووجهات صادراته'),c:'#0f4c81'},{n:T('The oil era','حقبة النفط'),c:OIL},{n:T('The break','الانفصال'),c:'#6b7782'},{n:T('The gold era','حقبة الذهب'),c:GOLD},{n:T('The war years','سنوات الحرب'),c:WAR},{n:T('What it adds up to','الخلاصة'),c:BLUE}];
 const kc=(k,c)=>({CHN:OIL,ARE:GOLD,EGY:WAR}[k]||c||OTH);
 const PSN=T('Port Sudan','بورتسودان'),OTHB=T('Every other buyer','بقية الدول المستوردة');
 const S=[
- {ch:0,t:T(`Sudan sold ${bn(TOT)} abroad in 24 years.`,`صدّر السودان ما قيمته ${bn(TOT)} خلال 24 عامًا.`),
-  b:T(`That is every export the Central Bank of Sudan recorded from 2003 to September 2026, sold to <b>${nBuyers}</b> countries. Nearly all of it left through Port Sudan on the Red Sea.`,`يمثّل هذا الرقم إجمالي الصادرات التي سجّلها بنك السودان المركزي من 2003 حتى سبتمبر 2026، وقد اتجهت إلى <b>${nBuyers}</b> دولة، وشُحن معظمها عبر ميناء بورتسودان على البحر الأحمر.`),
+ {ch:0,t:T(`Sudan exported ${bn(TOT)} in 24 years.`,`صدّر السودان ما قيمته ${bn(TOT)} خلال 24 عامًا.`),
+  b:T(`That is every export the Central Bank of Sudan recorded from 2003 to September 2026, shipped to <b>${nBuyers}</b> countries. Nearly all of it left through Port Sudan on the Red Sea.`,`يمثّل هذا الرقم إجمالي الصادرات التي سجّلها بنك السودان المركزي من 2003 حتى سبتمبر 2026، وقد اتجهت إلى <b>${nBuyers}</b> دولة، وشُحن معظمها عبر ميناء بورتسودان على البحر الأحمر.`),
   key:()=>[{l:T('Petroleum','النفط ومشتقاته'),p:pc(PET/TOT),v:PET,c:OIL},{l:T('Everything else','بقية السلع'),p:pc(1-PET/TOT),v:TOT-PET,c:OTH}],
   draw:()=>globe({rot:[-32,-14,0],vals:cum,color:BLUE,labels:[[PS,PSN,'pt'],['SDN',T('Sudan','السودان'),'big']]})},
  {ch:0,t:T(`Half of it went to one country.`,`اتجه نصفها إلى دولة واحدة.`),
@@ -442,14 +451,14 @@ const S=[
   key:()=>[{l:nm('CHN'),p:pc(cum.CHN/TOT),v:cum.CHN,c:OIL},{l:nm('ARE'),p:pc(cum.ARE/TOT),v:cum.ARE,c:GOLD},{l:OTHB,p:pc(1-(cum.CHN+cum.ARE)/TOT),v:TOT-cum.CHN-cum.ARE,c:OTH}],
   draw:()=>globe({rot:[-72,-18,0],vals:cum,color:k=>kc(k,BLUE),arcs:cumTop,arcColor:k=>kc(k,BLUE),labels:[['CHN',nm('CHN')],['ARE',nm('ARE')],['SAU',nm('SAU')],['JPN',nm('JPN')],[PS,PSN,'pt']]})},
  {ch:1,t:T(`Oil made exports four times larger in five years.`,`ضاعف النفط قيمة الصادرات أربع مرات خلال خمس سنوات.`),
-  b:T(`Sudan began shipping crude in 1999. Sales rose from <b>${bn(BY[2003].total)}</b> in 2003 to <b>${bn(BY[2008].total)}</b> in 2008, and in every one of those years petroleum was more than four in five dollars earned.`,`بدأ السودان تصدير النفط الخام عام 1999، وارتفعت قيمة الصادرات من <b>${bn(BY[2003].total)}</b> في 2003 إلى <b>${bn(BY[2008].total)}</b> في 2008، وشكّل النفط في كل سنة من تلك السنوات أكثر من 80% من عائدات التصدير.`),
+  b:T(`Sudan began shipping crude in 1999. Exports rose from <b>${bn(BY[2003].total)}</b> in 2003 to <b>${bn(BY[2008].total)}</b> in 2008, and in every one of those years petroleum was more than four in five dollars earned.`,`بدأ السودان تصدير النفط الخام عام 1999، وارتفعت قيمة الصادرات من <b>${bn(BY[2003].total)}</b> في 2003 إلى <b>${bn(BY[2008].total)}</b> في 2008، وشكّل النفط في كل سنة من تلك السنوات أكثر من 80% من عائدات التصدير.`),
   draw:()=>{hideGlobe();yearBars({hi:yr=>yr<=2011,notes:(g,x,y)=>note(g,x(2008)+x.bandwidth()/2,y(BY[2008].total),x(2008)+x.bandwidth()/2+(L.m?60:110),y(12e6)+14,[bn(BY[2008].total),T('the peak, 2008','الذروة، 2008')],'start')})}},
  {ch:1,t:T(`China bought three quarters of it.`,`استوردت الصين ثلاثة أرباعها.`),
   b:T(`In 2008 China took <b>${pc(sh(BY[2008],'CHN'))}</b> of Sudan’s exports and Japan <b>${pc(sh(BY[2008],'JPN'))}</b>. Tankers left Port Sudan for the east, and the rest of the world bought very little.`,`في عام 2008 استحوذت الصين على <b>${pc(sh(BY[2008],'CHN'))}</b> من صادرات السودان واليابان <b>${pc(sh(BY[2008],'JPN'))}</b>. واتجهت ناقلات النفط من بورتسودان شرقًا، بينما ظلّت حصص بقية الوجهات محدودة.`),
   key:()=>[{l:nm('CHN'),p:pc(sh(BY[2008],'CHN')),v:sh(BY[2008],'CHN'),c:OIL},{l:nm('JPN'),p:pc(sh(BY[2008],'JPN')),v:sh(BY[2008],'JPN'),c:'#6b7782'},{l:OTHB,p:pc(1-sh(BY[2008],'CHN')-sh(BY[2008],'JPN')),v:1-sh(BY[2008],'CHN')-sh(BY[2008],'JPN'),c:OTH}],
   draw:()=>{C.selectAll('*').remove();globe({rot:[-82,-20,0],vals:BY[2008].countries,color:k=>kc(k,'#6b7782'),arcs:Object.entries(BY[2008].countries),arcColor:k=>k==='CHN'?OIL:'#6b7782',labels:[['CHN',nm('CHN')],['JPN',nm('JPN')],['IND',nm('IND')],[PS,PSN,'pt']]})}},
  {ch:1,t:T(`Crude oil was 93 of every 100 dollars.`,`شكّل النفط الخام 93 دولارًا من كل 100 دولار من الصادرات.`),
-  b:T(`Cotton, gum arabic, sesame and livestock, the goods Sudan had sold for a century, shrank to a sliver of the total.`,`أما القطن والصمغ العربي والسمسم والماشية، وهي سلع صدّرها السودان طوال قرن، فقد تقلّصت إلى نسبة ضئيلة من الإجمالي.`),
+  b:T(`Cotton, gum arabic, sesame and livestock, the goods Sudan had exported for a century, shrank to a sliver of the total.`,`أما القطن والصمغ العربي والسمسم والماشية، وهي سلع صدّرها السودان طوال قرن، فقد تقلّصت إلى نسبة ضئيلة من الإجمالي.`),
   key:()=>innerWidth>760?null:wparts(2008).map(p=>({l:p.l,p:pc1(p.v),v:Math.max(p.v,.006),c:p.c})),draw:o=>{hideGlobe();waffle(2008,o)}},
  {ch:2,t:T(`In 2012 exports fell by two thirds.`,`في عام 2012 انخفضت الصادرات بنحو الثلثين.`),
   b:T(`South Sudan became independent in July 2011 and took most of the oil fields with it. Exports dropped from <b>${bn(BY[2011].total)}</b> to <b>${bn(BY[2012].total)}</b>, and the 2012 digest records no crude sales at all.`,`استقلّ جنوب السودان في يوليو 2011 وانتقلت إليه معظم حقول النفط، فانخفضت الصادرات من <b>${bn(BY[2011].total)}</b> إلى <b>${bn(BY[2012].total)}</b>، ولم تسجّل نشرة 2012 أي صادرات من النفط الخام.`),
@@ -461,15 +470,15 @@ const S=[
   b:T(`Gold was <b>1%</b> of exports in 2008. It was <b>${pc(BY[2012].commodities.gold/BY[2012].total)}</b> in 2012 and <b>${pc(L25.commodities.gold/L25.total)}</b> in 2025. Livestock and sesame grew too, and in 2018 the basket was the broadest it has been.`,`شكّل الذهب <b>1%</b> من الصادرات في 2008، ثم ارتفع إلى <b>${pc(BY[2012].commodities.gold/BY[2012].total)}</b> في 2012 و<b>${pc(L25.commodities.gold/L25.total)}</b> في 2025. ونمت صادرات الماشية والسمسم أيضًا، وبلغ تنوّع سلة الصادرات ذروته عام 2018.`),
   draw:()=>{hideGlobe();lines({years:Y.map(y=>y.year),title:T('Share of each year’s exports','النسبة من إجمالي صادرات كل عام'),series:[{l:T('Crude oil','النفط الخام'),c:OIL,f:yr=>(BY[yr].commodities.crude_oil||0)/BY[yr].total,dy:8},{l:T('Gold','الذهب'),c:GOLD,f:yr=>(BY[yr].commodities.gold||0)/BY[yr].total,dy:-6,w:3.5}]})}},
  {ch:3,t:T(`The UAE bought nearly all of the gold.`,`استوردت الإمارات الذهب كله تقريبًا.`),
-  b:T(`From 2020 to 2024 at least <b>95%</b> of recorded gold went to the UAE, and in 2021 all of it did. In 2024 the UAE took <b>${pc(sh(BY[2024],'ARE'))}</b> of everything Sudan sold.`,`من 2020 إلى 2024 اتجه ما لا يقل عن <b>95%</b> من صادرات الذهب المسجّلة إلى الإمارات، واتجهت إليها كلها في عام 2021. وفي 2024 استحوذت الإمارات على <b>${pc(sh(BY[2024],'ARE'))}</b> من إجمالي صادرات السودان.`),
+  b:T(`From 2020 to 2024 at least <b>95%</b> of recorded gold went to the UAE, and in 2021 all of it did. In 2024 the UAE took <b>${pc(sh(BY[2024],'ARE'))}</b> of all Sudan’s exports.`,`من 2020 إلى 2024 اتجه ما لا يقل عن <b>95%</b> من صادرات الذهب المسجّلة إلى الإمارات، واتجهت إليها كلها في عام 2021. وفي 2024 استحوذت الإمارات على <b>${pc(sh(BY[2024],'ARE'))}</b> من إجمالي صادرات السودان.`),
   key:()=>[{l:nm('ARE'),p:pc(sh(BY[2024],'ARE')),v:sh(BY[2024],'ARE'),c:GOLD},{l:nm('SAU'),p:pc(sh(BY[2024],'SAU')),v:sh(BY[2024],'SAU'),c:'#8f9aa4'},{l:OTHB,p:pc(1-sh(BY[2024],'ARE')-sh(BY[2024],'SAU')),v:1-sh(BY[2024],'ARE')-sh(BY[2024],'SAU'),c:OTH}],
   draw:()=>{C.selectAll('*').remove();globe({rot:[-44,-20,0],vals:BY[2024].countries,color:k=>k==='ARE'?GOLD:'#8f9aa4',arcs:Object.entries(BY[2024].countries),arcColor:k=>k==='ARE'?GOLD:'#8f9aa4',labels:[['ARE',nm('ARE')],['SAU',nm('SAU')],['EGY',nm('EGY')],['CHN',nm('CHN')],[PS,PSN,'pt']]})}},
  {ch:3,t:T(`Twelve countries bought ${pc(d3.sum(cumTop.slice(0,12),d=>d[1])/TOT)} of it all.`,`استأثرت اثنتا عشرة دولة بـ${pc(d3.sum(cumTop.slice(0,12),d=>d[1])/TOT)} من إجمالي الصادرات.`),
   b:T(`Each shape is filled by when that country bought: dark for the oil years, gold for 2012 to 2022, red for the war. China is almost all oil. The UAE is gold. Egypt, Saudi Arabia and India bought in all three.`,`لُوِّن كل شكل بحسب الحقبة التي استوردت فيها الدولة: الداكن لحقبة النفط، والذهبي من 2012 إلى 2022، والأحمر لسنوات الحرب. واردات الصين نفطية بالكامل تقريبًا، وواردات الإمارات ذهب في معظمها، أما مصر والسعودية والهند فقد استوردت في الحقب الثلاث.`),
-  key:()=>[{l:T('Oil era','عصر النفط'),p:'2003–2011',v:1,c:OIL},{l:T('Gold era','عصر الذهب'),p:'2012–2022',v:1,c:GOLD},{l:T('War years','سنوات الحرب'),p:'2023–2026',v:1,c:WAR}],
+  key:()=>[{l:T('Oil era','حقبة النفط'),p:'2003–2011',v:1,c:OIL},{l:T('Gold era','حقبة الذهب'),p:'2012–2022',v:1,c:GOLD},{l:T('War years','سنوات الحرب'),p:'2023–2026',v:1,c:WAR}],
   draw:()=>{hideGlobe();silhouettes()}},
  {ch:4,t:T(`The war began on 15 April 2023, and the record went quiet.`,`اندلعت الحرب في 15 أبريل 2023، فانقطع نشر البيانات.`),
-  b:T(`The Central Bank published January to March 2023, then nothing for the rest of the year. When the digests came back in 2024, most quarters brought in US$0.4–0.9 bn, until sales rose in 2026.`,`نشر البنك المركزي بيانات الربع الأول من 2023 فقط، ولم يُنشر شيء لبقية العام. وحين استُؤنف إصدار النشرات في 2024، تراوحت صادرات معظم الأرباع بين 0.4 و0.9 مليار دولار، إلى أن ارتفعت في 2026.`),
+  b:T(`The Central Bank published January to March 2023, then nothing for the rest of the year. When the digests came back in 2024, most quarters brought in US$0.4–0.9 bn, until exports rose in 2026.`,`نشر البنك المركزي بيانات الربع الأول من 2023 فقط، ولم يُنشر شيء لبقية العام. وحين استُؤنف إصدار النشرات في 2024، تراوحت صادرات معظم الأرباع بين 0.4 و0.9 مليار دولار، إلى أن ارتفعت في 2026.`),
   draw:()=>{hideGlobe();quarters()}},
  {ch:4,t:T(`Gold turned from the UAE to Egypt.`,`تحوّل الذهب من الإمارات إلى مصر.`),
   b:T(`The UAE took <b>${pc(goldBy(2024,'ARE'))}</b> of recorded gold in 2024 and <b>${pc(goldBy(2025,'ARE'))}</b> in 2025. In the first half of 2026 Egypt took <b>${pc(goldBy(2026,'EGY'))}</b>, and the UAE does not appear among gold buyers at all.`,`استحوذت الإمارات على <b>${pc(goldBy(2024,'ARE'))}</b> من صادرات الذهب المسجّلة في 2024 و<b>${pc(goldBy(2025,'ARE'))}</b> في 2025. وفي النصف الأول من 2026 استحوذت مصر على <b>${pc(goldBy(2026,'EGY'))}</b>، ولم تَرِد الإمارات ضمن الدول المستوردة للذهب.`),
@@ -479,14 +488,14 @@ const S=[
   key:()=>innerWidth>760?null:RAMP.slice(1).map((c,i)=>({l:i<RAMPV.length?(AR?(RAMPV[i]>=1e6?RAMPV[i]/1e6+' مليار':RAMPV[i]/1e3+' مليون')+'+':(RAMPV[i]>=1e6?'$'+RAMPV[i]/1e6+' bn':'$'+RAMPV[i]/1e3+' m')+'+'):'',p:'',v:1,c})),
   draw:o=>{hideGlobe();redSea(o)}},
  {ch:4,t:T(`In 2026 Egypt became the biggest buyer.`,`في عام 2026 أصبحت مصر الوجهة الأولى للصادرات.`),
-  b:T(`Egypt took <b>${pc(sh(BY[2026],'EGY'))}</b> of the exports with a known buyer in January to June 2026, ahead of Saudi Arabia and Oman. Sales also rose: <b>${bn(BY[2026].total)}</b> in nine months, more than in all of 2025.`,`استحوذت مصر على <b>${pc(sh(BY[2026],'EGY'))}</b> من الصادرات معلومة الوجهة بين يناير ويونيو 2026، متقدّمةً على السعودية وعُمان. كما ارتفعت قيمة الصادرات إلى <b>${bn(BY[2026].total)}</b> في تسعة أشهر، متجاوزةً إجمالي عام 2025.`),
+  b:T(`Egypt took <b>${pc(sh(BY[2026],'EGY'))}</b> of the exports with a known buyer in January to June 2026, ahead of Saudi Arabia and Oman. Exports also rose: <b>${bn(BY[2026].total)}</b> in nine months, more than in all of 2025.`,`استحوذت مصر على <b>${pc(sh(BY[2026],'EGY'))}</b> من الصادرات معلومة الوجهة بين يناير ويونيو 2026، متقدّمةً على السعودية وعُمان. كما ارتفعت قيمة الصادرات إلى <b>${bn(BY[2026].total)}</b> في تسعة أشهر، متجاوزةً إجمالي عام 2025.`),
   key:()=>{const y=BY[2026];return[{l:nm('EGY'),p:pc(sh(y,'EGY')),v:sh(y,'EGY'),c:WAR},{l:nm('SAU'),p:pc(sh(y,'SAU')),v:sh(y,'SAU'),c:'#8f9aa4'},{l:nm('OMN'),p:pc(sh(y,'OMN')),v:sh(y,'OMN'),c:'#b3bcc5'},{l:OTHB,p:pc(1-sh(y,'EGY')-sh(y,'SAU')-sh(y,'OMN')),v:1-sh(y,'EGY')-sh(y,'SAU')-sh(y,'OMN'),c:'#d3dae0'}]},
   draw:()=>{C.selectAll('*').remove();globe({rot:[-36,-22,0],vals:BY[2026].countries,color:k=>k==='EGY'?WAR:'#8f9aa4',arcs:Object.entries(BY[2026].countries),arcColor:k=>k==='EGY'?WAR:'#8f9aa4',labels:[['EGY',nm('EGY')],['SAU',nm('SAU')],['OMN',nm('OMN')],['IND',nm('IND')],[PS,PSN,'pt']]})}},
  {ch:5,t:T(`Each buyer had its own years.`,`لكل دولة مستوردة حقبتها.`),
   b:T(`The ten biggest buyers, each cut into 24 slices from west to east, one for every year from 2003 to 2026. China and Japan stand tallest in the west, the oil years. The UAE rises in the middle, and Egypt at the eastern edge.`,`أكبر عشر دول مستوردة، قُسِّم شكل كلٍّ منها إلى 24 شريحة من الغرب إلى الشرق، تمثّل كل شريحة عامًا من 2003 إلى 2026. وتبلغ الصين واليابان أعلى قيمهما في الغرب، أي في حقبة النفط، بينما ترتفع الإمارات في الوسط، ومصر عند الطرف الشرقي.`),
   draw:o=>{hideGlobe();skyline(o)}},
  {ch:5,t:T(`In 20 of 24 years one buyer took more than a third.`,`في 20 عامًا من أصل 24 استحوذت دولة واحدة على أكثر من ثلث الصادرات.`),
-  b:T(`First China, then the UAE, now Egypt. Sudan has never sold to a broad market for long: when one buyer goes, the next one takes its place.`,`الصين أولًا، ثم الإمارات، والآن مصر. لم تتنوّع وجهات صادرات السودان لفترة طويلة قط؛ فحين تتراجع وجهة رئيسية تحلّ محلها أخرى.`),
+  b:T(`First China, then the UAE, now Egypt. Sudan has never exported to a broad market for long: when one buyer goes, the next one takes its place.`,`الصين أولًا، ثم الإمارات، والآن مصر. لم تتنوّع وجهات صادرات السودان لفترة طويلة قط؛ فحين تتراجع وجهة رئيسية تحلّ محلها أخرى.`),
   key:()=>[{l:nm('CHN'),p:'2003–2014',v:12,c:OIL},{l:nm('ARE'),p:'2015–2025',v:11,c:GOLD},{l:nm('EGY'),p:'2026',v:1,c:WAR}],
   draw:()=>{hideGlobe();const top=yr=>{const y=BY[yr],e=Object.entries(y.countries).sort((a,b)=>b[1]-a[1])[0];return e};
     lines({years:Y.map(y=>y.year),title:T('Share of each year’s exports bought by the single biggest buyer','نسبة أكبر دولة مستوردة من إجمالي صادرات كل عام'),series:[{l:T('Biggest buyer','أكبر دولة مستوردة'),c:'#53606b',w:2,dot:6,f:yr=>sh(BY[yr],top(yr)[0]),dotc:yr=>kc(top(yr)[0])}],
@@ -515,9 +524,36 @@ function go(i,first){cur=Math.max(0,Math.min(S.length-1,i));const s=S[cur];
   s.draw(first&&s.draw===drawn);drawn=s.draw;
   $('#prev').disabled=cur===0;$('#next').innerHTML=cur===S.length-1?T('Start again','العودة إلى البداية')+' <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9M2.5 2.5v3h3"/></svg>':T('Next','التالي')+' <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg>';
   if(!first)history.replaceState(null,'','#step-'+(cur+1));
+  if(typeof PLAY!=='undefined'&&PLAY&&!first)narrate();
 }
+
+// ---------- Play: the story advances by itself with a recorded voice (English) or the device's Arabic voice
+const PLAYI='<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>',PAUSEI='<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/></svg>';
+let PLAY=false,tmr=0,praf=0,tst=0;const aud=new Audio();aud.preload='auto';const pbtn=$('#play');
+function playUI(){pbtn.setAttribute('aria-pressed',PLAY);pbtn.setAttribute('aria-label',PLAY?T('Pause the story','إيقاف القصة مؤقتًا'):T('Play the story with narration','تشغيل القصة مع التعليق الصوتي'));pbtn.innerHTML=(PLAY?PAUSEI:PLAYI)+`<span>${PLAY?T('Pause','إيقاف مؤقت'):T('Play','تشغيل')}</span>`;prog.classList.toggle('playing',PLAY)}
+function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tst);tst=setTimeout(()=>t.hidden=true,5000)}
+function stopNarr(){clearTimeout(tmr);cancelAnimationFrame(praf);aud.onended=aud.onerror=null;aud.pause();try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
+const MALE=/hamed|shakir|naayf|maged|tarik|fahed|hamdan|moaz|omar|rami|saleh|zayd|bassel|taim|jamal|laith|ali|male|رجل/i;
+function arVoice(){if(!window.speechSynthesis)return null;const vs=speechSynthesis.getVoices().filter(v=>/^ar/i.test(v.lang));if(!vs.length)return null;
+  const score=v=>(MALE.test(v.name)?4:0)+(/natural|neural|online/i.test(v.name)?2:0)+(/SA|AE|EG|JO|SD/i.test(v.lang)?1:0);return vs.sort((a,b)=>score(b)-score(a))[0]}
+try{window.speechSynthesis&&speechSynthesis.getVoices();window.speechSynthesis&&speechSynthesis.addEventListener('voiceschanged',()=>{})}catch(e){}
+function curText(){return ($('#text h1').innerText+'. '+$('#text .body').innerText).replace(/\.\./g,'.')}
+function arSpeak(x){return x.replace(/(\d+(?:\.\d+)?)\s*%/g,'$1 بالمئة').replace(/[–—]/g,' إلى ').replace(/\$/g,' دولار').replace(/\s+/g,' ')}
+function narrate(){stopNarr();if(!PLAY)return;const i=cur,est=Math.max(6000,curText().length*(AR?78:62));
+  const setp=f=>{const el=S[i].btn.querySelector('i');if(el)el.style.setProperty('--p',Math.max(0,Math.min(1,f)))};setp(0);
+  const done=()=>{setp(1);if(PLAY&&cur===i)tmr=setTimeout(()=>{if(!PLAY||cur!==i)return;if(cur>=S.length-1){PLAY=false;playUI();return}go(cur+1)},1100)};
+  const track=get=>{const f=get();setp(f);if(PLAY&&cur===i&&f<1)praf=requestAnimationFrame(()=>track(get))};
+  const silent=()=>{const t0=performance.now();track(()=>(performance.now()-t0)/est);tmr=setTimeout(done,est)};
+  if(!AR){aud.src='audio/en/'+String(i+1).padStart(2,'0')+'.mp3';aud.onended=done;aud.onerror=()=>{aud.onerror=null;silent()};
+    aud.play().then(()=>track(()=>aud.duration?aud.currentTime/aud.duration:0)).catch(()=>silent());return}
+  const v=arVoice();if(!v){if(i===0||!narrate.warned){narrate.warned=1;toast('لا يتوفر صوت عربي على هذا الجهاز، فتُعرض القصة تلقائيًا دون صوت. يمكنك الاستماع إليها بالإنجليزية.')}silent();return}
+  const u=new SpeechSynthesisUtterance(arSpeak(curText()));u.voice=v;u.lang=v.lang;u.rate=.96;u.pitch=1.04;
+  const t0=performance.now();u.onend=done;u.onerror=()=>silent();speechSynthesis.speak(u);track(()=>Math.min(.98,(performance.now()-t0)/est))}
+pbtn.onclick=()=>{PLAY=!PLAY;playUI();if(PLAY){if(cur>=S.length-1)go(0);else narrate()}else stopNarr()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&PLAY){PLAY=false;playUI();stopNarr()}});
+playUI();
 $('#prev').setAttribute('aria-label',T('Previous step','الخطوة السابقة'));$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur===S.length-1?0:cur+1);
-addEventListener('keydown',e=>{const fwd=AR?'ArrowLeft':'ArrowRight',back=AR?'ArrowRight':'ArrowLeft';if(e.key===fwd||e.key===' '&&e.target===document.body){e.preventDefault();go(cur+1)}else if(e.key===back)go(cur-1);else if(e.key==='Escape')location.href='../'});
+addEventListener('keydown',e=>{const fwd=AR?'ArrowLeft':'ArrowRight',back=AR?'ArrowRight':'ArrowLeft';if(e.key===fwd||e.key===' '&&e.target===document.body){e.preventDefault();go(cur+1)}else if(e.key===back)go(cur-1);else if(e.key==='p'||e.key==='P'||e.key==='k'){pbtn.click()}else if(e.key==='Escape')location.href='../'});
 let tx0=null;addEventListener('touchstart',e=>{tx0=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(tx0==null)return;const dx=e.changedTouches[0].clientX-tx0;if(Math.abs(dx)>60)go(cur+((dx<0)!==AR?1:-1));tx0=null});
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>go(cur,true),150)});
 const m=/step-(\d+)/.exec(location.hash);go(m?+m[1]-1:0,true);
