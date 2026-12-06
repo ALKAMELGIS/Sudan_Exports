@@ -16,6 +16,11 @@ TEXT_W_IN = 6.27                     # A4 minus 1-inch margins
 EMU_IN = 914400
 SANS = 'Arial'
 NS = '{http://www.w3.org/2000/svg}'
+LANG = os.environ.get('SHAPES_LANG', 'en')
+if LANG == 'ar':
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from shapes_ar import ar as translate
+else:
+    translate = lambda t: t
 
 def parse_css(svg):
     st = svg.find(f'{NS}style')
@@ -74,6 +79,8 @@ class Conv:
             self.patterns[p.get('id')] = (fg, hexcol(rect.get('fill')) if rect is not None else 'FFFFFF')
         self.markers = {m.get('id') for m in self.svg.iter(f'{NS}marker')}
         self.shapes = []; self.nid = 2
+        # boxes, so right-to-left labels can be right-aligned inside the box that holds them
+        self.boxes = [tuple(px(r.get(k)) for k in ('x', 'y', 'width', 'height')) for r in self.svg.iter(f'{NS}rect') if px(r.get('width')) < self.W - 1]
 
     def E(self, v): return int(round(v * self.s))
 
@@ -177,14 +184,22 @@ class Conv:
         self.add_geom([('M', [(x1, y1)]), ('L', [(x2, y2)])], dict(st, fill='none'), name='Line')
 
     def text(self, el, st):
-        t = ''.join(el.itertext()).strip()
+        t = translate(''.join(el.itertext()).strip())
         if not t: return
+        rtl = bool(re.search(r'[\u0600-\u06FF]', t))
         fs = px(st.get('font-size'), 16)
         bold = str(st.get('font-weight', '400')) in ('700', 'bold', '600')
         col = hexcol(st.get('fill')) or '16212B'
         x, y = px(el.get('x')), px(el.get('y'))
         anchor = st.get('text-anchor', 'start')
         w = len(t) * fs * (0.60 if bold else 0.55) + fs * 0.8
+        if rtl and anchor == 'start':
+            inside = [b for b in self.boxes if b[0] <= x <= b[0] + b[2] and b[1] <= y <= b[1] + b[3]]
+            if inside:
+                bx, by, bw, bh = min(inside, key=lambda b: b[2] * b[3])
+                pad = x - bx; room = bw - 2 * pad
+                if w > room: fs *= max(0.62, room / w); w = room
+                x = bx + bw - pad; anchor = 'end'
         h = fs * 1.35
         if st.get('dominant-baseline') in ('central', 'middle'): top = y - h / 2
         else: top = y - fs * 1.02
@@ -193,8 +208,8 @@ class Conv:
         halo = st.get('paint-order') == 'stroke' and st.get('stroke') not in (None, 'none')
         glow = ('<w14:glow w14:rad="38100"><w14:srgbClr w14:val="FFFFFF"><w14:alpha w14:val="10000"/></w14:srgbClr></w14:glow>' if halo else '')
         size = max(8, int(round(fs * self.pt * 2)))      # half-points
-        rpr = (f'<w:rPr><w:rFonts w:ascii="{SANS}" w:hAnsi="{SANS}" w:cs="{SANS}"/>{"<w:b/>" if bold else ""}'
-               f'<w:color w:val="{col}"/><w:sz w:val="{size}"/><w:szCs w:val="{size}"/>{glow}</w:rPr>')
+        rpr = (f'<w:rPr><w:rFonts w:ascii="{SANS}" w:hAnsi="{SANS}" w:cs="{SANS}"/>{"<w:b/><w:bCs/>" if bold else ""}'
+               f'<w:color w:val="{col}"/><w:sz w:val="{size}"/><w:szCs w:val="{size}"/>{"<w:rtl/>" if rtl else ""}{glow}</w:rPr>')
         i = self.nid; self.nid += 1
         self.shapes.append(
             f'<wps:wsp><wps:cNvPr id="{i}" name="Label {i}"/><wps:cNvSpPr txBox="1"/>'

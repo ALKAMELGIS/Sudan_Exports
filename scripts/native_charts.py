@@ -160,6 +160,12 @@ specs['scatter_trend'] = dict(type='scatter', w=6.2, h=3.6, legend='b',
     y=dict(title='Trend, Pearson r with year', min=-1, max=1, major=0.5, fmt='0.0'),
     rows=[(SHORTN.get(r.country, r.country), round(float(r.m), 3), round(float(r.r), 3), int(r.grp), bool(lab(r))) for r in TR.itertuples()],
     series=[dict(name='Rising (r > 0.5)', color='2166AC'), dict(name='Falling (r < −0.5)', color='B2182B'), dict(name='No clear trend', color='A6ADB4')])
+if os.environ.get('CHART_LANG') == 'ar':
+    sp = specs['scatter_trend']
+    sp['x']['title'] = 'متوسط المشتريات السنوية، مليون دولار (مقياس لوغاريتمي)'; sp['y']['title'] = 'الاتجاه، معامل بيرسون r مع السنة'
+    for se, n in zip(sp['series'], ['صاعد (r أكبر من 0.5)', 'هابط (r أقل من −0.5)', 'دون اتجاه واضح']): se['name'] = n
+    iso_of = {r.country: r.iso for r in TR.itertuples()}
+    sp['rows'] = [(tr(SHORTN.get(c, c)) if tr(SHORTN.get(c, c)) != SHORTN.get(c, c) else D['names'].get(iso_of.get(next((k for k, v in SHORTN.items() if v == c), c), ''), [c])[0], x, y, g, l) for c, x, y, g, l in sp['rows']]
 
 # ------------------------------------------------------------------ XML
 NS = 'xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
