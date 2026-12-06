@@ -261,7 +261,7 @@ html.embed #loader{background:transparent}
   <ul>
    <li>Each blue column stands on a buying country. The taller and darker it is, the more that country paid Sudan in the chosen year, report and goods. Countries are filled in the same five blues.</li>
    <li>Flows leave Port Sudan for each buyer, and their width follows the value. Five styles: arcs lifted off the globe; ribbons that taper from Port Sudan to the buyer; moving shipments, denser and faster for bigger flows; sea routes through the Red Sea, Suez, Bab el-Mandeb, Hormuz and Malacca (drawn for reading, not tracked ships); and straight lines on the surface.</li>
-   <li>Point at a country and a ring of coloured slices splits its purchases by good. Click a country to open it; the arrows at the sides, or the Left and Right keys, step through buyers in order. Esc, or a click on empty sea, returns to the world.</li>
+   <li>Point at a country and a ring of coloured slices splits its purchases by good. The country itself fills with raised tiles coloured like the slice beside them, so they show shares, not where in the country the goods go. Click a country to open it; the arrows at the sides, or the Left and Right keys, step through buyers in order. Esc, or a click on empty sea, returns to the world.</li>
    <li>Tick goods in the panel to paint only those on the map. Several can be on at once. With one good chosen, the chart at the bottom places each buyer by the share of its purchases that good makes up; with all goods, by its share of Sudan's exports.</li>
    <li>"Trend over time" colours each buyer by the Pearson correlation between its yearly purchases and time across all complete years: blue rising, red falling. With goods ticked, it correlates each buyer's purchases with Sudan's total sales of those goods.</li>
   </ul>
@@ -425,7 +425,7 @@ function init(d,w){
  BL.forEach((c,i)=>{const p=defs.append('pattern').attr('id','g'+i).attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse');p.append('rect').attr('width',5).attr('height',5).attr('fill','#fff');p.append('rect').attr('x',.6).attr('y',.6).attr('width',3.8).attr('height',3.8).attr('fill',c)});
  const ph=defs.append('pattern').attr('id','hs').attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse');ph.append('rect').attr('width',5).attr('height',5).attr('fill','#f6f0e3');ph.append('path').attr('d','M0 5L5 0').attr('stroke','#a8874f').attr('stroke-width',.9);
  G.globe=svg.append('path');G.grat=svg.append('path').attr('fill','none').attr('stroke','rgba(28,38,48,.06)');
- G.c=svg.append('g');G.f=svg.append('g').attr('fill','none');G.cn=svg.append('g').attr('pointer-events','none');G.col=svg.append('g');G.l=svg.append('g').attr('pointer-events','none');G.ring=svg.append('g').attr('pointer-events','none');
+ G.c=svg.append('g');G.mz=svg.append('g').attr('pointer-events','none');G.f=svg.append('g').attr('fill','none');G.cn=svg.append('g').attr('pointer-events','none');G.col=svg.append('g');G.l=svg.append('g').attr('pointer-events','none');G.ring=svg.append('g').attr('pointer-events','none');
  let dragged=false;
  const hov=(iso)=>{if(S.hov===iso)return;S.hov=iso;panel();draw();chips()};
  G.c.selectAll('path').data(feats).join('path').attr('stroke','var(--border)').attr('stroke-width',.6)
@@ -454,7 +454,7 @@ function init(d,w){
 function step(dir){G.stop&&G.stop();S.lock=null;const n=Math.max(0,Math.min(D.years.length-1,S.i+dir));if(n===S.i)return;S.i=n;S.per='all';update()}
 function stepC(dir){if(!order.length)return;let j=order.indexOf(S.sel);j=(j+dir+order.length)%order.length;select(order[j])}
 function select(iso){S.sel=iso;
- if(cent[iso]&&S.proj==='globe'){const it=d3.interpolate(S.rot.slice(),[-cent[iso][0]+8,Math.max(-55,Math.min(55,-cent[iso][1]))]),ik=d3.interpolate(S.k,Math.max(S.k,1));
+ if(cent[iso]&&S.proj==='globe'){const it=d3.interpolate(S.rot.slice(),[-cent[iso][0]-6,Math.max(-55,Math.min(55,-cent[iso][1]+7))]),gb=d3.geoBounds(feats.find(f=>f.id===iso)||{type:'Sphere'}),dg=Math.hypot(gb[1][0]-gb[0][0],gb[1][1]-gb[0][1])||40,ik=d3.interpolate(S.k,Math.max(1,Math.min(1.7,26/dg)));
   d3.transition().duration(matchMedia('(prefers-reduced-motion:reduce)').matches?0:900).tween('r',()=>t=>{S.rot=it(t);S.k=ik(t);draw()})}
  update()}
 
@@ -543,7 +543,7 @@ function render(){
  if(S.corr){const cmap=corrMap(),sc=d3.scaleThreshold([-.5,-.15,.15,.5],DIV);fill=iso=>cmap[iso]!=null?sc(cmap[iso]):'var(--land)'}
  const lit=S.hov||S.sel;
  G.c.selectAll('path').attr('d',path).attr('fill',f=>f.id==='SDN'?'url(#hs)':fill(f.id))
-  .attr('stroke',f=>f.id===lit?'#1c2630':'var(--border)').attr('stroke-width',f=>f.id===lit?1.4:.6);
+  .attr('stroke',f=>f.id===lit?'#1c2630':'var(--border)').attr('stroke-width',f=>f.id===lit?1.4:.6).attr('opacity',f=>!lit||f.id===lit||f.id==='SDN'?1:.5);
  const ctr=S.proj==='globe'?[-S.rot[0],-S.rot[1]]:null;
  const front=p=>!ctr||d3.geoDistance(p,ctr)<Math.PI/2-.03;
  // flows from Port Sudan in five styles: arcs, ribbons, moving shipments, sea routes, straight lines
@@ -574,7 +574,7 @@ function render(){
   .attr('stroke-width',r=>Math.max(2.2,wsc(r.v)*.9)).each(function(r){const g=Math.round(44-30*Math.sqrt(r.v/(fl[0]?.v||1)));this.setAttribute('stroke-dasharray','0 '+g);this.style.setProperty('--g',g+'px');this.style.animationDuration=(1.6+g/22).toFixed(2)+'s'});
  // 3D value columns, leaning away from a vanishing point below the globe
  const V=S.proj==='globe'?[C[0],C[1]+R*S.k*1.9]:null;
- let cols=rs.filter(r=>cent[r.iso]&&front(cent[r.iso])).map(r=>({...r,p:proj(cent[r.iso])})).filter(c=>c.p);
+ let cols=rs.filter(r=>cent[r.iso]&&front(cent[r.iso])&&!(r.iso===lit&&S.per==='all'&&!S.corr)).map(r=>({...r,p:proj(cent[r.iso])})).filter(c=>c.p);
  let hk=Ht*.17/(rs[0]?.v||1);
  for(const c of cols){const room=Math.max(30,c.p[1]-60);if(c.v*hk>room)hk=Math.max(hk*.25,room/c.v)}
  const cw=Math.max(10,Math.min(18,11*Math.sqrt(S.k)));
@@ -596,19 +596,34 @@ function render(){
  G.cn.selectAll('text').data(cn,d=>d.t).join('text').attr('class','sc halo').attr('font-size',15).attr('fill','#4d5965').attr('text-anchor','middle').attr('x',d=>d.x).attr('y',d=>d.y).text(d=>d.t);
  G.l.selectAll('g').data(cities,c=>c.n).join(en=>{const g=en.append('g');g.append('circle').attr('r',5).attr('fill','#fff').attr('stroke','#1c2630').attr('stroke-width',1.6);g.append('circle').attr('r',1.8).attr('fill','#1c2630');g.append('text').attr('class','halo').attr('x',9).attr('y',5).attr('font-size',15).attr('font-weight',700).attr('fill','#1c2630');return g})
   .attr('transform',c=>`translate(${c.p})`).select('text').text(c=>c.n);
+ // the lit country as raised tiles, each coloured by the ring slice it faces (shares, not places)
+ G.mz.selectAll('path').remove();
+ if(RI&&!S.corr){const f=feats.find(f=>f.id===RI.iso),pd=path(f),bb=path.bounds(f),bw=bb[1][0]-bb[0][0],bh=bb[1][1]-bb[0][1];
+  if(pd&&bw>4&&bh>4){const cs=Math.max(4.5,Math.min(13,Math.sqrt(bw*bh/1400))),a=cs*.74,P2=new Path2D(pd),ctx=G.ox||(G.ox=document.createElement('canvas').getContext('2d'));
+   const tot=d3.sum(RI.m,e=>e[1]),pie=RI.m.length?d3.pie().value(e=>e[1]).sort(null).startAngle(-.3).endAngle(2*Math.PI-.3)(RI.m):[];
+   const top={},side={},[cx,cy]=RI.p,TAU=2*Math.PI;
+   for(let yy=bb[0][1];yy<bb[1][1];yy+=cs)for(let xx=bb[0][0];xx<bb[1][0];xx+=cs){if(!ctx.isPointInPath(P2,xx+cs/2,yy+cs/2))continue;
+    let an=Math.atan2(xx+cs/2-cx,-(yy+cs/2-cy));while(an<-.3)an+=TAU;while(an>=TAU-.3)an-=TAU;
+    const sg=pie.find(p=>an>=p.startAngle&&an<p.endAngle),c=sg?ccol(sg.data[0]):'#9aa5ae';
+    const hsh=Math.abs(Math.sin(xx*12.9898+yy*78.233)*43758.5453)%1,h=cs*(.12+.14*hsh);
+    const X=xx.toFixed(1),Yt=(yy-h).toFixed(1),A=a.toFixed(1);
+    (top[c]=top[c]||[]).push(`M${X},${Yt}h${A}v${A}h-${A}Z`);(side[c]=side[c]||[]).push(`M${X},${(yy-h+a).toFixed(1)}h${A}v${h.toFixed(1)}h-${A}Z`)}
+   Object.keys(side).forEach(c=>G.mz.append('path').attr('d',side[c].join('')).attr('fill',d3.color(c).darker(.9)));
+   Object.keys(top).forEach(c=>G.mz.append('path').attr('d',top[c].join('')).attr('fill',c).attr('stroke',d3.color(c).darker(.35)).attr('stroke-width',.4))}}
  // ring lens around the country under the pointer
  const ring=RI?[RI]:[];
  G.ring.selectAll('g.r').data(ring,d=>d.iso).join('g').attr('class','r').attr('transform',d=>`translate(${d.p})`).each(function(d){
   const g=d3.select(this),tot=d3.sum(d.m,e=>e[1]),r=rows(y).find(x=>x.iso===d.iso);
   const pie=d.m.length?d3.pie().value(e=>e[1]).sort(null).startAngle(-.3).endAngle(2*Math.PI-.3)(d.m):[];
-  const ar=d3.arc().innerRadius(d.rad).outerRadius(d.rad+9).padAngle(.012);
+  const ar=d3.arc().innerRadius(d.rad).outerRadius(d.rad+10).padAngle(.014);
   g.selectAll('path.s').data(pie).join('path').attr('class','s').attr('d',ar).attr('fill',p=>ccol(p.data[0]));
   g.selectAll('circle.e').data(pie.length?[]:[1]).join('circle').attr('class','e').attr('r',d.rad+4).attr('fill','none').attr('stroke','#9aa5ae').attr('stroke-width',9).attr('stroke-opacity',.4);
   const lab=pie.filter(p=>p.data[1]/tot>.06);
-  g.selectAll('g.t').data(lab,p=>p.data[0]).join(en=>{const t=en.append('g').attr('class','t');t.append('rect').attr('width',11).attr('height',11);t.append('text').attr('class','halo').attr('font-size',16).attr('font-weight',500).attr('fill','#1c2630');return t})
+  g.selectAll('g.t').data(lab,p=>p.data[0]).join(en=>{const t=en.append('g').attr('class','t');t.append('rect').attr('class','bg').attr('fill','rgba(255,255,255,.93)').attr('height',28).attr('y',-14);t.append('rect').attr('class','sq').attr('width',13).attr('height',13);t.append('text').attr('font-size',16).attr('font-weight',600).attr('fill','#1c2630');return t})
    .each(function(p){const a=(p.startAngle+p.endAngle)/2,rr=d.rad+26,x=Math.sin(a)*rr,yy=-Math.cos(a)*rr,left=x<0,t=d3.select(this);
-    t.attr('transform',`translate(${x},${yy})`);t.select('rect').attr('x',left?-11:0).attr('y',-6).attr('fill',ccol(p.data[0]));
-    t.select('text').attr('x',left?-16:16).attr('y',5).attr('text-anchor',left?'end':'start').text(`${cname(p.data[0])} ${pc(p.data[1]/tot)}`)});
+    t.attr('transform',`translate(${x},${yy})`);const lbl=`${cname(p.data[0])} ${pc(p.data[1]/tot)}`,tw=lbl.length*8.1+36;
+    t.select('rect.bg').attr('x',left?-tw:0).attr('width',tw);t.select('rect.sq').attr('x',left?-tw+9:9).attr('y',-6.5).attr('fill',ccol(p.data[0]));
+    t.select('text').attr('x',left?-tw+29:29).attr('y',5.5).attr('text-anchor','start').text(lbl)});
   g.selectAll('g.h').data([d]).join(en=>{const t=en.append('g').attr('class','h');t.append('foreignObject').attr('width',300).attr('height',62);return t})
    .attr('transform',`translate(${-150},${-d.rad-74})`).select('foreignObject').html(`<div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font:700 24px 'Source Serif 4',Georgia,serif;color:#1c2630;line-height:1.1;text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff">${flag(d.iso,30,22)} ${esc(nm(d.iso))} <span style="font-size:22px">&rarr;</span><div style="font-size:15px;color:#56626e;margin-top:4px">${r?money(r.v)+' · '+pc(r.share)+' of exports':'not named in this digest'}</div></div>`)});
  legend(b);
