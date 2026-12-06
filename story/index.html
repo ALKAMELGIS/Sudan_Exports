@@ -539,18 +539,33 @@ function arVoice(){if(!window.speechSynthesis)return null;const vs=speechSynthes
 try{window.speechSynthesis&&speechSynthesis.getVoices();window.speechSynthesis&&speechSynthesis.addEventListener('voiceschanged',()=>{})}catch(e){}
 function curText(){return ($('#text h1').innerText+'. '+$('#text .body').innerText).replace(/\.\./g,'.')}
 function arSpeak(x){return x.replace(/(\d+(?:\.\d+)?)\s*%/g,'$1 بالمئة').replace(/[–—]/g,' إلى ').replace(/\$/g,' دولار').replace(/\s+/g,' ')}
-function narrate(){stopNarr();if(!PLAY)return;const i=cur,est=Math.max(6000,curText().length*(AR?78:62));
+// music bed under the whole story, ducked under the narrator; a swell carries each step into the next
+const bed=new Audio('audio/bed.mp3');bed.loop=true;bed.preload='auto';bed.volume=0;
+const swell=new Audio('audio/swell.mp3');swell.preload='auto';swell.volume=.6;
+const fades=new Map();
+function fade(el,to,ms,done){cancelAnimationFrame(fades.get(el));const from=el.volume,t0=performance.now();
+  const f=now=>{const k=Math.min(1,(now-t0)/Math.max(1,ms));try{el.volume=Math.max(0,Math.min(1,from+(to-from)*k))}catch(e){}if(k<1)fades.set(el,requestAnimationFrame(f));else if(done)done()};fades.set(el,requestAnimationFrame(f))}
+const BED_HI=.34,BED_LO=.12;
+function playSwell(){try{swell.currentTime=0;swell.play().catch(()=>{})}catch(e){}}
+function narrate(){stopNarr();if(!PLAY)return;const i=cur,est=Math.max(7000,curText().length*(AR?80:64));
   const setp=f=>{const el=S[i].btn.querySelector('i');if(el)el.style.setProperty('--p',Math.max(0,Math.min(1,f)))};setp(0);
-  const done=()=>{setp(1);if(PLAY&&cur===i)tmr=setTimeout(()=>{if(!PLAY||cur!==i)return;if(cur>=S.length-1){PLAY=false;playUI();return}go(cur+1)},1100)};
+  const done=()=>{setp(1);if(!PLAY||cur!==i)return;fade(bed,BED_HI,700);
+    if(cur>=S.length-1){tmr=setTimeout(()=>{playSwell();fade(bed,0,4500,()=>bed.pause());PLAY=false;playUI()},900);return}
+    tmr=setTimeout(()=>{if(!PLAY||cur!==i)return;playSwell();tmr=setTimeout(()=>{if(PLAY&&cur===i)go(cur+1)},1900)},700)};
   const track=get=>{const f=get();setp(f);if(PLAY&&cur===i&&f<1)praf=requestAnimationFrame(()=>track(get))};
-  const silent=()=>{const t0=performance.now();track(()=>(performance.now()-t0)/est);tmr=setTimeout(done,est)};
-  if(!AR){aud.src='audio/en/'+String(i+1).padStart(2,'0')+'.mp3';aud.onended=done;aud.onerror=()=>{aud.onerror=null;silent()};
-    aud.play().then(()=>track(()=>aud.duration?aud.currentTime/aud.duration:0)).catch(()=>silent());return}
-  const v=arVoice();if(!v){if(i===0||!narrate.warned){narrate.warned=1;toast('لا يتوفر صوت عربي على هذا الجهاز، فتُعرض القصة تلقائيًا دون صوت. يمكنك الاستماع إليها بالإنجليزية.')}silent();return}
-  const u=new SpeechSynthesisUtterance(arSpeak(curText()));u.voice=v;u.lang=v.lang;u.rate=.96;u.pitch=1.04;
-  const t0=performance.now();u.onend=done;u.onerror=()=>silent();speechSynthesis.speak(u);track(()=>Math.min(.98,(performance.now()-t0)/est))}
-pbtn.onclick=()=>{PLAY=!PLAY;playUI();if(PLAY){if(cur>=S.length-1)go(0);else narrate()}else stopNarr()};
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&PLAY){PLAY=false;playUI();stopNarr()}});
+  const silent=()=>{fade(bed,BED_HI,800);const t0=performance.now();track(()=>(performance.now()-t0)/est);tmr=setTimeout(done,est)};
+  const start=()=>{if(!PLAY||cur!==i)return;
+    if(!AR){fade(bed,BED_LO,600);aud.src='audio/en/'+String(i+1).padStart(2,'0')+'.mp3';aud.onended=done;aud.onerror=()=>{aud.onerror=null;silent()};
+      aud.play().then(()=>track(()=>aud.duration?aud.currentTime/aud.duration:0)).catch(()=>silent());return}
+    const v=arVoice();if(!v){if(!narrate.warned){narrate.warned=1;toast('لا يتوفر صوت عربي على هذا الجهاز، فتُعرض القصة تلقائيًا مع الموسيقى دون تعليق صوتي. للاستماع إلى التعليق اختر English أو افتح الصفحة في متصفح Edge.')}silent();return}
+    fade(bed,BED_LO,600);const u=new SpeechSynthesisUtterance(arSpeak(curText()));u.voice=v;u.lang=v.lang;u.rate=.92;u.pitch=.95;
+    const t0=performance.now();u.onend=done;u.onerror=()=>silent();speechSynthesis.speak(u);track(()=>Math.min(.98,(performance.now()-t0)/est))};
+  tmr=setTimeout(start,900)}
+function startPlay(){PLAY=true;playUI();try{bed.currentTime=bed.currentTime||0;bed.play().catch(()=>{})}catch(e){}fade(bed,BED_HI,1800);
+  if(cur>=S.length-1)go(0);else narrate()}
+function stopPlay(){PLAY=false;playUI();stopNarr();fade(bed,0,900,()=>bed.pause())}
+pbtn.onclick=()=>{PLAY?stopPlay():startPlay()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&PLAY)stopPlay()});
 playUI();
 $('#prev').setAttribute('aria-label',T('Previous step','الخطوة السابقة'));$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur===S.length-1?0:cur+1);
 addEventListener('keydown',e=>{const fwd=AR?'ArrowLeft':'ArrowRight',back=AR?'ArrowRight':'ArrowLeft';if(e.key===fwd||e.key===' '&&e.target===document.body){e.preventDefault();go(cur+1)}else if(e.key===back)go(cur-1);else if(e.key==='p'||e.key==='P'||e.key==='k'){pbtn.click()}else if(e.key==='Escape')location.href='../'});
