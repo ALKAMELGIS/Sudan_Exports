@@ -168,7 +168,7 @@ function capPara(caption) {
   const [lab, ...rest] = caption.split('. ');
   return new Paragraph({ children: [new TextRun({ text: lab + '. ', bold: true, font: SANS, size: 17, color: INK }), ...runs(rest.join('. '), { font: SANS, size: 17, color: GREY })], alignment: AlignmentType.LEFT, spacing: { after: 240, line: 252 } });
 }
-const ph = key => new Paragraph({ children: [new TextRun({ text: '§CHART:' + key + '§' })], alignment: AlignmentType.CENTER, spacing: { before: 120, after: 60 }, keepNext: true, keepLines: true });
+const ph = (key, kind = 'CHART') => new Paragraph({ children: [new TextRun({ text: '§' + kind + ':' + key + '§' })], alignment: AlignmentType.CENTER, spacing: { before: 120, after: 60 }, keepNext: true, keepLines: true });
 function chartFig(key, caption) { return [ph(key), capPara(caption)]; }
 function swatchKey(spec, per = 4) {
   // legend under a chart grid: real shaded swatch cells, labels beside them, items in equal columns
@@ -237,6 +237,8 @@ for (const raw of src) {
   if (tag === 'REF') { refs.push(rest.join('|')); continue; }
   if (tag === 'APPENDIX') { target = appendix; target.push(H(rest[0], HeadingLevel.HEADING_1)); continue; }
   if (tag === 'CHART') { target.push(...chartFig(rest[0], rest[1])); continue; }
+  // VEC: an SVG figure (map or diagram) turned into editable Word shapes by native_shapes.py
+  if (tag === 'VEC') { target.push(ph(rest[0], 'VEC'), capPara(rest[1])); continue; }
   if (tag === 'CHARTGRID') { target.push(...chartGrid(rest[0].split(','), +rest[1], rest[2], rest[3])); continue; }
   if (tag === 'HEAT') { target.push(...heatTable(rest[0])); continue; }
   if (tag === 'FIG') { target.push(...figure(rest[0], rest[1], rest[2] === 'narrow')); continue; }

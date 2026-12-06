@@ -18,7 +18,7 @@ An open dataset and an interactive map of where Sudan's exports went, year by ye
 | `data/csv/` | The same data as flat tables (by buyer, by good, by buyer and good, by quarter, sources), and every table behind the paper. |
 | `data/extraction/` | One file per year as extracted from the digest, with the checks run on it, plus the extraction notes for each group of years. |
 | `scripts/` | Everything needed to rebuild the dataset, the analysis, the figures and the paper. |
-| `paper/` | The paper (DOCX with native, editable Word charts; PDF preview) and its map and screenshot figures. |
+| `paper/` | The paper (DOCX in which every chart, map and diagram is editable in Word; PDF preview) and its figures (SVG sources for the maps and diagram, screenshots). |
 
 ## Run the map
 
@@ -84,6 +84,7 @@ python3 scripts/charts.py            # charts -> paper/figures/
 node scripts/maps.mjs && python3 scripts/svg2png.py   # static maps -> paper/figures/
 node scripts/build.js                # paper -> paper/*.docx
 python3 scripts/native_charts.py     # replace chart placeholders with native, editable Word charts
+python3 scripts/native_shapes.py     # turn the maps and the pipeline diagram into editable Word shapes
 ```
 
 ## Sources

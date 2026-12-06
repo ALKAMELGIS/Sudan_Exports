@@ -114,15 +114,62 @@ for yr in PIE_YEARS:
     specs[f'pie_buyers_{yr}'] = dict(type='pie', cats=cats, w=2.05, h=2.2, legend='none', title=str(yr), min_label=5,
         series=[dict(name=f'Share of exports, {yr} (%)', values=vals, color='C3C9CF', pts={j: CC.get(k, '9AA4AE') for j, (k, _) in enumerate(top)} | {len(top): 'C3C9CF'})])
 
+
+PPR = ' rtl="0"' if os.environ.get('CHART_LANG') == 'ar' else ''
+# ------------------------------------------------------------------ Arabic labels (CHART_LANG=ar)
+if os.environ.get('CHART_LANG') == 'ar':
+    AR = {'US$ billion': 'مليار دولار', 'Petroleum': 'بترول', 'Non-petroleum': 'غير بترولي', 'Share of exports (%)': 'حصة الصادرات (%)',
+          'Crude oil and products': 'نفط خام ومشتقاته', 'Gold': 'ذهب', 'Livestock, meat, hides': 'ماشية ولحوم وجلود', 'Sesame': 'سمسم',
+          'Groundnuts': 'فول سوداني', 'Gum arabic': 'صمغ عربي', 'Cotton': 'قطن', 'Other': 'أخرى', 'Others': 'آخرون', 'Livestock': 'ماشية',
+          'Herfindahl–Hirschman index': 'مؤشر هيرفندال–هيرشمان', 'Destinations (HHI)': 'الوجهات (HHI)', 'Goods (HHI)': 'السلع (HHI)',
+          '0.25: highly concentrated': '0.25: شديد التركّز', '0.15: moderately concentrated': '0.15: متوسط التركّز',
+          'Chow F statistic': 'إحصاءة F لتشاو', 'Candidate break year': 'سنة الانكسار المرشحة', 'Log total exports': 'لوغاريتم إجمالي الصادرات',
+          'Petroleum share': 'حصة البترول', 'HHI, destinations': 'HHI الوجهات', 'Andrews (1993) 5% critical value': 'القيمة الحرجة لأندروز (1993) عند 5%',
+          'Spearman ρ, year to year': 'ρ سبيرمان من عام إلى آخر', 'Top-10 buyers kept': 'المتبقون من أكبر 10', 'Spearman ρ': 'ρ سبيرمان',
+          'Top-10 buyers kept (right axis)': 'المتبقون من أكبر 10 مشترين (المحور الأيمن)', '% of printed total': '% من المجموع المطبوع',
+          'Goods ÷ printed total': 'السلع ÷ المجموع المطبوع', 'Buyers + “other countries” ÷ printed total': 'المشترون + «بلدان أخرى» ÷ المجموع المطبوع',
+          'Share of the year (%)': 'الحصة من العام (%)', 'Oil era': 'عصر النفط', 'Gold era': 'عصر الذهب', 'War years': 'سنوات الحرب',
+          'Share of the good (%)': 'الحصة من السلعة (%)', 'All others': 'بقية البلدان', 'Q1': 'ر1', 'Q2': 'ر2', 'Q3': 'ر3', 'Q4': 'ر4'}
+    SHA = {'ARE': 'الإمارات', 'SAU': 'السعودية', 'USA': 'الولايات المتحدة', 'GBR': 'المملكة المتحدة', 'KOR': 'كوريا الجنوبية', 'CHN': 'الصين'}
+    for iso, (ar, en) in D['names'].items():
+        AR.setdefault(en, SHA.get(iso, ar))
+    for iso, en in SH.items():
+        AR.setdefault(en, SHA.get(iso, D['names'].get(iso, [en])[0]))
+    def tr(v):
+        if isinstance(v, str):
+            if v in AR: return AR[v]
+            m = re.match(r'Share of exports, (\d{4}) \(%\)', v)
+            return f'حصة الصادرات، {m.group(1)} (%)' if m else v
+        return v
+    for sp in specs.values():
+        for k in ('title',):
+            if k in sp: sp[k] = tr(sp[k])
+        for ax in ('x', 'y', 'y2'):
+            if isinstance(sp.get(ax), dict) and 'title' in sp[ax]: sp[ax]['title'] = tr(sp[ax]['title'])
+        sp['cats'] = [tr(c) for c in sp['cats']]
+        for se in sp['series']: se['name'] = tr(se['name'])
+
+
+# ------------------------------------------------------------------ scatter: size of buyer vs direction of trend
+TR = pd.read_csv(TAB + 'trend.csv'); TR = TR[TR.mean_value >= 10].copy(); TR['m'] = TR.mean_value / 1000
+TR['grp'] = np.where(TR.r > 0.5, 0, np.where(TR.r < -0.5, 1, 2)); TR = TR.sort_values(['grp', 'm'], ascending=[True, False])
+SHORTN = {'United Arab Emirates': 'UAE', 'United Kingdom': 'UK', 'Saudi Arabia': 'Saudi Arabia'}
+def lab(row): return (row.m >= 100) or (abs(row.r) >= 0.7)
+specs['scatter_trend'] = dict(type='scatter', w=6.2, h=3.6, legend='b',
+    x=dict(title='Average annual purchases, US$ million (log scale)', min=0.01, max=10000, log=True),
+    y=dict(title='Trend, Pearson r with year', min=-1, max=1, major=0.5, fmt='0.0'),
+    rows=[(SHORTN.get(r.country, r.country), round(float(r.m), 3), round(float(r.r), 3), int(r.grp), bool(lab(r))) for r in TR.itertuples()],
+    series=[dict(name='Rising (r > 0.5)', color='2166AC'), dict(name='Falling (r < −0.5)', color='B2182B'), dict(name='No clear trend', color='A6ADB4')])
+
 # ------------------------------------------------------------------ XML
 NS = 'xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
 def col_letter(i): return 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[i]
 def txpr(sz=800, rot=None, bold=False, color='16212B'):
     r = f' rot="{rot}" vert="horz"' if rot is not None else ''
-    return f'<c:txPr><a:bodyPr{r}/><a:lstStyle/><a:p><a:pPr><a:defRPr sz="{sz}" b="{1 if bold else 0}"><a:solidFill><a:srgbClr val="{color}"/></a:solidFill><a:latin typeface="{FONT}"/><a:cs typeface="{FONT}"/></a:defRPr></a:pPr><a:endParaRPr lang="en-GB"/></a:p></c:txPr>'
+    return f'<c:txPr><a:bodyPr{r}/><a:lstStyle/><a:p><a:pPr{PPR}><a:defRPr sz="{sz}" b="{1 if bold else 0}"><a:solidFill><a:srgbClr val="{color}"/></a:solidFill><a:latin typeface="{FONT}"/><a:cs typeface="{FONT}"/></a:defRPr></a:pPr><a:endParaRPr lang="en-GB"/></a:p></c:txPr>'
 def rich(text, sz=800, rot=None, bold=False):
     r = f' rot="{rot}" vert="horz"' if rot is not None else ''
-    return f'<c:title><c:tx><c:rich><a:bodyPr{r}/><a:lstStyle/><a:p><a:pPr><a:defRPr sz="{sz}" b="{1 if bold else 0}"/></a:pPr><a:r><a:rPr lang="en-GB" sz="{sz}" b="{1 if bold else 0}"><a:solidFill><a:srgbClr val="16212B"/></a:solidFill><a:latin typeface="{FONT}"/></a:rPr><a:t>{escape(text)}</a:t></a:r></a:p></c:rich></c:tx><c:overlay val="0"/></c:title>'
+    return f'<c:title><c:tx><c:rich><a:bodyPr{r}/><a:lstStyle/><a:p><a:pPr{PPR}><a:defRPr sz="{sz}" b="{1 if bold else 0}"/></a:pPr><a:r><a:rPr lang="en-GB" sz="{sz}" b="{1 if bold else 0}"><a:solidFill><a:srgbClr val="16212B"/></a:solidFill><a:latin typeface="{FONT}"/></a:rPr><a:t>{escape(text)}</a:t></a:r></a:p></c:rich></c:tx><c:overlay val="0"/></c:title>'
 def line_sp(color, w=1.0, dash=None, nofill=True):
     d = f'<a:prstDash val="{dash}"/>' if dash else ''
     return f'<c:spPr>{"<a:noFill/>" if nofill else ""}<a:ln w="{int(w * 12700)}" cap="rnd"><a:solidFill><a:srgbClr val="{color}"/></a:solidFill>{d}<a:round/></a:ln></c:spPr>'
@@ -184,10 +231,41 @@ def pie_xml(sp):
             '<c:showLeaderLines val="1"/></c:dLbls>')
     ser = f'<c:ser><c:idx val="0"/><c:order val="0"/>{tx_xml(s["name"], col)}{fill_sp(s["color"])}{dpts}{lbls}{cat_xml(cats)}{val_xml(s["values"], col)}</c:ser>'
     return f'<c:pieChart><c:varyColors val="1"/>{ser}<c:firstSliceAng val="0"/></c:pieChart>'
+
+def scatter_xml(sp):
+    rows = sp['rows']; out = []
+    N = len(rows); a, b = 2, N + 1
+    xs = ''.join(f'<c:pt idx="{i}"><c:v>{r[1]}</c:v></c:pt>' for i, r in enumerate(rows))
+    for g, s in enumerate(sp['series']):
+        idx = [i for i, r in enumerate(rows) if r[3] == g]
+        if not idx: continue
+        col = col_letter(3 + g)
+        ys = ''.join(f'<c:pt idx="{i}"><c:v>{rows[i][2]}</c:v></c:pt>' for i in idx)
+        lbl = ''.join(f'<c:dLbl><c:idx val="{i}"/><c:tx><c:rich><a:bodyPr/><a:lstStyle/><a:p><a:r><a:rPr lang="en-GB" sz="650"><a:solidFill><a:srgbClr val="16212B"/></a:solidFill><a:latin typeface="{FONT}"/></a:rPr><a:t>{escape(rows[i][0])}</a:t></a:r></a:p></c:rich></c:tx>'
+                      f'<c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr><c:dLblPos val="r"/><c:showLegendKey val="0"/><c:showVal val="1"/><c:showCatName val="0"/><c:showSerName val="0"/><c:showPercent val="0"/><c:showBubbleSize val="0"/></c:dLbl>'
+                      for i in idx if rows[i][4])
+        dl = (f'<c:dLbls>{lbl}<c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>{txpr(650)}<c:dLblPos val="r"/><c:showLegendKey val="0"/><c:showVal val="0"/><c:showCatName val="0"/>'
+              f'<c:showSerName val="0"/><c:showPercent val="0"/><c:showBubbleSize val="0"/></c:dLbls>')
+        mk = (f'<c:marker><c:symbol val="circle"/><c:size val="6"/><c:spPr><a:solidFill><a:srgbClr val="{s["color"]}"><a:alpha val="85000"/></a:srgbClr></a:solidFill>'
+              f'<a:ln w="6350"><a:solidFill><a:srgbClr val="FFFFFF"/></a:solidFill></a:ln></c:spPr></c:marker>')
+        out.append(f'<c:ser><c:idx val="{g}"/><c:order val="{g}"/>{tx_xml(s["name"], col)}<c:spPr><a:ln w="19050"><a:noFill/></a:ln></c:spPr>{mk}{dl}'
+                   f'<c:xVal><c:numRef><c:f>Sheet1!$B${a}:$B${b}</c:f><c:numCache><c:formatCode>General</c:formatCode><c:ptCount val="{N}"/>{xs}</c:numCache></c:numRef></c:xVal>'
+                   f'<c:yVal><c:numRef><c:f>Sheet1!${col}${a}:${col}${b}</c:f><c:numCache><c:formatCode>General</c:formatCode><c:ptCount val="{N}"/>{ys}</c:numCache></c:numRef></c:yVal><c:smooth val="0"/></c:ser>')
+    body = '<c:scatterChart><c:scatterStyle val="lineMarker"/><c:varyColors val="0"/>' + ''.join(out) + '<c:axId val="201"/><c:axId val="202"/></c:scatterChart>'
+    x, y = sp['x'], sp['y']
+    xa = (f'<c:valAx><c:axId val="201"/><c:scaling><c:logBase val="10"/><c:orientation val="minMax"/><c:max val="{x["max"]}"/><c:min val="{x["min"]}"/></c:scaling><c:delete val="0"/><c:axPos val="b"/>'
+          f'{GRID}{rich(x["title"], 800)}<c:numFmt formatCode="#,##0.##" sourceLinked="0"/><c:majorTickMark val="none"/><c:minorTickMark val="none"/><c:tickLblPos val="low"/>{AXLN}{txpr(750)}'
+          f'<c:crossAx val="202"/><c:crossesAt val="{y["min"]}"/><c:crossBetween val="midCat"/></c:valAx>')
+    ya = (f'<c:valAx><c:axId val="202"/><c:scaling><c:orientation val="minMax"/><c:max val="{y["max"]}"/><c:min val="{y["min"]}"/></c:scaling><c:delete val="0"/><c:axPos val="l"/>'
+          f'{GRID}{rich(y["title"], 800, -5400000)}<c:numFmt formatCode="{y["fmt"]}" sourceLinked="0"/><c:majorTickMark val="none"/><c:minorTickMark val="none"/><c:tickLblPos val="low"/>'
+          f'<c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>{txpr(750)}<c:crossAx val="201"/><c:crossesAt val="{x["min"]}"/><c:crossBetween val="midCat"/><c:majorUnit val="{y["major"]}"/></c:valAx>')
+    return body, xa + ya
 def chart_xml(sp):
-    t, cats, ser = sp['type'], sp['cats'], sp['series']
+    t, cats, ser = sp['type'], sp.get('cats'), sp['series']
     x = sp.get('x', {})
-    if t == 'pie':
+    if t == 'scatter':
+        body, axes = scatter_xml(sp)
+    elif t == 'pie':
         body, axes = pie_xml(sp), ''
     elif t == 'bar':
         body = (f'<c:barChart><c:barDir val="col"/><c:grouping val="{sp.get("grouping", "clustered")}"/><c:varyColors val="0"/>' + ''.join(ser_xml('bar', i, s, cats) for i, s in enumerate(ser)) +
@@ -212,6 +290,12 @@ def chart_xml(sp):
             f'<c:externalData r:id="rId1"><c:autoUpdate val="0"/></c:externalData></c:chartSpace>')
 def workbook(sp):
     wb = Workbook(); ws = wb.active; ws.title = 'Sheet1'
+    if sp['type'] == 'scatter':
+        ws.append(['Buyer', 'Average annual purchases (US$ m)', 'Trend r'] + [s['name'] for s in sp['series']])
+        for r in sp['rows']:
+            ys = [None] * len(sp['series']); ys[r[3]] = r[2]
+            ws.append([r[0], r[1], r[2]] + ys)
+        b = io.BytesIO(); wb.save(b); return b.getvalue()
     ws.cell(1, 1, '')
     for j, s in enumerate(sp['series']): ws.cell(1, j + 2, s['name'])
     for i, c in enumerate(sp['cats']):

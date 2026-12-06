@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760">
+<style>text{font-family:'Source Sans 3',sans-serif;fill:#16212b}.h{font-size:24px;font-weight:700}.t{font-size:19px;fill:#53606b}.s{font-size:17px;font-weight:700;fill:#0f4c81;letter-spacing:.06em}</style>
+<rect width="1600" height="760" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16212b"/></marker></defs>
+<text x="40" y="48" class="s">1  SOURCE</text><text x="440" y="48" class="s">2  EXTRACTION AND RECONCILIATION</text><text x="1060" y="48" class="s">3  DATA AND SYSTEM</text>
+<g>
+<rect x="40" y="80" width="340" height="300" fill="#f6f0e3" stroke="#a8874f"/>
+<text x="60" y="118" class="h">CBoS Foreign Trade</text><text x="60" y="146" class="h">Statistical Digest</text>
+<text x="60" y="186" class="t">24 issues, 2003 to Jan–Sep 2026</text><text x="60" y="214" class="t">bilingual PDF, US$ thousand</text>
+<text x="60" y="252" class="t">Tables used: summary, goods,</text><text x="60" y="278" class="t">buyers (monthly), buyers × goods,</text><text x="60" y="304" class="t">petroleum split, quarterly</text>
+<text x="60" y="350" class="t">cbos.gov.sd/en/publication-type/…</text>
+</g>
+<g>
+<rect x="440" y="80" width="560" height="120" fill="#eef3f8" stroke="#0f4c81"/>
+<text x="460" y="116" class="h">Parallel table extraction</text><text x="460" y="150" class="t">eight workers, three years each; one table per request,</text><text x="460" y="176" class="t">verbatim rows; months re-ordered December→January</text>
+<rect x="440" y="220" width="560" height="160" fill="#eef3f8" stroke="#0f4c81"/>
+<text x="460" y="256" class="h">Accept a figure only if it reconciles</text>
+<text x="460" y="290" class="t">goods sum ≈ printed total · petroleum + non-petroleum = total</text>
+<text x="460" y="316" class="t">buyers + “other countries” = total · crude $20–130/bbl</text>
+<text x="460" y="342" class="t">quantity/value swaps resolved by the totals; else null + note</text>
+<text x="460" y="368" class="t">no estimation, no imputation</text>
+</g>
+<g>
+<rect x="1060" y="80" width="500" height="140" fill="#fff" stroke="#16212b"/>
+<text x="1080" y="116" class="h">data.json (168 KB)</text><text x="1080" y="150" class="t">years × {total, petroleum, goods, buyers,</text><text x="1080" y="176" class="t">buyers × goods, quarters, notes, source PDF}</text><text x="1080" y="202" class="t">ISO 3166-1 alpha-3 · 25 harmonised goods</text>
+<rect x="1060" y="240" width="500" height="140" fill="#fff" stroke="#16212b"/>
+<text x="1080" y="276" class="h">Assets</text><text x="1080" y="310" class="t">world.json: Natural Earth 1:50m, simplified,</text><text x="1080" y="336" class="t">quantised (156 KB) · flags.json: 81 SVG flags</text><text x="1080" y="362" class="t">as data URIs (444 KB)</text>
+</g>
+<path d="M380 230H432" stroke="#16212b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M720 200V212" stroke="#16212b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1000 300H1052" stroke="#16212b" stroke-width="2" marker-end="url(#a)"/>
+<text x="40" y="452" class="s">4  INTERACTIVE CLIENT (one HTML page, D3.js v7, no server)</text>
+<rect x="40" y="476" width="1520" height="250" fill="#fafbfc" stroke="#d2d9df"/>
+<g>
+<rect x="64" y="500" width="340" height="200" fill="#fff" stroke="#d2d9df"/><text x="84" y="536" class="h">State</text><text x="84" y="570" class="t">year · report (Q1–Q4) · goods</text><text x="84" y="596" class="t">selected/hovered buyer · colour mode</text><text x="84" y="622" class="t">flow style · projection · zoom</text><text x="84" y="648" class="t">region filter · chart order</text>
+<rect x="440" y="500" width="520" height="200" fill="#fff" stroke="#d2d9df"/><text x="460" y="536" class="h">Coordinated views</text><text x="460" y="570" class="t">globe / Equal Earth map: fills, 3D columns, flows, ring</text><text x="460" y="596" class="t">panel: total, sentence, goods bars, buyer comparison</text><text x="460" y="622" class="t">era timeline with Play · interactive legend</text><text x="460" y="648" class="t">buyers chart (ranked / by region) · About sheet</text>
+<rect x="996" y="500" width="540" height="200" fill="#fff" stroke="#d2d9df"/><text x="1016" y="536" class="h">Derived on the fly</text><text x="1016" y="570" class="t">shares against the matching base (cperiod)</text><text x="1016" y="596" class="t">quantile value bands (40/65/82/93%)</text><text x="1016" y="622" class="t">main good per buyer · Pearson r trend</text><text x="1016" y="648" class="t">sea-route waypoints · label collision boxes</text>
+</g>
+<path d="M404 600H432" stroke="#16212b" stroke-width="2" marker-end="url(#a)"/><path d="M960 600H988" stroke="#16212b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1310 380V468" stroke="#16212b" stroke-width="2" marker-end="url(#a)"/>
+</svg>
