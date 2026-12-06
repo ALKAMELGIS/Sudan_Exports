@@ -78,6 +78,7 @@ Requirements: Node 18+, Python 3.10+ with `numpy pandas scipy matplotlib playwri
 ```bash
 npm install world-atlas@2 topojson-client@3 topojson-simplify@3 topojson-server@3 i18n-iso-countries@7 d3-geo@3 d3-array@3 docx flag-icons@7
 node scripts/build_world.js          # world geometry and country names -> build/
+node scripts/halaib.js build/world.json web/world.json   # draw the Halaib Triangle as part of Sudan (1902 administrative line)
 python3 scripts/build_dataset.py     # data/extraction/*.json -> web/data.json
 python3 scripts/analysis.py          # indices, tests, tables -> data/csv/
 python3 scripts/charts.py            # charts -> paper/figures/
@@ -91,7 +92,7 @@ python3 scripts/native_shapes.py     # turn the maps and the pipeline diagram in
 
 Central Bank of Sudan, *Foreign Trade Statistical Digest*, quarterly issues 2003–2026: https://cbos.gov.sd/en/publication-type/foreign-trade-statistical-digest. The PDF behind every year is listed in `data/csv/sources.csv` and in the map's About sheet.
 
-Country outlines: Natural Earth via [world-atlas](https://github.com/topojson/world-atlas). Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Reading model after *Where We Live, and Where We Don't* by Alexander Bogachev.
+Country outlines: Natural Earth via [world-atlas](https://github.com/topojson/world-atlas), with the Halaib Triangle drawn as part of Sudan along the 1902 administrative boundary (the area is disputed with Egypt, which administers it). Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Reading model after *Where We Live, and Where We Don't* by Alexander Bogachev.
 
 ## Licence and citation
 
