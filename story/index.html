@@ -29,7 +29,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);-w
 .prog .gap{width:8px;flex:none}
 .close{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));right:max(24px,env(safe-area-inset-right,0px));z-index:5;font:700 15px var(--sans);color:var(--ink);text-decoration:none;padding:4px 6px}
 .close span{font-size:12px;margin-left:3px}
-#vis{position:fixed;inset:0;width:100%;height:100%;display:block}
+#vis,#dots{position:fixed;inset:0;width:100%;height:100%;display:block}
+#dots{pointer-events:none}
 .text{position:fixed;top:calc(74px + env(safe-area-inset-top,0px));left:max(32px,env(safe-area-inset-left,0px));width:min(380px,30vw);z-index:3;pointer-events:none}
 .text>*{pointer-events:auto}
 .kick{font:600 14px var(--sans);color:var(--ink2);margin:0 0 8px;display:flex;gap:8px;align-items:center}
@@ -77,6 +78,7 @@ h1{font:700 clamp(30px,2.6vw,38px)/1.12 var(--serif);letter-spacing:-.015em;marg
 <div class="load" id="load">Loading the story</div>
 <nav class="prog" id="prog" aria-label="Story steps"></nav>
 <a class="close" href="../">Close<span aria-hidden="true">✕</span></a>
+<canvas id="dots" aria-hidden="true"></canvas>
 <svg id="vis" role="img" aria-label="Story picture"></svg>
 <div class="text" id="text" aria-live="polite"></div>
 <div class="nav"><button id="prev" aria-label="Previous step"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg></button><button id="next">Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></button></div>
@@ -197,14 +199,43 @@ function yearBars(o){const g=C.append('g');const yrs=Y.map(y=>y.year),pad=L.m?4:
   yrs.forEach((yr,i)=>{if(L.m?yr%5===3||yr===2026:(yr%2===1||yr===2026)&&!(yr===2025))g.append('text').attr('x',x(yr)+x.bandwidth()/2).attr('y',L.y1-12).attr('text-anchor','middle').attr('font-size',13).attr('fill',INK3).text(yr)});
   if(o.notes)o.notes(g,x,y);fadeIn(g)}
 
-function wparts(yr){const y=BY[yr];const groups=[['crude_oil','Crude oil',OIL],['petroleum_products','Petroleum products','#6b7782'],['gold','Gold',GOLD]];
-  const vals=groups.map(([k])=>y.commodities[k]||0),parts=groups.map((g,i)=>({l:g[1],c:g[2],v:vals[i]})).concat([{l:'Everything else',c:OTH,v:y.total-d3.sum(vals)}]);
-  const raw=parts.map(p=>p.v/y.total*100),fl=raw.map(Math.floor);const left=100-d3.sum(fl);raw.map((r,i)=>[r-fl[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(([,i])=>fl[i]++);
-  parts.forEach((p,i)=>p.n=fl[i]);return parts}
-function waffle(yr){const g=C.append('g'),cells=[];wparts(yr).forEach(p=>{for(let j=0;j<p.n;j++)cells.push(p)});
-  const s=Math.min(L.w,L.h-(L.m?10:60))/10,gap=s*.12,ox=L.cx-5*s,oy=L.cy-5*s+(L.m?0:20);
-  if(!L.m)g.append('text').attr('x',ox).attr('y',oy-18).attr('font-size',16).attr('fill','#26323d').text(`Every US$100 Sudan earned abroad in ${yr}`);
-  g.selectAll('rect').data(cells).join('rect').attr('x',(d,i)=>ox+(i%10)*s).attr('y',(d,i)=>oy+Math.floor(i/10)*s).attr('width',s-gap).attr('height',s-gap).attr('fill',d=>d.c).style('opacity',0).transition().delay((d,i)=>i*8).duration(300).style('opacity',1);
+const GOODS=[['crude_oil','Crude oil'],['petroleum_products','Petroleum products'],['sesame','Sesame'],['gold','Gold'],['cotton','Cotton'],['gum_arabic','Gum arabic'],['livestock','Livestock']];
+const pc1=v=>v<.02?(v*100).toFixed(1)+'%':pc(v);
+function wparts(yr){const y=BY[yr],cm=data.commodities;let used=0;
+  const parts=GOODS.map(([k,l])=>{const v=y.commodities[k]||0;used+=v;return{k,l,v:v/y.total,c:k==='crude_oil'?OIL:k==='gold'?GOLD:(cm[k]||{}).color||OTH}}).filter(p=>p.v>0);
+  parts.push({k:'rest',l:'Everything else',v:1-used/y.total,c:OTH});return parts}
+// ---- dot circles drawn on a canvas; dots fly in, and scatter and fade when the step changes
+const cv=document.getElementById('dots'),cx2=cv.getContext('2d');let DOTS=[],dotRAF=0;
+function sizeCanvas(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;cx2.setTransform(r,0,0,r,0,0)}
+function gauss(){return (Math.random()+Math.random()+Math.random()-1.5)*1.6}
+function animDots(dur,fn,done){cancelAnimationFrame(dotRAF);const t0=performance.now();const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const tick=now=>{const e=reduce?1:Math.min(1,(now-t0)/dur);cx2.clearRect(0,0,innerWidth,innerHeight);
+    for(const d of DOTS){const k=fn(d,e);if(k.a<=0)continue;cx2.globalAlpha=k.a;cx2.fillStyle=d.c;cx2.beginPath();cx2.arc(k.x,k.y,d.r,0,6.2832);cx2.fill()}
+    cx2.globalAlpha=1;if(e<1)dotRAF=requestAnimationFrame(tick);else if(done)done()};dotRAF=requestAnimationFrame(tick)}
+function dotsExit(){if(!DOTS.length)return;const spread=Math.max(40,Math.min(innerWidth,innerHeight)*.09);
+  DOTS.forEach(d=>{d.ex=d.tx+gauss()*spread;d.ey=d.ty+gauss()*spread;d.dl=Math.random()*.35});
+  animDots(1000,(d,e)=>{const k=d3.easeCubicOut(Math.max(0,Math.min(1,(e-d.dl)/(1-d.dl))));return{x:d.tx+(d.ex-d.tx)*k,y:d.ty+(d.ey-d.ty)*k,a:d.al*(1-k)}},()=>{DOTS=[];cx2.clearRect(0,0,innerWidth,innerHeight)})}
+function waffle(yr,instant){const g=C.append('g'),parts=wparts(yr);sizeCanvas();
+  const nodes=parts.map(p=>({p,r:Math.sqrt(p.v)}));d3.packSiblings(nodes);const enc=d3.packEnclose(nodes);
+  const top=L.m?8:60,R=Math.min(L.w,L.h-top)/2*.96,sc=R/enc.r,ox=L.cx-enc.x*sc,oy=L.cy+top/2-enc.y*sc;
+  nodes.forEach(n=>{n.X=ox+n.x*sc;n.Y=oy+n.y*sc;n.R=n.r*sc});
+  if(!L.m)g.append('text').attr('x',L.x0).attr('y',L.y0+20).attr('font-size',16).attr('fill','#26323d').text(`Every good Sudan sold in ${yr} as a circle, sized by its share of the total`);
+  const sp=Math.max(3,Math.min(4.4,R/70)),dr=sp*.4;DOTS=[];
+  nodes.forEach(n=>{const N=Math.max(12,Math.floor(n.R*n.R/(sp*sp)));
+    for(let i=0;i<N;i++){const rr=sp*Math.sqrt(i),th=i*2.39996323;if(rr>n.R-dr)break;
+      DOTS.push({tx:n.X+rr*Math.cos(th),ty:n.Y+rr*Math.sin(th),c:n.p.c,r:dr,al:.92})}
+    g.append('circle').attr('cx',n.X).attr('cy',n.Y).attr('r',n.R+1.5).attr('fill','none').attr('stroke',n.p.c).attr('stroke-opacity',.45).attr('stroke-width',1)});
+  // labels: the big circle inside its top edge, small ones outside with a leader
+  const big=nodes[0];g.append('text').attr('x',big.X).attr('y',big.Y-big.R-12).attr('text-anchor','middle').attr('font-size',15).attr('font-weight',700).attr('fill',INK).text(`${big.p.l} ${pc(big.p.v)}`);
+  const small=nodes.slice(1).sort((a,b)=>a.Y-b.Y),side=big.X<(small[0]||big).X?1:-1;
+  const lx=d3.max(small,n=>n.X+n.R)+(L.m?10:28);
+  if(!L.m){let ly=-1e9;small.forEach(n=>{let y=Math.max(n.Y,ly+20);ly=y;
+    g.append('path').attr('d',`M${n.X+n.R+2},${n.Y}L${lx-6},${y}`).attr('stroke',INK3).attr('fill','none').attr('stroke-width',.8);
+    g.append('text').attr('x',lx).attr('y',y+4.5).attr('font-size',14).attr('font-weight',600).attr('fill',INK).text(`${n.p.l} ${pc1(n.p.v)}`)})}
+  const gn=nodes.find(n=>n.p.k==='gold');
+  if(gn&&!L.m)note(g,gn.X+gn.R*.7,gn.Y+gn.R*.7,lx+10,L.y1-40,['Gold, 1% in 2008','64% four years later'],'start');
+  const R0=Math.max(60,R*.5);DOTS.forEach(d=>{d.sx=d.tx+gauss()*R0*.5;d.sy=d.ty+gauss()*R0*.5;d.dl=Math.random()*.4});
+  animDots(instant?1:1300,(d,e)=>{const k=d3.easeCubicOut(Math.max(0,Math.min(1,(e-d.dl)/(1-d.dl))));return{x:d.sx+(d.tx-d.sx)*k,y:d.sy+(d.ty-d.sy)*k,a:d.al*k}});
   fadeIn(g)}
 
 function sudanMap(){const g=C.append('g');const fc={type:'FeatureCollection',features:[FB.SDN,FB.SSD]};
@@ -280,7 +311,7 @@ const S=[
   key:()=>[{l:'China',p:pc(sh(BY[2008],'CHN')),v:sh(BY[2008],'CHN'),c:OIL},{l:'Japan',p:pc(sh(BY[2008],'JPN')),v:sh(BY[2008],'JPN'),c:'#6b7782'},{l:'Every other buyer',p:pc(1-sh(BY[2008],'CHN')-sh(BY[2008],'JPN')),v:1-sh(BY[2008],'CHN')-sh(BY[2008],'JPN'),c:OTH}],
   draw:()=>{C.selectAll('*').remove();globe({rot:[-82,-20,0],vals:BY[2008].countries,color:k=>kc(k,'#6b7782'),arcs:Object.entries(BY[2008].countries),arcColor:k=>k==='CHN'?OIL:'#6b7782',labels:[['CHN','China'],['JPN','Japan'],['IND','India'],[PS,'Port Sudan','pt']]})}},
  {ch:1,t:`Crude oil was 93 of every 100 dollars.`,b:`Cotton, gum arabic, sesame and livestock, the goods Sudan had sold for a century, shrank to a sliver of the total.`,
-  key:()=>wparts(2008).map(p=>({l:p.l,p:p.n+'%',v:Math.max(p.n,.6),c:p.c})),draw:()=>{hideGlobe();waffle(2008)}},
+  key:()=>innerWidth>760?null:wparts(2008).map(p=>({l:p.l,p:pc1(p.v),v:Math.max(p.v,.006),c:p.c})),draw:o=>{hideGlobe();waffle(2008,o)}},
  {ch:2,t:`In 2012 exports fell by two thirds.`,b:`South Sudan became independent in July 2011 and took most of the oil fields with it. Exports dropped from <b>${bn(BY[2011].total)}</b> to <b>${bn(BY[2012].total)}</b>, and the 2012 digest records no crude sales at all.`,
   draw:()=>{hideGlobe();yearBars({hi:yr=>yr===2011||yr===2012,notes:(g,x,y)=>note(g,x(2012)+x.bandwidth()/2,y(BY[2012].total),x(2012)+x.bandwidth()/2+(L.m?50:90),y(9e6),[pc(BY[2012].total/BY[2011].total-1).replace('-','−'),'2011 to 2012'],'start')})}},
  {ch:2,t:`The oil now lay across a border.`,b:`The fields of the south, dark on the map, became another country’s. Sudan kept the pipeline and Port Sudan, and the Halaib Triangle in the north-east is drawn here as part of Sudan.`,
@@ -310,7 +341,7 @@ const S=[
 ];
 
 // ---------- progress and navigation
-const prog=$('#prog');let cur=0;
+const prog=$('#prog');let cur=0,drawn=null;
 S.forEach((s,i)=>{if(i&&s.ch!==S[i-1].ch){const g=document.createElement('span');g.className='gap';prog.appendChild(g)}
   const b=document.createElement('button');b.setAttribute('aria-label',`Step ${i+1}: ${chapters[s.ch].n}`);b.innerHTML='<i></i>';b.onclick=()=>go(i);prog.appendChild(b);s.btn=b});
 function go(i,first){cur=Math.max(0,Math.min(S.length-1,i));const s=S[cur];
@@ -322,7 +353,8 @@ function go(i,first){cur=Math.max(0,Math.min(S.length-1,i));const s=S[cur];
   let k=null;if(s.key){k=key(s.key());k.classList.add('fade');if(innerWidth<=760)wrap.appendChild(k);else document.body.appendChild(k)}
   layout();if(k&&!L.m){k.style.left=L.kx+'px';k.style.top=(L.cy-160)+'px'}
   C.interrupt().transition().duration(300).style('opacity',0).remove();C=svg.append('g');
-  s.draw();
+  if(!(first&&DOTS.length&&s.draw===drawn))dotsExit();
+  s.draw(first&&s.draw===drawn);drawn=s.draw;
   $('#prev').disabled=cur===0;$('#next').innerHTML=cur===S.length-1?'Start again <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9M2.5 2.5v3h3"/></svg>':'Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg>';
   if(!first)history.replaceState(null,'','#step-'+(cur+1));
 }
