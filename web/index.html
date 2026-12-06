@@ -268,7 +268,7 @@ svg text{font-family:var(--sans)}
   <div class="scroll"><table><thead><tr><th>#</th><th>Country</th><th class="num">US$ m</th><th class="num">Share</th><th>Main good</th></tr></thead><tbody id="tb"></tbody></table></div>
   <h3>Sources</h3>
   <ul id="src"></ul>
-  <p style="font-size:15px;color:var(--ink2)">Country outlines: Natural Earth via world-atlas. Flags: flag-icons. Design and reading model after Where We Live, and Where We Don't, Alexander Bogachev, 2026.</p>
+  <p style="font-size:15px;color:var(--ink2)">Country outlines: Natural Earth via world-atlas, with the Halaib Triangle drawn as part of Sudan along the 1902 administrative boundary. Flags: flag-icons. Design and reading model after Where We Live, and Where We Don't, Alexander Bogachev, 2026.</p>
  </div>
 </div>
 
@@ -586,6 +586,11 @@ function render(){
  G.cn.selectAll('text').data(cn,d=>d.t).join('text').attr('class','sc halo').attr('font-size',15).attr('fill','#4d5965').attr('text-anchor','middle').attr('x',d=>d.x).attr('y',d=>d.y).text(d=>d.t);
  G.l.selectAll('g').data(cities,c=>c.n).join(en=>{const g=en.append('g');g.append('circle').attr('r',5).attr('fill','#fff').attr('stroke','#1c2630').attr('stroke-width',1.6);g.append('circle').attr('r',1.8).attr('fill','#1c2630');g.append('text').attr('class','halo').attr('x',9).attr('y',5).attr('font-size',15).attr('font-weight',700).attr('fill','#1c2630');return g})
   .attr('transform',c=>`translate(${c.p})`).select('text').text(c=>c.n);
+ // Halaib Triangle: part of Sudan on this map; its northern border (the 1902 administrative line) is marked, and the area is named once zoomed in
+ {const HT=[[35.7,22.94],[35.38,22.86],[35.15,22.7],[34.86,22.6],[34.62,22.42],[34.38,22.3],[34.2,22.13],[34.08,22]],hc=[35.55,22.42],on=front(hc);
+  G.l.selectAll('path.ht').data(on?[1]:[]).join('path').attr('class','ht').attr('fill','none').attr('stroke','#b63a2f').attr('stroke-width',Math.min(2,.6+.25*S.k)).attr('stroke-dasharray','3 2').attr('d',path({type:'LineString',coordinates:HT}));
+  const hp=on&&S.k>=2?proj([35.3,23.25]):null;
+  G.l.selectAll('text.ht').data(hp?[hp]:[]).join('text').attr('class','ht halo').attr('font-size',13).attr('font-weight',700).attr('fill','#b63a2f').attr('text-anchor','middle').attr('x',d=>d[0]).attr('y',d=>d[1]).text('Halaib Triangle')}
  // ring lens around the country under the pointer
  const ring=RI?[RI]:[];
  G.ring.selectAll('g.r').data(ring,d=>d.iso).join('g').attr('class','r').attr('transform',d=>`translate(${d.p})`).each(function(d){

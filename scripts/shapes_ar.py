@@ -4,6 +4,7 @@ WORDS = {
  'China': 'الصين', 'Japan': 'اليابان', 'UAE': 'الإمارات', 'Indonesia': 'إندونيسيا', 'India': 'الهند', 'Germany': 'ألمانيا', 'Canada': 'كندا',
  'Egypt': 'مصر', 'Australia': 'أستراليا', 'Türkiye': 'تركيا', 'France': 'فرنسا', 'United States': 'الولايات المتحدة', 'Mexico': 'المكسيك',
  'Sweden': 'السويد', 'Algeria': 'الجزائر', 'Bangladesh': 'بنغلاديش', 'Port Sudan': 'بورتسودان', 'Saudi Arabia': 'السعودية',
+ 'Halaib Triangle': 'مثلث حلايب', 'SUDAN': 'السودان', 'EGYPT': 'مصر', "Sudan's north-east": 'شمال شرق السودان', '22°N': '22° شمالًا',
  'Main good bought, by buyer': 'السلعة الرئيسية التي اشتراها كل مشترٍ', 'Exports by buyer, 2024': 'الصادرات بحسب المشتري، 2024',
  'Trend of purchases, 2003–2025 (Pearson r)': 'اتجاه المشتريات، 2003–2025 (معامل بيرسون r)',
  'r < −0.5, falling': 'r أقل من −0.5، تراجع', 'r > 0.5, rising': 'r أكبر من 0.5، صعود',
