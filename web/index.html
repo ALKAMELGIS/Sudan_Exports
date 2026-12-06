@@ -4,7 +4,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sudan's Exports Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>(function(){var q=new URLSearchParams(location.search).get('lang'),s=null;try{s=localStorage.getItem('se_lang')}catch(e){}window.LANG=(q||s)==='ar'?'ar':'en';if(!/[?&]embed=1/.test(location.search)){try{localStorage.setItem('se_lang',LANG)}catch(e){}}document.documentElement.lang=LANG})()</script>
 <script>window.EMBED=/[?&]embed=1/.test(location.search);if(EMBED)document.documentElement.classList.add('embed')</script>
 <style>
 /* VOICE work: a public trade reference, reading model borrowed from wherewelive.bogachev.fr, identity of its own
@@ -197,6 +198,18 @@ html.embed #map{position:absolute!important;inset:0!important;height:auto!import
 html.embed .panel,html.embed .story,html.embed .nav,html.embed .zoom,html.embed .side,html.embed .lg,html.embed .chart,html.embed .credit,html.embed #clist,html.embed #loader .nm,html.embed #loader .rule{display:none!important}
 html.embed .fs{position:absolute!important;top:6px!important;left:0!important;right:0!important;justify-content:center!important;font-size:15px}
 html.embed #loader{background:transparent}
+/* Arabic: Arabic fonts, right-to-left text in the panels; the map itself keeps its layout */
+.langb{border:1px solid var(--border);background:#fff;color:var(--ink);font:600 13px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;padding:6px 10px;border-radius:2px;cursor:pointer;letter-spacing:0}
+html[lang=ar] .langb{font-family:"Source Sans 3",system-ui,sans-serif}
+html[lang=ar]{--sans:"IBM Plex Sans Arabic","Source Sans 3",system-ui,sans-serif}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Source Sans 3",system-ui,sans-serif}
+html[lang=ar] .panel,html[lang=ar] .lg,html[lang=ar] .about .sheet,html[lang=ar] #clist,html[lang=ar] .ch,html[lang=ar] #loader .msg,html[lang=ar] .story{direction:rtl;text-align:right}
+html[lang=ar] .sc,html[lang=ar] .nav .ab,html[lang=ar] .title b,html[lang=ar] .big,html[lang=ar] .sent{letter-spacing:0}
+html[lang=ar] .title b,html[lang=ar] .sent,html[lang=ar] .about h2,html[lang=ar] .about h3{font-family:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif}
+html[lang=ar] .big{font-family:"Source Serif 4",Georgia,serif}
+html[lang=ar] #map svg text,html[lang=ar] #chips text{font-family:"IBM Plex Sans Arabic","Source Sans 3",system-ui,sans-serif;letter-spacing:0}
+html[lang=ar] .story svg,html[lang=ar] .when .ar svg{transform:scaleX(-1)}
+
 @media (pointer:coarse){html.embed #map{pointer-events:none}}
 </style>
 
@@ -229,6 +242,7 @@ html.embed #loader{background:transparent}
   <button id="pglobe"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#1c2630" stroke-width="1.5"><circle cx="10" cy="10" r="8.2"/><path d="M4 5.5c2 1 3 .3 4 1.8s-.5 2.6 1 3.6 2.6-.4 3.2 1.4-1 3 .3 4.4M12.5 2.3c-.5 1.4.4 2 1.6 2.4s1.8 1.4 3.8 1"/></svg><span>Globe</span></button>
   <button id="pflat"><svg width="28" height="16" viewBox="0 0 28 16" fill="none" stroke="#1c2630" stroke-width="1.4"><path d="M3 2h22c2 4 2 8 0 12H3C1 10 1 6 3 2Z"/><path d="M7 5c2 0 3 2 5 1s3-2 5 0 3 1 5 0M6 10c3 1 4-1 7 0s4 1 8-1"/></svg><span>Equal Earth</span></button>
   <button class="ab" id="aboutb">ABOUT</button>
+  <button class="langb" id="langb" type="button">عربي</button>
  </nav>
 
 <div class="fs" id="fs"><span>Flow</span><button data-v="arc">Arcs</button><button data-v="ribbon">Ribbons</button><button data-v="dots">Moving</button><button data-v="routes">Sea routes</button><button data-v="lines">Straight</button></div>
@@ -282,16 +296,61 @@ html.embed #loader{background:transparent}
  </div>
 </div>
 
+<script>
+// Arabic: switch button, and the fixed text of the page when the language is Arabic
+(function(){
+const AR=window.LANG==='ar',$=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const b=$('#langb');b.textContent=AR?'English':'عربي';b.setAttribute('aria-label',AR?'Switch to English':'التبديل إلى العربية');
+b.onclick=()=>{try{localStorage.setItem('se_lang',AR?'en':'ar')}catch(e){}const u=new URL(location.href);u.searchParams.set('lang',AR?'en':'ar');location.replace(u.toString())};
+if(!AR)return;
+document.title='خريطة صادرات السودان';
+const tx=(sel,t)=>{const e=typeof sel==='string'?$(sel):sel;if(e)e.textContent=t};
+const lastText=(e,t)=>{if(!e)return;const n=[...e.childNodes].reverse().find(n=>n.nodeType===3&&n.textContent.trim());if(n)n.textContent=t;else e.append(t)};
+tx('#ldmsg','جارٍ تحميل بيانات 24 عامًا من التجارة');tx('#status','جارٍ تحميل الكرة الأرضية');
+$('#title').title='ابحث عن دولة (اضغط /)';$('#q').placeholder='ابحث عن دولة';
+tx('#playt','تشغيل');
+lastText($('#swflow'),'التدفقات من بورتسودان');lastText($('#swcorr'),'الاتجاه عبر الزمن');
+const st=$('#story');st.firstChild.textContent='القصة، من 2003 إلى 2026 ';
+tx('#pglobe span','الكرة');tx('#pflat span','خريطة مسطّحة');tx('#aboutb','حول');
+const FS=['التدفق','أقواس','أشرطة','متحرّكة','طرق بحرية','مستقيمة'];[...$('#fs').children].forEach((e,i)=>e.textContent=FS[i]);
+tx('#chtitle','الحصة من الصادرات');tx('#chgoodt','كل السلع');
+const RG=['كل الدول','الشرق الأوسط','أفريقيا','آسيا','أوروبا','الأمريكتان','أوقيانوسيا'];[...$('#reg').options].forEach((o,i)=>{o.value=o.value;o.textContent=RG[i]});
+tx('#szv','مرتّبة');tx('#sze','حسب المنطقة');tx('#credit','بنك السودان المركزي، 2003–2026');
+$('#yprev').setAttribute('aria-label','العام السابق');$('#ynext').setAttribute('aria-label','العام التالي');$('#play').setAttribute('aria-label','تشغيل الأعوام');
+$('#zin').title='تكبير (+)';$('#zout').title='تصغير (−)';$('#zreset').title='إعادة الضبط (0)';
+tx('#abt','إلى أين تذهب صادرات السودان');
+$('#storyText').innerHTML=`<p>طوال عشرين عامًا باع السودان معظم ما ينتجه لمشترٍ واحد في كل مرة. حتى 2011 كان ذلك المشتري الصين، تأخذ النفط الخام: بين 65% و82% من كل الصادرات كل عام، بقيمة 11.67 مليار دولار في ذروة 2008. وحين انفصل جنوب السودان في يوليو 2011 ذهب النفط معه، فهبطت الصادرات إلى 3.37 مليار دولار في 2012.</p>
+<p>حلّ الذهب محل النفط، واشترت الإمارات العربية المتحدة معظمه تقريبًا: وبحلول 2024 أخذت الإمارات 53% من كل ما باعه السودان. وذهبت الماشية إلى السعودية، والسمسم والفول السوداني إلى الصين، والقطن إلى مصر وتركيا وباكستان، والصمغ العربي إلى فرنسا والولايات المتحدة، ولم تكد تلك الأسواق تتغير طوال عقدين.</p>
+<p>ثم كسرت الحرب التي اندلعت في أبريل 2023 هذا النمط من جديد. لم تُنشر لعام 2023 إلا نشرة واحدة. وانهارت الشحنات إلى الإمارات بعد يوليو 2025، وفي النصف الأول من 2026 اشترت مصر ما قيمته 1.0 مليار دولار من أصل 1.82 مليار، معظمها ذهب. ومن يناير إلى سبتمبر 2026 بلغت الصادرات 3.81 مليار دولار، وعاد النفط الخام إلى 512 مليون دولار.</p>`;
+const sheet=$('.about .sheet'),H3=sheet.querySelectorAll('h3'),UL=sheet.querySelectorAll('ul');
+H3[0].textContent='كيف تقرأ الخريطة';H3[1].textContent='البيانات وحدودها';H3[3].textContent='المصادر';
+UL[0].innerHTML=['يقف كل عمود أزرق على دولة مشترية. كلما كان أطول وأغمق، زاد ما دفعته تلك الدولة للسودان في العام والتقرير والسلع المختارة. وتُلوَّن الدول بدرجات الأزرق الخمس نفسها.',
+ 'تخرج التدفقات من بورتسودان إلى كل مشترٍ، ويتبع عرضها القيمة. وهناك خمسة أنماط: أقواس مرفوعة عن الكرة؛ وأشرطة تضيق من بورتسودان إلى المشتري؛ وشحنات متحركة أكثف وأسرع للتدفقات الأكبر؛ وطرق بحرية عبر البحر الأحمر والسويس وباب المندب وهرمز وملقا (مرسومة للتوضيح لا لتتبّع سفن فعلية)؛ وخطوط مستقيمة على السطح.',
+ 'أشر إلى دولة فتظهر حلقة من الشرائح الملوّنة تقسم مشترياتها حسب السلعة. وتمتلئ الدولة نفسها ببلاطات بارزة بلون الشريحة المجاورة لها، فهي تعرض الحصص لا أماكن ذهاب السلع داخل الدولة. انقر دولة لفتحها؛ والأسهم على الجانبين، أو مفتاحا اليمين واليسار، تتنقل بين المشترين بالترتيب. وEsc أو النقر على البحر يعيد العالم.',
+ 'حدّد سلعًا في اللوحة لتلوين تلك السلع وحدها على الخريطة، ويمكن تحديد عدة سلع معًا. ومع سلعة واحدة يضع الرسم في الأسفل كل مشترٍ بحسب حصة تلك السلعة من مشترياته؛ ومع كل السلع بحسب حصته من صادرات السودان.',
+ '«الاتجاه عبر الزمن» يلوّن كل مشترٍ بمعامل ارتباط بيرسون بين مشترياته السنوية والزمن عبر كل السنوات الكاملة: الأزرق صاعد والأحمر هابط. ومع تحديد سلع، يربط مشتريات كل مشترٍ بإجمالي مبيعات السودان من تلك السلع.'].map(t=>`<li>${t}</li>`).join('');
+UL[1].innerHTML=['كل رقم مأخوذ من النشرة الإحصائية للتجارة الخارجية لبنك السودان المركزي، عدد واحد لكل عام من 2003 إلى 2026، كما نُشر أول مرة، بالدولار الأمريكي محوّلًا من آلاف الدولارات في النشرة.',
+ '2023: لم تُنشر إلا نشرة الربع الأول. 2026: المجاميع والسلع تغطي يناير إلى سبتمبر؛ والمشترون مأخوذون من نشرة نصف العام، يناير إلى يونيو، لأن عدد سبتمبر لا يذكر إلا المجموعات الإقليمية.',
+ 'عدّلت نشرات لاحقة رقم 2013 نزولًا إلى 4.79 مليار دولار، و2019 نزولًا إلى 3.73 مليار، و2025 صعودًا إلى 3.22 مليار؛ وتحتفظ الخريطة بالأرقام المنشورة أول مرة.',
+ 'تعذّرت قراءة جدول الدول حسب السلع لعام 2003 والأعوام 2009 إلى 2011، ولا يغطي إلا أكبر المشترين في 2006 و2007 و2021 إلى 2023. ومن 2004 إلى 2020 فيه عمود واحد للنفط الخام والمشتقات معًا.',
+ 'الأرقام الربعية حسب الدولة مجمّعة من الجداول الشهرية، وفي بعض الأعوام لا تغطي إلا أكبر المشترين. والمشترون الذين تجمعهم النشرة تحت «دول أخرى» ليس لهم عمود.',
+ 'قُرئت الجداول من ملفات PDF آليًا وطوبقت مع المجاميع المطبوعة لكل عام؛ وتتطابق سلع كل عام ومشتروه مع مجموعه في حدود 3%.'].map(t=>`<li>${t}</li>`).join('');
+const th=sheet.querySelectorAll('thead th');['#','الدولة','مليون $','الحصة','السلعة الرئيسية'].forEach((t,i)=>th[i].textContent=t);
+const last=sheet.querySelector(':scope > p:last-child');if(last)last.textContent='حدود الدول: Natural Earth عبر world-atlas، ويُرسم مثلث حلايب جزءًا من السودان على امتداد الحدود الإدارية لعام 1902. الأعلام: flag-icons. التصميم ونموذج القراءة مستوحيان من Where We Live, and Where We Don’t لألكسندر بوغاتشيف، 2026.';
+})();
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
+const AR=window.LANG==='ar',T=(en,ar)=>AR?ar:en,AND=T(' and ',' و');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PS=[37.22,19.62],KRT=[32.53,15.59];
 const OVR={USA:[-98,39],FRA:[2.5,46.6],RUS:[40,56],NOR:[9,61],CAN:[-100,56],GBR:[-2,53],IDN:[113,-1],MYS:[102,4],CHN:[108,33],IND:[79,22],JPN:[138,36],NLD:[5.3,52.2],ITA:[12.5,42.5],GRC:[22,39.5],DNK:[9.5,56],HKG:[114.2,22.3],SGP:[103.8,1.35],BHR:[50.55,26.07],MLT:[14.4,35.9],MUS:[57.5,-20.2],SYC:[55.5,-4.6],COM:[43.3,-11.7]};
 const SHORT={CHN:'China',ARE:'UAE',USA:'United States',GBR:'United Kingdom',KOR:'South Korea',COD:'DR Congo',RUS:'Russia',IRN:'Iran',SYR:'Syria',TZA:'Tanzania',CZE:'Czechia',SWZ:'Eswatini',TWN:'Taiwan',HKG:'Hong Kong',TUR:'Türkiye'};
-const money=v=>v==null||!isFinite(v)?'—':v>=1e6?'$'+(v/1e6).toFixed(2)+'bn':v>=1e3?'$'+(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0})+'m':'$'+Math.round(v).toLocaleString('en')+'k';
+const moneyS=v=>window.LANG==='ar'?(v==null||!isFinite(v)?'—':v>=1e6?(v/1e6).toFixed(2)+' مليار':v>=1e3?(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0})+' مليون':Math.round(v)+' ألف'):money(v);
+const money=v=>v==null||!isFinite(v)?'—':AR?(v>=1e6?(v/1e6).toFixed(2)+' مليار $':v>=1e3?(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0})+' مليون $':Math.round(v).toLocaleString('en')+' ألف $'):v>=1e6?'$'+(v/1e6).toFixed(2)+'bn':v>=1e3?'$'+(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0})+'m':'$'+Math.round(v).toLocaleString('en')+'k';
 const mill=v=>v==null?'—':(v/1e3).toLocaleString('en',{maximumFractionDigits:v<1e4?1:0});
 const pc=x=>x==null||!isFinite(x)?'—':x>0&&x<.01?'<1%':(x*100).toLocaleString('en',{maximumFractionDigits:0})+'%';
 const S={i:0,per:'all',coms:[],flow:true,corr:false,proj:'globe',rot:[-36,-14],k:1,tx:0,ty:0,sel:null,hov:null,group:false,playing:false,fs:'arc',cb:'good',hl:null,lock:null,reg:'all',more:false,chart:true};
@@ -312,21 +371,22 @@ function patt(c){const id='p'+d3.color(c).formatHex().slice(1);if(!document.getE
 // full-screen loader: nothing half-built is shown; the page appears once the globe is drawn
 const LD={got:0,all:770000};
 function ldSet(f,t){const b=document.getElementById('ldbar');if(b)b.style.width=(f*100).toFixed(1)+'%';if(t){const m=document.getElementById('ldmsg');if(m)m.textContent=t}}
-function ldFail(){const m=document.getElementById('ldmsg');if(m)m.innerHTML='The data could not be loaded. Check your connection and <a href="">try again</a>.'}
+function ldFail(){const m=document.getElementById('ldmsg');if(m)m.innerHTML=window.LANG==='ar'?'تعذّر تحميل البيانات. تحقّق من الاتصال ثم <a href="">أعد المحاولة</a>.':'The data could not be loaded. Check your connection and <a href="">try again</a>.'}
 async function getJSON(f){const r=await fetch(f);if(!r.ok)throw new Error(f);
  if(!r.body||!r.body.getReader)return r.json();
  const rd=r.body.getReader(),parts=[];for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);LD.got+=value.length;ldSet(Math.min(.95,LD.got/LD.all))}
  return JSON.parse(await new Blob(parts).text())}
 if(!window.d3||!window.topojson)ldFail();
-else Promise.all(['data.json','world.json','flags.json'].map(getJSON)).then(([d,w,fl])=>{ldSet(.97,'Drawing the globe');
+else Promise.all(['data.json','world.json','flags.json'].map(getJSON)).then(([d,w,fl])=>{ldSet(.97,window.LANG==='ar'?'جارٍ رسم الكرة الأرضية':'Drawing the globe');
  requestAnimationFrame(()=>{try{F=fl;init(d,w)}catch(e){console.error(e);ldFail();return}
   ldSet(1);requestAnimationFrame(()=>requestAnimationFrame(()=>{const l=document.getElementById('loader');l.classList.add('done');setTimeout(()=>l.remove(),400)}))})}).catch(ldFail);
 
 const Y=()=>D.years[S.i];
 const full=y=>y.period==='Jan-Dec';
 const qOf=y=>S.per==='all'?null:(y.quarters||[]).find(q=>q.q===S.per);
-const nm=iso=>SHORT[iso]||names[iso]?.[1]||iso;
-const cname=k=>D.commodities[k]?.en||k.replace(/_/g,' ');
+const SHORT_AR={CHN:'الصين',ARE:'الإمارات',SAU:'السعودية',USA:'الولايات المتحدة',GBR:'المملكة المتحدة',KOR:'كوريا الجنوبية',TUR:'تركيا',EGY:'مصر',COD:'الكونغو الديمقراطية',RUS:'روسيا',IRN:'إيران',SYR:'سوريا',TZA:'تنزانيا',SSD:'جنوب السودان'};
+const nm=iso=>AR?(SHORT_AR[iso]||names[iso]?.[0]||iso):(SHORT[iso]||names[iso]?.[1]||iso);
+const cname=k=>(AR?D.commodities[k]?.ar:D.commodities[k]?.en)||k.replace(/_/g,' ');
 const ccol=k=>D.commodities[k]?.color||'#9aa5ae';
 const flag=(iso,w,h)=>F[iso]?`<img src="${F[iso]}" width="${w}" height="${h}" alt="" style="vertical-align:-3px;box-shadow:0 0 0 .5px rgba(0,0,0,.25)">`:'';
 function val(y,iso){const q=qOf(y);if(q)return q.countries?.[iso]??null;
@@ -340,7 +400,7 @@ function rows(y){
  return rs.map((r,i)=>({...r,rank:i+1,share:tot?r.v/tot:null}))}
 function prevFull(){for(let j=S.i-1;j>=0;j--)if(full(D.years[j]))return D.years[j];return null}
 function mix(y,iso){return Object.entries(y.cc?.[iso]||{}).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1])}
-function periodText(y){return full(y)?'Full year':y.period==='Jan-Mar'?'January to March':y.period==='Jan-Sep'?'January to September':y.period}
+function periodText(y){return full(y)?T('Full year','العام كاملًا'):y.period==='Jan-Mar'?T('January to March','يناير إلى مارس'):y.period==='Jan-Sep'?T('January to September','يناير إلى سبتمبر'):y.period}
 function goods(y){return Object.entries(y.commodities||{}).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1])}
 function corrMap(){
  const ys=D.years.filter(full),out={};
@@ -372,9 +432,9 @@ function init(d,w){
   CB.items=[...buy,...rest];CB.act=Math.min(CB.act,Math.max(0,CB.items.length-1));
   const row=(k,i,v)=>`<div class="o${v?'':' mut'}" role="option" id="co-${k}" data-k="${k}" aria-selected="${i===CB.act}">${F[k]?`<img src="${F[k]}" alt="">`:'<span class="fl"></span>'}<span class="n">${hil(nm(k),q)}</span>${v?`<span class="v"><i style="width:${Math.max(2,Math.round(44*cs[k]/mx))}px"></i><b>${(cs[k]/tot*100).toFixed(cs[k]/tot<.01?1:0)}%</b></span>`:''}</div>`;
   let h='';
-  if(buy.length)h+=`<div class="gh"><span>Bought from Sudan in ${esc(ylab)}</span><span>Share</span></div>`+buy.map((k,i)=>row(k,i,1)).join('');
-  if(rest.length)h+=`<div class="gh"><span>No recorded purchases in ${y.year}</span><span></span></div>`+rest.map((k,i)=>row(k,i+buy.length,0)).join('');
-  if(!CB.items.length)h='<div class="none">No country matches “'+esc(raw)+'”</div>';
+  if(buy.length)h+=`<div class="gh"><span>${T('Bought from Sudan in','اشترت من السودان في')} ${esc(ylab)}</span><span>${T('Share','الحصة')}</span></div>`+buy.map((k,i)=>row(k,i,1)).join('');
+  if(rest.length)h+=`<div class="gh"><span>${T('No recorded purchases in','لا مشتريات مسجّلة في')} ${y.year}</span><span></span></div>`+rest.map((k,i)=>row(k,i+buy.length,0)).join('');
+  if(!CB.items.length)h='<div class="none">'+T('No country matches','لا توجد دولة تطابق')+' “'+esc(raw)+'”</div>';
   $('#clist').innerHTML=h;
   const a=$('#clist').querySelector('[aria-selected=true]');$('#q').setAttribute('aria-activedescendant',a?a.id:'');
  }
@@ -395,10 +455,10 @@ function init(d,w){
  addEventListener('resize',()=>{if(!$('#clist').hidden)cbPlace()});
  $('.panel').addEventListener('scroll',()=>{if(!$('#clist').hidden)cbPlace()});
  $('#yprev').onclick=()=>step(-1);$('#ynext').onclick=()=>step(1);
- let timer=null;const stop=()=>{clearInterval(timer);timer=null;S.playing=false;$('#play').setAttribute('aria-pressed','false');$('#playico').setAttribute('d','M2 1v10l9-5z');$('#playt').textContent='Play'};
+ let timer=null;const stop=()=>{clearInterval(timer);timer=null;S.playing=false;$('#play').setAttribute('aria-pressed','false');$('#playico').setAttribute('d','M2 1v10l9-5z');$('#playt').textContent=T('Play','تشغيل')};
  $('#play').onclick=()=>{if(timer){stop();return}
   if(S.i>=D.years.length-1){S.i=0;S.per='all';update()}
-  S.playing=true;$('#play').setAttribute('aria-pressed','true');$('#playico').setAttribute('d','M2 1h3v10H2zM7 1h3v10H7z');$('#playt').textContent='Pause';
+  S.playing=true;$('#play').setAttribute('aria-pressed','true');$('#playico').setAttribute('d','M2 1h3v10H2zM7 1h3v10H7z');$('#playt').textContent=T('Pause','إيقاف');
   timer=setInterval(()=>{if(S.i>=D.years.length-1){stop();return}S.i++;S.per='all';update()},matchMedia('(prefers-reduced-motion:reduce)').matches?2200:1400)};
  G.stop=stop;
  $('#per').onchange=e=>{S.per=e.target.value;if(S.per!=='all')S.coms=[];update()};
@@ -418,7 +478,7 @@ function init(d,w){
   if(e.key==='/'){e.preventDefault();openSearch()}
   else if(e.key==='Escape'){if(!$('#about').hidden)$('#about').hidden=true;else{S.sel=null;S.k=1;update()}}
   else if(S.sel&&e.key==='ArrowRight')stepC(1);else if(S.sel&&e.key==='ArrowLeft')stepC(-1)});
- svg=d3.select('#map').append('svg').attr('role','img').attr('aria-label','Globe of the buyers of Sudan\'s exports');
+ svg=d3.select('#map').append('svg').attr('role','img').attr('aria-label',T('Globe of the buyers of Sudan\'s exports','كرة أرضية لمشتري صادرات السودان'));
  const defs=svg.append('defs');G.defs=defs;
  const rg=defs.append('radialGradient').attr('id','sph').attr('cx','38%').attr('cy','32%').attr('r','75%');
  rg.append('stop').attr('offset','0%').attr('stop-color','#f4f6f8');rg.append('stop').attr('offset','70%').attr('stop-color','#dee5eb');rg.append('stop').attr('offset','100%').attr('stop-color','#cbd6e0');
@@ -469,46 +529,46 @@ function update(){
  const tmx=d3.max(D.years,d=>d.total);
  $('#yearbars').innerHTML=D.years.map((d,j)=>`<button class="${full(d)?'':'partial'}" data-j="${j}" aria-pressed="${j===S.i}" title="${d.year}: ${money(d.total)}${full(d)?'':', '+periodText(d)}" aria-label="${d.year}" style="height:${Math.max(8,d.total/tmx*100).toFixed(0)}%"></button>`).join('');
  $('#yearbars').querySelectorAll('button').forEach(b=>b.onclick=()=>{G.stop&&G.stop();S.i=+b.dataset.j;S.per='all';update()});
- {const n=D.years.length,yi=yr=>D.years.findIndex(d=>d.year===yr),seg=[[2003,2011,'Oil, mostly to China','#2f3a44'],[2012,2022,'Gold, mostly to the UAE','#c9a227'],[2023,2026,'War years','#a8874f']];
+ {const n=D.years.length,yi=yr=>D.years.findIndex(d=>d.year===yr),seg=[[2003,2011,T('Oil, mostly to China','النفط، معظمه للصين'),'#2f3a44'],[2012,2022,T('Gold, mostly to the UAE','الذهب، معظمه للإمارات'),'#c9a227'],[2023,2026,T('War years','سنوات الحرب'),'#a8874f']];
   $('#eras').innerHTML=seg.map(([a,b,t,c])=>{const i0=yi(a),i1=yi(b);if(i0<0||i1<0)return'';return `<span style="left:${(i0/n*100).toFixed(2)}%;width:calc(${((i1-i0+1)/n*100).toFixed(2)}% - 4px);border-color:${c}" title="${a} to ${b}">${t}</span>`}).join('')}
  const qs=(y.quarters||[]).filter(q=>q.countries&&Object.keys(q.countries).length);
- $('#per').innerHTML=`<option value="all">${periodText(y)}</option>`+qs.map(q=>`<option value="${q.q}" ${S.per===q.q?'selected':''}>${q.q} report</option>`).join('');
+ $('#per').innerHTML=`<option value="all">${periodText(y)}</option>`+qs.map(q=>`<option value="${q.q}" ${S.per===q.q?'selected':''}>${q.q}${T(' report',' — تقرير')}</option>`).join('');
  order=rows(y).map(r=>r.iso);
  $('#prev').hidden=$('#next').hidden=!S.sel;
  $('#chips').hidden=!S.chart;$('#chev').setAttribute('d',S.chart?'m3 6 5 5 5-5':'m6 3 5 5-5 5');
  const g1=S.coms.length===1?S.coms[0]:null;
- $('#chsw').style.background=g1?ccol(g1):'var(--blue)';$('#chgoodt').textContent=g1?cname(g1):S.coms.length?'Ticked goods':'All goods';
- $('#chtitle').textContent=g1?'Share of purchases':'Share of exports';
+ $('#chsw').style.background=g1?ccol(g1):'var(--blue)';$('#chgoodt').textContent=g1?cname(g1):S.coms.length?T('Ticked goods','السلع المحددة'):T('All goods','كل السلع');
+ $('#chtitle').textContent=g1?T('Share of purchases','الحصة من المشتريات'):T('Share of exports','الحصة من الصادرات');
  {const rs=rows(y),vm={};rs.forEach(r=>vm[r.iso]=r.v);const b=bands(rs.map(r=>r.v));CUR={vm,bi:d3.scaleThreshold(b,[0,1,2,3,4]),b}}
  panel();chips();ledger();draw();
 }
 
 function panel(){
  const y=Y(),iso=S.hov||S.sel,rs=rows(y),r=iso&&rs.find(x=>x.iso===iso),p=prevFull(),t=viewTotal(y);
- $('#tname').textContent=S.sel?nm(S.sel):'World';
+ $('#tname').textContent=S.sel?nm(S.sel):T('World','العالم');
  const shown=S.sel?rs.find(x=>x.iso===S.sel):null;
  if(S.sel){$('#big').textContent=shown?money(shown.v):'—';
-  $('#bigsub').textContent=shown?`${pc(shown.share)} of ${S.coms.length?S.coms.map(cname).join(' and ').toLowerCase():'Sudan\'s exports'} in ${y.year}, rank ${shown.rank} of ${rs.length}`:`not named as a buyer in the ${y.year} digest`}
+  $('#bigsub').textContent=AR?(shown?`${pc(shown.share)} من ${S.coms.length?S.coms.map(cname).join(AND):'صادرات السودان'} في ${y.year}، المرتبة ${shown.rank} من ${rs.length}`:`غير مذكورة مشتريًا في نشرة ${y.year}`):shown?`${pc(shown.share)} of ${S.coms.length?S.coms.map(cname).join(' and ').toLowerCase():'Sudan\'s exports'} in ${y.year}, rank ${shown.rank} of ${rs.length}`:`not named as a buyer in the ${y.year} digest`}
  else{$('#big').textContent=money(t);
-  let ch='';if(p&&full(y)&&S.per==='all'){const pt=S.coms.length?S.coms.reduce((s,k)=>s+(p.commodities?.[k]||0),0):p.total;if(pt){const c=t/pt-1;ch=`, ${Math.abs(c*100).toFixed(0)}% ${c>=0?'more':'less'} than ${p.year}`}}
-  $('#bigsub').textContent=`${S.coms.length?S.coms.map(cname).join(' and ')+' exports':'exported'} in ${y.year}${S.per!=='all'?' '+S.per:full(y)?'':', '+periodText(y).toLowerCase()}${ch}`}
+  let ch='';if(p&&full(y)&&S.per==='all'){const pt=S.coms.length?S.coms.reduce((s,k)=>s+(p.commodities?.[k]||0),0):p.total;if(pt){const c=t/pt-1;ch=AR?`، ${Math.abs(c*100).toFixed(0)}% ${c>=0?'أكثر':'أقل'} من ${p.year}`:`, ${Math.abs(c*100).toFixed(0)}% ${c>=0?'more':'less'} than ${p.year}`}}
+  $('#bigsub').textContent=AR?`${S.coms.length?'صادرات '+S.coms.map(cname).join(AND):'الصادرات'} في ${y.year}${S.per!=='all'?' '+S.per:full(y)?'':'، '+periodText(y)}${ch}`:`${S.coms.length?S.coms.map(cname).join(' and ')+' exports':'exported'} in ${y.year}${S.per!=='all'?' '+S.per:full(y)?'':', '+periodText(y).toLowerCase()}${ch}`}
  // sentence with coloured underlines
  const src=S.sel?mix(y,S.sel):goods(y),tot=d3.sum(src,e=>e[1]);
  const a=src[0],b=src[1];
- $('#sent').innerHTML=a?`Of all ${S.sel?esc(nm(S.sel))+'\'s purchases':'exports'}, <a data-k="${esc(a[0])}" style="text-decoration-color:${ccol(a[0])}">${pc(a[1]/tot)} is ${esc(cname(a[0]).toLowerCase())}</a>${b?` and <a data-k="${esc(b[0])}" style="text-decoration-color:${ccol(b[0])}">${pc(b[1]/tot)} is ${esc(cname(b[0]).toLowerCase())}</a>`:''}.`:S.sel?'The digest does not split this buyer\'s purchases by good this year.':'';
+ $('#sent').innerHTML=AR?(a?`من كل ${S.sel?'مشتريات '+esc(nm(S.sel)):'الصادرات'}، <a data-k="${esc(a[0])}" style="text-decoration-color:${ccol(a[0])}">${pc(a[1]/tot)} ${esc(cname(a[0]))}</a>${b?` و<a data-k="${esc(b[0])}" style="text-decoration-color:${ccol(b[0])}">${pc(b[1]/tot)} ${esc(cname(b[0]))}</a>`:''}.`:S.sel?'لا تفصّل النشرة مشتريات هذا المشتري حسب السلعة هذا العام.':''):a?`Of all ${S.sel?esc(nm(S.sel))+'\'s purchases':'exports'}, <a data-k="${esc(a[0])}" style="text-decoration-color:${ccol(a[0])}">${pc(a[1]/tot)} is ${esc(cname(a[0]).toLowerCase())}</a>${b?` and <a data-k="${esc(b[0])}" style="text-decoration-color:${ccol(b[0])}">${pc(b[1]/tot)} is ${esc(cname(b[0]).toLowerCase())}</a>`:''}.`:S.sel?'The digest does not split this buyer\'s purchases by good this year.':'';
  $('#sent').querySelectorAll('a').forEach(el=>el.onclick=()=>{const k=el.dataset.k;S.coms=S.coms.includes(k)?S.coms.filter(x=>x!==k):[...S.coms,k];S.per='all';update()});
  // table: buyers row, dots row, goods rows; second column for the country under the pointer
  const all=goods(y),list=S.more?all:all.slice(0,5),gt=y.total,dis=S.per!=='all';
  const cm=iso?Object.fromEntries(mix(y,iso)):null,ct=cm?d3.sum(Object.values(cm)):0;
  const named=rs.reduce((s,x)=>s+x.v,0),base=y.cperiod&&!qOf(y)?(S.coms.length?named:y.ctotal):t;
  const lv=d3.scaleLog([Math.max(1,d3.min(rs,x=>x.v)||1),d3.max(rs,x=>x.v)||10],[3,82]);
- let h=`<tr><td></td><td class="l h">Named buyers <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#8a95a0"><circle cx="6.5" cy="6.5" r="5.8"/><path d="M6.5 5.5v4M6.5 3.4v.4"/></svg></td><td><div class="trk"><i style="width:${Math.min(100,named/base*100).toFixed(1)}%;background:var(--blue)"></i>${r?`<u style="left:${Math.min(86,r.share*88).toFixed(1)}px"></u>`:''}</div></td><td class="v">${rs.length}</td>${iso?`<th>${esc(nm(iso))}</th>`:''}</tr>`;
- h+=`<tr><td></td><td class="l h">Value per buyer</td><td><div class="dots">${rs.map(x=>`<i class="${x.iso===iso?'on':''}" style="left:${lv(x.v).toFixed(1)}px"></i>`).join('')}</div></td><td class="v">${money(d3.median(rs,x=>x.v))}</td>${iso?`<td class="c">${r?money(r.v):'—'}</td>`:''}</tr>`;
+ let h=`<tr><td></td><td class="l h">${T('Named buyers','المشترون المسمَّون')} <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#8a95a0"><circle cx="6.5" cy="6.5" r="5.8"/><path d="M6.5 5.5v4M6.5 3.4v.4"/></svg></td><td><div class="trk"><i style="width:${Math.min(100,named/base*100).toFixed(1)}%;background:var(--blue)"></i>${r?`<u style="left:${Math.min(86,r.share*88).toFixed(1)}px"></u>`:''}</div></td><td class="v">${rs.length}</td>${iso?`<th>${esc(nm(iso))}</th>`:''}</tr>`;
+ h+=`<tr><td></td><td class="l h">${T('Value per buyer','القيمة لكل مشترٍ')}</td><td><div class="dots">${rs.map(x=>`<i class="${x.iso===iso?'on':''}" style="left:${lv(x.v).toFixed(1)}px"></i>`).join('')}</div></td><td class="v">${moneyS(d3.median(rs,x=>x.v))}</td>${iso?`<td class="c">${r?moneyS(r.v):'—'}</td>`:''}</tr>`;
  h+=`<tr><td colspan="${iso?5:4}" style="height:10px"></td></tr>`;
  h+=list.map(([k,v])=>{const on=S.coms.includes(k);const cs=cm?(cm[k]||0)/ct:null;return `<tr data-k="${esc(k)}"><td class="bx l" style="padding:0;text-align:left">${dis?'':`<span class="cb ${on?'on':''}"></span>`}</td><td class="l">${esc(cname(k))}</td><td><div class="trk"><i style="width:${(v/gt*100).toFixed(1)}%;background:${ccol(k)}"></i>${cm&&ct?`<u style="left:${Math.min(86,cs*88).toFixed(1)}px"></u>`:''}</div></td><td class="v">${pc(v/gt)}</td>${iso?`<td class="c">${cm&&ct?pc(cs):'—'}</td>`:''}</tr>`}).join('');
  $('#tbl').innerHTML=h;
  $('#tbl').querySelectorAll('tr[data-k]').forEach(tr=>tr.onclick=()=>{if(dis)return;const k=tr.dataset.k;S.coms=S.coms.includes(k)?S.coms.filter(x=>x!==k):[...S.coms,k];update()});
- $('#tfoot').innerHTML=(dis?'Goods are not split by quarter in the digest. ':'')+(all.length>5?`<button class="more" id="more">${S.more?'Fewer goods':`All ${all.length} goods`}</button>`:'')+(y.cperiod?' Buyers: January to June 2026.':'');
+ $('#tfoot').innerHTML=(dis?T('Goods are not split by quarter in the digest. ','لا تفصّل النشرة السلع حسب الربع. '):'')+(all.length>5?`<button class="more" id="more">${S.more?T('Fewer goods','سلع أقل'):T(`All ${all.length} goods`,`كل السلع (${all.length})`)}</button>`:'')+(y.cperiod?T(' Buyers: January to June 2026.',' المشترون: يناير إلى يونيو 2026.'):'');
  const mb=$('#more');if(mb)mb.onclick=()=>{S.more=!S.more;panel()};
 }
 
@@ -588,7 +648,7 @@ function render(){
   .on('pointerenter',(e,c)=>G.hov(c.iso)).on('pointerleave',()=>G.hov(null)).on('click',(e,c)=>{e.stopPropagation();select(c.iso)});
  // country names in spaced small caps, cities with target marks
  const box=[],hit=(a,b)=>a.x<b.x+b.w&&b.x<a.x+a.w&&a.y<b.y+b.h&&b.y<a.y+a.h;
- const cities=[['Port Sudan',PS],['Khartoum',KRT]].filter(c=>front(c[1])).map(c=>({n:c[0],p:proj(c[1])})).filter(c=>c.p);
+ const cities=[[T('Port Sudan','بورتسودان'),PS],[T('Khartoum','الخرطوم'),KRT]].filter(c=>front(c[1])).map(c=>({n:c[0],p:proj(c[1])})).filter(c=>c.p);
  cities.forEach(c=>box.push({x:c.p[0]-6,y:c.p[1]-9,w:c.n.length*8+16,h:18}));
  let RI=null;
  if(lit&&S.per==='all'&&cent[lit]&&front(cent[lit])){const p=proj(cent[lit]),f=feats.find(f=>f.id===lit);if(p&&f){const bb=path.bounds(f),rad=Math.max(46,Math.min(150,Math.hypot(bb[1][0]-bb[0][0],bb[1][1]-bb[0][1])/2+10));RI={m:mix(y,lit),p,rad,iso:lit};box.push({x:p[0]-rad-12,y:p[1]-rad-80,w:2*rad+24,h:2*rad+92})}}
@@ -621,26 +681,26 @@ function render(){
   const lab=pie.filter(p=>p.data[1]/tot>.06);
   g.selectAll('g.t').data(lab,p=>p.data[0]).join(en=>{const t=en.append('g').attr('class','t');t.append('rect').attr('class','bg').attr('fill','rgba(255,255,255,.93)').attr('height',28).attr('y',-14);t.append('rect').attr('class','sq').attr('width',13).attr('height',13);t.append('text').attr('font-size',16).attr('font-weight',600).attr('fill','#1c2630');return t})
    .each(function(p){const a=(p.startAngle+p.endAngle)/2,rr=d.rad+26,x=Math.sin(a)*rr,yy=-Math.cos(a)*rr,left=x<0,t=d3.select(this);
-    t.attr('transform',`translate(${x},${yy})`);const lbl=`${cname(p.data[0])} ${pc(p.data[1]/tot)}`,tw=lbl.length*8.1+36;
+    t.attr('transform',`translate(${x},${yy})`);const lbl=AR?`${pc(p.data[1]/tot)} ${cname(p.data[0])}`:`${cname(p.data[0])} ${pc(p.data[1]/tot)}`,tw=lbl.length*8.1+36;
     t.select('rect.bg').attr('x',left?-tw:0).attr('width',tw);t.select('rect.sq').attr('x',left?-tw+9:9).attr('y',-6.5).attr('fill',ccol(p.data[0]));
     t.select('text').attr('x',left?-tw+29:29).attr('y',5.5).attr('text-anchor','start').text(lbl)});
   g.selectAll('g.h').data([d]).join(en=>{const t=en.append('g').attr('class','h');t.append('foreignObject').attr('width',300).attr('height',62);return t})
-   .attr('transform',`translate(${-150},${-d.rad-74})`).select('foreignObject').html(`<div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font:700 24px 'Source Serif 4',Georgia,serif;color:#1c2630;line-height:1.1;text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff">${flag(d.iso,30,22)} ${esc(nm(d.iso))} <span style="font-size:22px">&rarr;</span><div style="font-size:15px;color:#56626e;margin-top:4px">${r?money(r.v)+' · '+pc(r.share)+' of exports':'not named in this digest'}</div></div>`)});
+   .attr('transform',`translate(${-150},${-d.rad-74})`).select('foreignObject').html(`<div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font:700 24px 'Source Serif 4',Georgia,serif;color:#1c2630;line-height:1.1;text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff">${flag(d.iso,30,22)} ${esc(nm(d.iso))} <span style="font-size:22px">${AR?'&larr;':'&rarr;'}</span><div style="font-size:15px;color:#56626e;margin-top:4px">${r?money(r.v)+' · '+pc(r.share)+T(' of exports',' من الصادرات'):T('not named in this digest','غير مذكورة في هذه النشرة')}</div></div>`)});
  legend(b);
 }
 function legend(b){
  const el=$('#lg');
- if(S.corr){el.innerHTML=`<div class="lgh">Trend in purchases</div>`+[['rising',4],['up a little',3],['flat',2],['down a little',1],['falling',0]].map(([t,i])=>`<div class="lr" style="cursor:default"><i style="background:${DIV[i]}"></i><span>${S.coms.length?['against sales','a little against','no link','a little with','with sales'][i]:t}</span></div>`).join('');return}
- const y=Y(),rs=rows(y),m=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'bn':v>=1e3?'$'+Math.round(v/1e3)+'m':'$'+Math.round(v)+'k';
+ if(S.corr){el.innerHTML=`<div class="lgh">${T('Trend in purchases','الاتجاه في المشتريات')}</div>`+[[T('rising','صاعد'),4],[T('up a little','صاعد قليلًا'),3],[T('flat','ثابت'),2],[T('down a little','هابط قليلًا'),1],[T('falling','هابط'),0]].map(([t,i])=>`<div class="lr" style="cursor:default"><i style="background:${DIV[i]}"></i><span>${S.coms.length?(AR?['عكس المبيعات','عكسها قليلًا','لا علاقة','معها قليلًا','مع المبيعات']:['against sales','a little against','no link','a little with','with sales'])[i]:t}</span></div>`).join('');return}
+ const y=Y(),rs=rows(y),m=v=>AR?(v>=1e6?(v/1e6).toFixed(1)+' مليار':v>=1e3?Math.round(v/1e3)+' مليون':Math.round(v)+' ألف'):v>=1e6?'$'+(v/1e6).toFixed(1)+'bn':v>=1e3?'$'+Math.round(v/1e3)+'m':'$'+Math.round(v)+'k';
  let rowsH='';const h=S.lock;
  if(S.cb==='value'){
   const cnt=[0,0,0,0,0];rs.forEach(r=>cnt[CUR.bi(r.v)]++);
-  rowsH=[4,3,2,1,0].map(i=>{const t=i===4?`over ${m(b[3])}`:i===0?`under ${m(b[0])}`:`${m(b[i-1])} to ${m(b[i])}`;const on=h&&h.t==='band'&&h.v===i;return `<button class="lr${on?' on':''}" data-t="band" data-v="${i}"><i style="background:${VP[i]}"></i><span>${t}</span><em>${cnt[i]}</em></button>`}).join('');
+  rowsH=[4,3,2,1,0].map(i=>{const t=i===4?`${T('over','أكثر من')} ${m(b[3])}`:i===0?`${T('under','أقل من')} ${m(b[0])}`:`${m(b[i-1])} ${T('to','إلى')} ${m(b[i])}`;const on=h&&h.t==='band'&&h.v===i;return `<button class="lr${on?' on':''}" data-t="band" data-v="${i}"><i style="background:${VP[i]}"></i><span>${t}</span><em>${cnt[i]}</em></button>`}).join('');
  }else{
   const by=d3.rollups(rs,v=>[v.length,d3.sum(v,r=>r.v)],r=>S.coms.length===1?S.coms[0]:topGood(y,r.iso)||'none').sort((a,b)=>(a[0]==='none')-(b[0]==='none')||b[1][1]-a[1][1]);
-  rowsH=by.map(([k,[n,v]])=>{const on=h&&h.t==='good'&&h.v===k,c=k==='none'?'#8a95a0':ccol(k);return `<button class="lr${on?' on':''}" data-t="good" data-v="${esc(k)}"><i style="background:linear-gradient(90deg,${TINT.map(t=>d3.interpolateRgb('#fff',c)(t)).join(',')})"></i><span>${k==='none'?'Not split by good':esc(cname(k))}</span><em>${n} · ${m(v)}</em></button>`}).join('')+`<div class="lgn">Lighter shades bought less</div>`;
+  rowsH=by.map(([k,[n,v]])=>{const on=h&&h.t==='good'&&h.v===k,c=k==='none'?'#8a95a0':ccol(k);return `<button class="lr${on?' on':''}" data-t="good" data-v="${esc(k)}"><i style="background:linear-gradient(90deg,${TINT.map(t=>d3.interpolateRgb('#fff',c)(t)).join(',')})"></i><span>${k==='none'?T('Not split by good','غير مفصّلة حسب السلعة'):esc(cname(k))}</span><em>${n} · ${m(v)}</em></button>`}).join('')+`<div class="lgn">${T('Lighter shades bought less','الدرجات الأفتح اشترت أقل')}</div>`;
  }
- el.innerHTML=`<div class="lgh"><span>Colour by</span><button data-cb="good" aria-pressed="${S.cb==='good'}">Main good</button><button data-cb="value" aria-pressed="${S.cb==='value'}">Value</button></div>${rowsH}<button class="lgc" id="lgclear" style="visibility:${h?'visible':'hidden'}">Show all</button>`;
+ el.innerHTML=`<div class="lgh"><span>${T('Colour by','التلوين حسب')}</span><button data-cb="good" aria-pressed="${S.cb==='good'}">${T('Main good','السلعة الرئيسية')}</button><button data-cb="value" aria-pressed="${S.cb==='value'}">${T('Value','القيمة')}</button></div>${rowsH}<button class="lgc" id="lgclear" style="visibility:${h?'visible':'hidden'}">${T('Show all','إظهار الكل')}</button>`;
  el.querySelectorAll('[data-cb]').forEach(bt=>bt.onclick=()=>{S.cb=bt.dataset.cb;S.lock=null;S.hl=null;update()});
  el.querySelectorAll('.lr[data-t]').forEach(bt=>{const o={t:bt.dataset.t,v:bt.dataset.t==='band'?+bt.dataset.v:bt.dataset.v};
   bt.onpointerenter=()=>{S.hl=o;draw();chips()};bt.onpointerleave=()=>{S.hl=null;draw();chips()};
@@ -655,10 +715,10 @@ function chips(){
  if(g1){const saved=S.coms;S.coms=[];const base=rows(y);S.coms=saved;rs=base.map(r=>{const c=y.cc?.[r.iso];if(!c||!c[g1])return null;return{...r,x:c[g1]/d3.sum(Object.values(c)),gv:c[g1]}}).filter(Boolean)}
  else rs=rows(y).map(r=>({...r,x:r.share}));
  rs=rs.filter(r=>r.x>0&&isFinite(r.x)&&(S.reg==='all'||D.regions?.[r.iso]===S.reg));
- if(!rs.length){el.innerHTML='<p style="color:#53606b;margin:12px 0">No buyers to show for this choice.</p>';return}
+ if(!rs.length){el.innerHTML='<p style="color:#53606b;margin:12px 0">'+T('No buyers to show for this choice.','لا مشترين لعرضهم في هذا الاختيار.')+'</p>';return}
  // order: ranked, or grouped by region (regions ordered by their total)
  let groups;
- if(S.group){const by=d3.group(rs,r=>D.regions?.[r.iso]||'Other');groups=[...by].map(([k,v])=>({k,v:v.sort((a,b)=>b.x-a.x),t:d3.sum(v,r=>g1?r.gv:r.v)})).sort((a,b)=>b.t-a.t)}
+ if(S.group){const by=d3.group(rs,r=>{const g=D.regions?.[r.iso]||'Other';return AR?({'Middle East':'الشرق الأوسط',Africa:'أفريقيا',Asia:'آسيا',Europe:'أوروبا',Americas:'الأمريكتان',Oceania:'أوقيانوسيا',Other:'أخرى'}[g]||g):g});groups=[...by].map(([k,v])=>({k,v:v.sort((a,b)=>b.x-a.x),t:d3.sum(v,r=>g1?r.gv:r.v)})).sort((a,b)=>b.t-a.t)}
  else groups=[{k:null,v:rs.sort((a,b)=>b.x-a.x)}];
  const n=rs.length,gap=S.group?18:0,ng=groups.length;
  const slot=Math.max(22,Math.min(44,(W0-8-gap*(ng-1))/n)),w=Math.max(W0,slot*n+gap*(ng-1)+(S.group?90:8));
@@ -679,16 +739,16 @@ function chips(){
  const wl=g1?y.commodities[g1]/y.total:null;
  el.innerHTML=`<svg width="${w}" height="${h}" style="width:${w}px">
  <line x1="0" x2="${w}" y1="${base+.5}" y2="${base+.5}" stroke="#16212b" stroke-width=".8"/>
- ${wl!=null&&wl<=mx?`<line x1="0" x2="${w}" y1="${base-hs(wl)}" y2="${base-hs(wl)}" stroke="#16212b" stroke-dasharray="2 3" stroke-width=".8"/><text class="halo" x="${w-4}" y="${base-hs(wl)-5}" text-anchor="end" font-size="13" font-weight="600" fill="#16212b">${esc(cname(g1))} in all exports ${pc(wl)}</text>`:''}
+ ${wl!=null&&wl<=mx?`<line x1="0" x2="${w}" y1="${base-hs(wl)}" y2="${base-hs(wl)}" stroke="#16212b" stroke-dasharray="2 3" stroke-width=".8"/><text class="halo" x="${w-4}" y="${base-hs(wl)-5}" text-anchor="end" font-size="13" font-weight="600" fill="#16212b">${esc(cname(g1))} ${T('in all exports','في كل الصادرات')} ${pc(wl)}</text>`:''}
  ${out}${labs}${regs}</svg>`;
  el.querySelectorAll('g[data-iso]').forEach(g=>{g.onclick=()=>select(g.dataset.iso);g.onpointerenter=()=>G.hov(g.dataset.iso);g.onpointerleave=()=>G.hov(null)});
- $('#chnote').textContent=g1?`${n} buyers · bar height: ${cname(g1).toLowerCase()} as a share of each buyer's purchases`:`${n} buyers · bar height: share of Sudan's exports, square-root scale`;
+ $('#chnote').textContent=AR?(g1?`${n} مشترٍ · ارتفاع العمود: ${cname(g1)} كحصة من مشتريات كل مشترٍ`:`${n} مشترٍ · ارتفاع العمود: الحصة من صادرات السودان، بمقياس الجذر التربيعي`):g1?`${n} buyers · bar height: ${cname(g1).toLowerCase()} as a share of each buyer's purchases`:`${n} buyers · bar height: share of Sudan's exports, square-root scale`;
 }
 function ledger(){
  const y=Y(),rs=rows(y);
- $('#ledh').textContent=`Buyers, ${y.year}${S.per!=='all'?' '+S.per:''}${S.coms.length?', '+S.coms.map(cname).join(' and '):''}`;
+ $('#ledh').textContent=`${T('Buyers','المشترون')}${T(', ','، ')}${y.year}${S.per!=='all'?' '+S.per:''}${S.coms.length?T(', ','، ')+S.coms.map(cname).join(AND):''}`;
  $('#tb').innerHTML=rs.map(r=>{const m=S.per==='all'?mix(y,r.iso)[0]:null;return `<tr><td class="num">${r.rank}</td><td>${flag(r.iso,20,15)} ${esc(nm(r.iso))}</td><td class="num">${mill(r.v)}</td><td class="num">${pc(r.share)}</td><td>${m?esc(cname(m[0])):'—'}</td></tr>`}).join('');
- $('#src').innerHTML=D.years.map(d=>`<li><a href="${esc(d.pdf||d.page)}" target="_blank" rel="noopener">${d.year}, ${esc(d.report||'')}</a>, ${periodText(d).toLowerCase()}, total ${money(d.total)}</li>`).join('');
+ $('#src').innerHTML=D.years.map(d=>`<li><a href="${esc(d.pdf||d.page)}" target="_blank" rel="noopener">${d.year}, ${esc(d.report||'')}</a>${T(', ','، ')}${AR?periodText(d):periodText(d).toLowerCase()}${T(', total ','، المجموع ')}${money(d.total)}</li>`).join('');
 }
 }
 </script>
